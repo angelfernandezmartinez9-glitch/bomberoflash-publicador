@@ -2573,9 +2573,11 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "publicando",
+      "estado": "publicado",
       "nota": "Serie duelo 1 contra 1 (1/5). Aprobada por el usuario 29-11 09:31.",
-      "publicando_desde": "2026-11-29T17:31+01:00"
+      "instagram_id": "17879935299650406",
+      "enlace": "https://www.instagram.com/stories/bombero_flash/4041210608833364576",
+      "publicado_en": "2026-11-29T17:31+01:00"
     },
     {
       "id": "historia_duelo_2",
