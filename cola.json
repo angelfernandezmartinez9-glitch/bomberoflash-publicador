@@ -2108,8 +2108,9 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
-      "nota": "Pregunta del día 1/20 (monóxido de carbono), respuesta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55."
+      "estado": "publicando",
+      "nota": "Pregunta del día 1/20 (monóxido de carbono), respuesta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55.",
+      "publicando_desde": "2026-11-29T20:00+01:00"
     },
     {
       "id": "historia_preg02_pregunta",
