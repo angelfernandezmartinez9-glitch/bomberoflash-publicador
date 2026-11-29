@@ -2557,6 +2557,66 @@
       "ia": false,
       "estado": "pendiente",
       "nota": "Pregunta del día 20/20 (reto taquipnea/Kemler/trunking), respuesta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55."
+    },
+    {
+      "id": "historia_duelo_1",
+      "fecha": "2026-11-29 17:30",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-duelo/historia-duelo-1-gancho.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "pendiente",
+      "nota": "Serie duelo 1 contra 1 (1/5). Aprobada por el usuario 29-11 09:31."
+    },
+    {
+      "id": "historia_duelo_2",
+      "fecha": "2026-11-29 17:31",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-duelo/historia-duelo-2-como-un-kahoot.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "pendiente",
+      "nota": "Serie duelo 1 contra 1 (2/5). Aprobada por el usuario 29-11 09:31."
+    },
+    {
+      "id": "historia_duelo_3",
+      "fecha": "2026-11-29 17:32",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-duelo/historia-duelo-3-como-se-monta.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "pendiente",
+      "nota": "Serie duelo 1 contra 1 (3/5). Aprobada por el usuario 29-11 09:31."
+    },
+    {
+      "id": "historia_duelo_4",
+      "fecha": "2026-11-29 17:33",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-duelo/historia-duelo-4-en-directo.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "pendiente",
+      "nota": "Serie duelo 1 contra 1 (4/5). Aprobada por el usuario 29-11 09:31."
+    },
+    {
+      "id": "historia_duelo_5",
+      "fecha": "2026-11-29 17:34",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-duelo/historia-duelo-5-pruebalo-gratis.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "pendiente",
+      "nota": "Serie duelo 1 contra 1 (5/5). Aprobada por el usuario 29-11 09:31."
     }
   ]
 }
