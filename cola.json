@@ -1831,11 +1831,13 @@
       "imagenes": [
         "media/historias-2026-11-26/h2-como.jpg"
       ],
-      "estado": "publicando",
+      "estado": "publicado",
       "texto": "",
       "ia": false,
       "nota": "BOMBERO25: cómo usarlo (repetida el último día). Aprobada 25-11.",
-      "publicando_desde": "2026-11-30T10:01+01:00"
+      "instagram_id": "17997376668114305",
+      "enlace": "https://www.instagram.com/stories/bombero_flash/4041709068745498442",
+      "publicado_en": "2026-11-30T10:01+01:00"
     },
     {
       "id": "reel_39_mapa",
