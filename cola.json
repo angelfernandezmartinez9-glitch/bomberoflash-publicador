@@ -2135,9 +2135,11 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "publicando",
+      "estado": "publicado",
       "nota": "Pregunta del día 2/20 (vapor de agua), pregunta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55.",
-      "publicando_desde": "2026-11-30T15:01+01:00"
+      "instagram_id": "18120527612042588",
+      "enlace": "https://www.instagram.com/stories/bombero_flash/4041860014062503767",
+      "publicado_en": "2026-11-30T15:01+01:00"
     },
     {
       "id": "historia_preg02_respuesta",
