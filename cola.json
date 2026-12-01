@@ -2189,9 +2189,10 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicando",
       "nota": "Pregunta del día 3/20 (pool fire), respuesta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55. 01-12: sale 1 min después de su pregunta (pedido del dueño).",
-      "tras": "historia_preg03_pregunta"
+      "tras": "historia_preg03_pregunta",
+      "publicando_desde": "2026-12-01T15:20+01:00"
     },
     {
       "id": "historia_preg04_pregunta",
