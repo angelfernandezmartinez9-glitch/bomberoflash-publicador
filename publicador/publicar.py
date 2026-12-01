@@ -14,6 +14,12 @@ Modos:
 Tipos de entrada en cola.json ("tipo"):
   imagen / carrusel  "imagenes": 1 a 10 JPG y "texto"
   historia           "imagenes": [un JPG] o "video": "media/....mp4" (sin texto: Instagram no lo admite)
+
+Historias pegadas (pregunta y respuesta):
+  Una entrada con "tras": "<id>" (o cuyo id acaba en "_respuesta" y existe el mismo id
+  acabado en "_pregunta") sale SIEMPRE justo después de esa: en la misma ejecución,
+  PAUSA_PEGADA_SEG segundos después (60 por defecto) y sin nada entre medias, sea cual
+  sea su "fecha". Nunca sale antes que aquella.
   reel               "video": "media/....mp4" y "texto"; "solo_reels": true para no sacarlo en el feed
 
 Variables de entorno:
@@ -50,6 +56,7 @@ def api():
     host = "graph.facebook.com" if es_token_facebook() else "graph.instagram.com"
     return f"https://{host}/{VERSION}"
 MAX_INTENTOS = 3
+PAUSA_PEGADA = int(os.environ.get("PAUSA_PEGADA_SEG", "60"))
 
 
 class ErrorInstagram(Exception):
@@ -183,6 +190,25 @@ def guardar_cola(cola):
         f.write("\n")
 
 
+def va_tras(cola, post):
+    """Id del post al que va pegado (la pregunta de una respuesta) o None."""
+    if post.get("tras"):
+        return post["tras"]
+    pid = post.get("id", "")
+    if pid.endswith("_respuesta"):
+        pregunta = pid[: -len("_respuesta")] + "_pregunta"
+        if buscar_post(cola, pregunta):
+            return pregunta
+    return None
+
+
+def pegados_a(cola, post_id):
+    """Posts pendientes que tienen que salir justo después de post_id."""
+    return [p for p in cola["posts"]
+            if p.get("estado", "pendiente") == "pendiente" and va_tras(cola, p) == post_id
+            and ("redes" not in p or "instagram" in p["redes"])]  # los de solo TikTok no van a Instagram
+
+
 def pendientes_para_ahora(cola):
     zona = ZoneInfo(cola.get("zona", "Europe/Madrid"))
     ahora = datetime.now(zona)
@@ -190,6 +216,9 @@ def pendientes_para_ahora(cola):
     for post in cola["posts"]:
         if post.get("estado", "pendiente") != "pendiente":
             continue
+        previo = va_tras(cola, post)
+        if previo and (buscar_post(cola, previo) or {}).get("estado") != "publicado":
+            continue  # la respuesta nunca sale antes que su pregunta; sale pegada a ella
         if "redes" in post and "instagram" not in post["redes"]:
             continue  # solo para TikTok (publicador/tiktok.py)
         fecha = datetime.strptime(post["fecha"], "%Y-%m-%d %H:%M").replace(tzinfo=zona)
@@ -306,9 +335,30 @@ def modo_publicar(simular=False):
         # Aún sin conectar Instagram (CONFIGURAR.md): esperar sin dar error cada hora.
         resumen(f"Esperando el token de Instagram. Hay {len(listos)} post(s) listos; saldrán cuando esté configurado.")
         return 0
+    # Cada post lleva detrás, en el acto, los que van pegados a él (la respuesta tras su pregunta).
+    pegada = set()
+    ordenados = []
+    for post in listos:
+        if post["id"] in {p["id"] for p in ordenados}:
+            continue
+        ordenados.append(post)
+        for p in pegados_a(cola, post["id"]):
+            ordenados = [x for x in ordenados if x["id"] != p["id"]] + [p]
+            pegada.add(p["id"])
+    listos = ordenados
     uid = None if simular else id_cuenta()
     fallos = 0
+    publicados = set()
     for post in listos:
+        if post["id"] in pegada:
+            previo = va_tras(cola, post)
+            if not simular and previo not in publicados and (buscar_post(cola, previo) or {}).get("estado") != "publicado":
+                resumen(f"{post['id']} espera a que salga {previo}.")
+                continue
+            if simular:
+                resumen(f"[simulación] {PAUSA_PEGADA} s después, pegada a {previo}:")
+            elif previo in publicados:
+                time.sleep(PAUSA_PEGADA)
         if simular:
             archivos = [post["video"]] if post.get("video") else post.get("imagenes", [])
             resumen(f"[simulación] {post['fecha']} · {post.get('tipo', 'imagen')} · {post['id']} · {len(archivos)} archivo(s)")
@@ -373,6 +423,7 @@ def modo_publicar(simular=False):
             p.pop("publicando_desde", None)
             return True
 
+        publicados.add(post["id"])
         try:
             cambiar_en_remoto(hecho, f"Cola: publicado {post['id']}")
         except ErrorGuardado as g:
