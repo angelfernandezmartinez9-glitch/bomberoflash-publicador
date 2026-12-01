@@ -32,6 +32,7 @@ import json
 import os
 import sys
 import unicodedata
+import urllib.parse
 from datetime import datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -41,6 +42,7 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ESTADO = os.path.join(RAIZ, "estado", "comentarios_respondidos.json")
 DESDE = os.environ.get("DESDE", "2026-11-29")
 MAX_PRIVADOS = int(os.environ.get("MAX_PRIVADOS", "40"))
+DIAS_VIGILANCIA = 60  # cuántos días se vigila cada post
 DIAS_VENTANA = 7  # Instagram no deja responder en privado a comentarios de más de 7 días
 
 CUENTA = "bombero_flash"
@@ -76,7 +78,7 @@ def cargar_estado():
 
 
 def guardar_estado(estado):
-    limite = (datetime.now(timezone.utc) - timedelta(days=30)).strftime("%Y-%m-%d")
+    limite = (datetime.now(timezone.utc) - timedelta(days=DIAS_VIGILANCIA + 10)).strftime("%Y-%m-%d")
     for clave in ("comentarios", "personas"):
         estado[clave] = {h: d for h, d in sorted(estado[clave].items()) if d >= limite}
     os.makedirs(os.path.dirname(ESTADO), exist_ok=True)
@@ -112,7 +114,7 @@ def posts_vigilados(cola):
         except ValueError:
             continue
         # Un post viejo puede recibir comentarios nuevos; se vigila 60 días.
-        if ahora - cuando > timedelta(days=60):
+        if ahora - cuando > timedelta(days=DIAS_VIGILANCIA):
             continue
         vigilados.append(post)
     return vigilados
@@ -124,7 +126,11 @@ def comentarios(media_id):
     siguiente = datos.get("paging", {}).get("next")
     paginas = 0
     while siguiente and paginas < 10:
-        datos = llamar("GET", siguiente)
+        # La URL «next» ya trae sus parámetros (cursor, token): se separan para que llamar() los rearme bien.
+        partes = urllib.parse.urlsplit(siguiente)
+        params = dict(urllib.parse.parse_qsl(partes.query))
+        params.pop("access_token", None)
+        datos = llamar("GET", f"{partes.scheme}://{partes.netloc}{partes.path}", **params)
         lista.extend(datos.get("data", []))
         siguiente = datos.get("paging", {}).get("next")
         paginas += 1
