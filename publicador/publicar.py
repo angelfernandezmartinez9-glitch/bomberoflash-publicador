@@ -205,7 +205,8 @@ def va_tras(cola, post):
 def pegados_a(cola, post_id):
     """Posts pendientes que tienen que salir justo después de post_id."""
     return [p for p in cola["posts"]
-            if p.get("estado", "pendiente") == "pendiente" and va_tras(cola, p) == post_id]
+            if p.get("estado", "pendiente") == "pendiente" and va_tras(cola, p) == post_id
+            and ("redes" not in p or "instagram" in p["redes"])]  # los de solo TikTok no van a Instagram
 
 
 def pendientes_para_ahora(cola):
