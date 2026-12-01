@@ -2174,9 +2174,11 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "publicando",
+      "estado": "publicado",
       "nota": "Pregunta del día 3/20 (pool fire), pregunta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55.",
-      "publicando_desde": "2026-12-01T15:01+01:00"
+      "instagram_id": "18006238949796414",
+      "enlace": "https://www.instagram.com/stories/bombero_flash/4042584804406649625",
+      "publicado_en": "2026-12-01T15:01+01:00"
     },
     {
       "id": "historia_preg03_respuesta",
