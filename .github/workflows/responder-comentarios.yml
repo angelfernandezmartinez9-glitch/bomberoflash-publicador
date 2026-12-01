@@ -1,0 +1,60 @@
+name: Privado a quien comenta
+
+on:
+  schedule:
+    # Cada 10 minutos (GitHub a veces lo retrasa unos minutos). El repositorio es público: no gasta minutos de pago.
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "responder o comprobar (comprobar no manda nada)"
+        required: true
+        default: "comprobar"
+        type: choice
+        options: [responder, comprobar]
+  push:
+    # Solo para probar desde la rama de trabajo: en ella nunca manda privados.
+    branches: [claude/project-thread-8hygms]
+    paths: [publicador/responder_comentarios.py, .github/workflows/responder-comentarios.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: responder-comentarios
+  cancel-in-progress: false
+
+jobs:
+  responder:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Responder comentarios
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          MODO="${{ github.event.inputs.modo || 'responder' }}"
+          if [ "${{ github.event_name }}" = "push" ]; then MODO=comprobar; fi
+          if [ "$MODO" = "comprobar" ]; then
+            python publicador/responder_comentarios.py --comprobar
+          else
+            python publicador/responder_comentarios.py
+          fi
+
+      - name: Guardar a quién se ha respondido
+        if: always() && github.event_name != 'push'
+        run: |
+          if [ -n "$(git status --porcelain -- estado)" ]; then
+            git config user.name "publicador-bomberoflash"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add estado
+            git commit -m "Comentarios: privados mandados"
+            for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+          fi
