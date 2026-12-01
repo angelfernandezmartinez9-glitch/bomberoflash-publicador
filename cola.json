@@ -1859,7 +1859,10 @@
       "estado": "pendiente",
       "palabra_linkdm": "MAPA",
       "portada_ms": 1000,
-      "nota": "Reel de la app/Telegram (hilo «Crear vídeos enseñando la app y el Telegram», cuenta demo). Programado 25-11 a petición del propietario. Final rehecho sin «gratis»: prueba de 7 días."
+      "nota": "Reel de la app/Telegram (hilo «Crear vídeos enseñando la app y el Telegram», cuenta demo). Programado 25-11 a petición del propietario. Final rehecho sin «gratis»: prueba de 7 días.",
+      "privado": {
+        "titulo": "¡Gracias por comentar! 🔥 ¿De qué comunidad opositas? Contéstame"
+      }
     },
     {
       "id": "reel_40_grupo",
@@ -1872,7 +1875,15 @@
       "estado": "pendiente",
       "palabra_linkdm": "GRUPO",
       "portada_ms": 1000,
-      "nota": "Reel de la app/Telegram (hilo «Crear vídeos enseñando la app y el Telegram», cuenta demo). Programado 25-11 a petición del propietario."
+      "nota": "Reel de la app/Telegram (hilo «Crear vídeos enseñando la app y el Telegram», cuenta demo). Programado 25-11 a petición del propietario.",
+      "privado": {
+        "enlace": "https://t.me/bomberoflash",
+        "titulo": "¡Aquí tienes el grupo de Telegram! 📲 Entra y te llega la próxima pregunta",
+        "subtitulo": "Preguntas de examen oficial cada día, gratis.",
+        "boton": "Entrar al grupo",
+        "imagen": "",
+        "texto": "¡Aquí tienes el grupo de Telegram! 📲 {url}\n\nPreguntas de examen oficial a las 10:00 y a las 16:00, pregunta de libro a las 21:00 y reto el domingo. Gratis."
+      }
     },
     {
       "id": "reel_41_temas",

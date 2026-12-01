@@ -144,13 +144,35 @@ def toca_responder(post, comentario):
     return not palabra or palabra in normal(comentario.get("text"))
 
 
-def mandar_privado(uid, comentario_id, url):
+def privado_del_post(post):
+    """Mensaje del post: el de la prueba de 7 días, o el propio si cola.json trae «privado».
+
+    «privado» admite: enlace, titulo (máx. 80), subtitulo (máx. 80), boton (máx. 20), imagen
+    (URL; "" para sin imagen) y texto (el de reserva si Instagram no acepta la tarjeta; puede
+    llevar {url}). Lo que falte se toma de la prueba de 7 días.
+    """
+    propio = post.get("privado") or {}
+    url = propio.get("enlace") or URL.format(campana=campana(post))
+    return {
+        "url": url,
+        "titulo": (propio.get("titulo") or TITULO)[:80],
+        "subtitulo": (propio.get("subtitulo") or SUBTITULO)[:80],
+        "boton": (propio.get("boton") or BOTON)[:20],
+        "imagen": propio.get("imagen", IMAGEN),
+        "texto": (propio.get("texto") or TEXTO).replace("{url}", url),
+    }
+
+
+def mandar_privado(uid, comentario_id, m):
     destinatario = json.dumps({"comment_id": comentario_id})
-    tarjeta = {"attachment": {"type": "template", "payload": {"template_type": "generic", "elements": [{
-        "title": TITULO, "subtitle": SUBTITULO, "image_url": IMAGEN,
-        "default_action": {"type": "web_url", "url": url},
-        "buttons": [{"type": "web_url", "url": url, "title": BOTON}],
-    }]}}}
+    elemento = {
+        "title": m["titulo"], "subtitle": m["subtitulo"],
+        "default_action": {"type": "web_url", "url": m["url"]},
+        "buttons": [{"type": "web_url", "url": m["url"], "title": m["boton"]}],
+    }
+    if m["imagen"]:
+        elemento["image_url"] = m["imagen"]
+    tarjeta = {"attachment": {"type": "template", "payload": {"template_type": "generic", "elements": [elemento]}}}
     try:
         llamar("POST", f"{uid}/messages", recipient=destinatario, message=json.dumps(tarjeta, ensure_ascii=False))
         return "tarjeta"
@@ -158,7 +180,7 @@ def mandar_privado(uid, comentario_id, url):
         if "template" not in str(e).lower() and "attachment" not in str(e).lower() and "(#100)" not in str(e):
             raise
     llamar("POST", f"{uid}/messages", recipient=destinatario,
-           message=json.dumps({"text": TEXTO.format(url=url)}, ensure_ascii=False))
+           message=json.dumps({"text": m["texto"]}, ensure_ascii=False))
     return "texto"
 
 
@@ -204,9 +226,8 @@ def principal(comprobar=False):
             nuevos += 1
             if comprobar or enviados >= MAX_PRIVADOS:
                 continue
-            url = URL.format(campana=campana(post))
             try:
-                forma = mandar_privado(uid, c["id"], url)
+                forma = mandar_privado(uid, c["id"], privado_del_post(post))
                 formas[forma] = formas.get(forma, 0) + 1
                 enviados += 1
             except ErrorInstagram as e:
