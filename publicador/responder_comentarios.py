@@ -23,6 +23,7 @@ Modos:
   python publicador/responder_comentarios.py              responde lo que toque
   python publicador/responder_comentarios.py --comprobar  lee los comentarios y dice cuántos
                                                           respondería, sin mandar nada
+  python publicador/responder_comentarios.py --recientes  solo los posts de los últimos 3 días
 
 Variables de entorno: IG_ACCESS_TOKEN, IG_USER_ID (opcional), IG_API_VERSION,
 DESDE (por defecto 2026-11-29), MAX_PRIVADOS (por defecto 40 por ejecución).
@@ -95,8 +96,12 @@ def campana(post):
     return normal(base.split("-", 1)[-1] if base[:1].isdigit() else base)[:30] or "comentario"
 
 
-def posts_vigilados(cola):
-    """Posts y reels publicados desde DESDE y en los últimos días (comentarios aún contestables)."""
+def posts_vigilados(cola, solo_recientes=False):
+    """Posts y reels publicados desde DESDE y en los últimos días (comentarios aún contestables).
+
+    Con solo_recientes, solo los de los últimos 3 días (las pasadas rápidas; los viejos reciben
+    pocos comentarios y se miran cada varias pasadas, para no gastar llamadas a Instagram).
+    """
     ahora = datetime.now(timezone.utc)
     vigilados = []
     for post in cola["posts"]:
@@ -115,6 +120,8 @@ def posts_vigilados(cola):
             continue
         # Un post viejo puede recibir comentarios nuevos; se vigila 60 días.
         if ahora - cuando > timedelta(days=DIAS_VIGILANCIA):
+            continue
+        if solo_recientes and ahora - cuando > timedelta(days=3):
             continue
         vigilados.append(post)
     return vigilados
@@ -184,7 +191,7 @@ def mandar_privado(uid, comentario_id, m):
     return "texto"
 
 
-def principal(comprobar=False):
+def principal(comprobar=False, solo_recientes=False):
     if not os.environ.get("IG_ACCESS_TOKEN"):
         print("Falta IG_ACCESS_TOKEN: no hago nada.")
         return 0
@@ -193,7 +200,7 @@ def principal(comprobar=False):
     estado = cargar_estado()
     hoy = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     limite_comentario = datetime.now(timezone.utc) - timedelta(days=DIAS_VENTANA)
-    vigilados = posts_vigilados(cola)
+    vigilados = posts_vigilados(cola, solo_recientes)
     print(f"Posts vigilados: {len(vigilados)} (publicados desde {DESDE}).")
 
     enviados = errores = ya = 0
@@ -249,4 +256,4 @@ def principal(comprobar=False):
 
 
 if __name__ == "__main__":
-    sys.exit(principal(comprobar="--comprobar" in sys.argv))
+    sys.exit(principal(comprobar="--comprobar" in sys.argv, solo_recientes="--recientes" in sys.argv))
