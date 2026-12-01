@@ -215,11 +215,6 @@ def principal(comprobar=False):
 
     if comprobar:
         print("Modo comprobar: no he mandado nada.")
-        try:
-            llamar("GET", "me/conversations", platform="instagram", limit=1)
-            print("Permiso de mensajes: OK.")
-        except ErrorInstagram as e:
-            print(f"Permiso de mensajes: puede faltar ({e}).")
     else:
         guardar_estado(estado)
     print(f"Privados mandados: {enviados} {formas or ''}; ya atendidos: {ya}; errores: {errores}.")
