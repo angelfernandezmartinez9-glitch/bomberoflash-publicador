@@ -2707,6 +2707,45 @@
       "estado": "pendiente",
       "portada_ms": 10500,
       "nota": "Reel PUERTA (entrar sin orden del juez), estilo dibujos copiado de la referencia DgXCYFXNE4J. Aprobado por el usuario 01-12 10:39."
+    },
+    {
+      "id": "reel_52_colapso",
+      "fecha": "2026-12-02 17:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-52-colapso.mp4",
+      "imagenes": [],
+      "texto": "¿Por qué un bombero sale de un piso en llamas solo porque una puerta se ha atascado? 🚪🔥\n\nNo está fallando: está leyendo una SEÑAL DE COLAPSO. Con el calor, vigas y forjados se deforman, el marco se tuerce y la puerta deja de abrir.\n\nOtras señales que caen en el test de bombero:\n🔊 Crujidos y chasquidos\n⚡ Grietas que crecen\n💥 Spalling: el hormigón estalla y deja la armadura a la vista\n💧 El agua de extinción pesa: 1 cm de agua en 1 m² = 10 kg. Un salón de 20 m² con 5 cm de agua = 1.000 kg más sobre el forjado.\n\nSi ves las señales: se sale… o no se entra.\n\nEl spalling ha caído en exámenes de Almería 2021, Granada 2018, Soria 2025 y Santander 2026.\n\n¿De qué comunidad opositas? 👇\nComenta «COLAPSO» y te mando la prueba de 7 días de Bombero Flash: más de 500 exámenes reales.\n\nFuentes: temario oficial de bombero, tema de construcción y señales de colapso (comportamiento de estructuras ante el fuego); exámenes oficiales de Almería 2021, Granada 2018, Soria 2025 y Santander 2026; densidad del agua (1 litro = 1 kg; 1 cm × 1 m² = 10 litros).\n\n#oposicionesbombero #bomberos #testdebombero #opositores #bomberoflash",
+      "ia": false,
+      "estado": "pendiente",
+      "palabra_linkdm": "COLAPSO",
+      "portada_ms": 6600,
+      "nota": "Reel COLAPSO (señales de colapso, tema 20), estilo dibujos. Hecho 01-12."
+    },
+    {
+      "id": "reel_53_zonas",
+      "fecha": "2026-12-02 21:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-53-zonas.mp4",
+      "imagenes": [],
+      "texto": "Un camión de mercancías peligrosas pierde líquido. ¿Dónde montas la descontaminación? 🚛☣️\n\n❌ Zona fría: punto perdido.\n✅ Zona TEMPLADA (la estación o corredor de descontaminación va ahí).\n\nMás cosas que caen en el test de bombero:\n🚑 Sanitarios y mando (PMA): zona fría\n⚠️ Solo en la zona fría puede haber personal sin EPI\n📏 Zona caliente: como regla general unos 50 m… medidos desde el BORDE del charco, no desde el centro\n\nHa caído en Granada 2025, Soria 2019, Córdoba 2021 y Sevilla 2024.\n\n¿De qué comunidad opositas? 👇\nComenta «ZONAS» y te mando la prueba de 7 días de Bombero Flash: más de 500 exámenes reales.\n\nFuentes: temario oficial de bombero, tema de mercancías peligrosas (zonificación: caliente, templada y fría); exámenes oficiales de Granada 2025 y 2018, Soria 2019, Córdoba 2021, Sevilla 2024 y Granada 2020.\n\n#oposicionesbombero #bomberos #testdebombero #mercanciaspeligrosas #bomberoflash",
+      "ia": false,
+      "estado": "pendiente",
+      "palabra_linkdm": "ZONAS",
+      "portada_ms": 10800,
+      "nota": "Reel ZONAS (zonificación en mercancías peligrosas, tema 12), estilo dibujos. Hecho 01-12."
+    },
+    {
+      "id": "reel_54_columna",
+      "fecha": "2026-12-03 13:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-54-columna.mp4",
+      "imagenes": [],
+      "texto": "Piso 12 ardiendo… y los bomberos no tienden mangueras por la escalera desde la calle. ¿Por qué? 🏢🔥\n\nPorque el edificio ya tiene su tubería: la COLUMNA SECA.\n💧 Está vacía y es de uso exclusivo de los bomberos\n🚒 La autobomba la llena desde la calle, a menos de 18 m de la toma\n\nLa trampa del examen: ¿en qué plantas tiene salida?\n✅ En las plantas pares hasta la octava… y en todas a partir de ahí.\n🧮 Edificio de 12 plantas = 8 salidas (2, 4, 6, 8, 9, 10, 11 y 12)\n\nHa caído en Almería 2021, Zaragoza 2016, Teruel 2025 y Córdoba 2022.\n\n¿Lo sabías? 👇\nComenta «COLUMNA» y te mando la prueba de 7 días de Bombero Flash: más de 500 exámenes reales.\n\nFuentes: RD 513/2017, Reglamento de Instalaciones de Protección contra Incendios (columna seca); CTE DB SI 5 (acceso del equipo de bombeo a menos de 18 m de la toma); exámenes oficiales de Almería 2021, Zaragoza 2016, Teruel 2025, Córdoba 2022 y Granada 2018.\n\n#oposicionesbombero #bomberos #testdebombero #columnaseca #bomberoflash",
+      "ia": false,
+      "estado": "pendiente",
+      "palabra_linkdm": "COLUMNA",
+      "portada_ms": 22600,
+      "nota": "Reel COLUMNA SECA (tema 6), estilo dibujos. Hecho 01-12."
     }
   ]
 }
