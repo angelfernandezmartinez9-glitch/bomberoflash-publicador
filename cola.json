@@ -2821,6 +2821,20 @@
         "instagram"
       ],
       "nota": "Primer REEL DE PRUEBA (solo no seguidores): el backdraft real aprobado el 28-11 con gancho nuevo «¿Flashover o backdraft?» en los 3 primeros segundos. Prueba de la función trial reels (PR #68)."
+    },
+    {
+      "id": "reel_58_ventilador",
+      "fecha": "2026-12-05 13:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-58-ventilador.mp4",
+      "imagenes": [],
+      "texto": "Si ves a un bombero metiendo aire con un ventilador en una casa en llamas… no se ha vuelto loco 🌀🔥\n\nVentilación por presión positiva (VPP), como cae en el test de bombero:\n1️⃣ Antes de arrancar el ventilador, se abre la salida de humos (Almería Poniente 2023).\n2️⃣ El ventilador, a barlovento: con el viento a su espalda (Cádiz 2022, 2023 y 2026).\n💡 Curiosidad: con viento a favor de más de fuerza 4 Beaufort, el ventilador casi no aporta nada (Cádiz 2017).\n3️⃣ El cono de aire debe tapar toda la puerta. Si no la sella, o la salida es más pequeña que la entrada, el humo vuelve hacia la entrada: es el «cortocircuito» (Navarra 2017, La Rioja 2017).\n📏 Bien hecha, es eficaz hasta 300 m en un recinto cerrado y sin obstáculos (Linares 2019).\n\n⚠️ La trampa: en la VPP ofensiva el aire atraviesa el foco y puede hacer crecer el incendio, así que va coordinada con el agua (Soria 2023 y 2025). En la defensiva el aire no atraviesa el foco: limpia escaleras y pasillos (Navarra 2023, León 2022, Segovia 2023).\n\n¿De qué comunidad opositas? 👇\nComenta «VENTILADOR» y te mando la prueba de 7 días de Bombero Flash: más de 500 exámenes reales.\n\nFuentes: temario oficial de bombero, tema de ventilación en incendios de interior (VPP ofensiva y defensiva, colocación del ventilador, cortocircuito). Exámenes oficiales de Almería Poniente 2023, Consorcio de Cádiz 2017/2022/2023/2026, Navarra 2017 y 2023, La Rioja 2017 (cabo), Linares 2019, Diputación de Soria 2023 y 2025, Diputación de León 2022 y Ayto. de Segovia 2023.\n\n#oposicionesbombero #bomberos #testdebombero #incendios #bomberoflash",
+      "ia": false,
+      "estado": "pendiente",
+      "palabra_linkdm": "VENTILADOR",
+      "portada_ms": 5000,
+      "comentario": "¿Sabrías decir qué se abre primero en una VPP, la entrada o la salida? 👀🌀 Comenta VENTILADOR y te mando 7 días gratis con más de 500 exámenes reales.",
+      "nota": "Reel VENTILADOR (VPP), estilo dibujos. El dueño lo dio por bueno el 02-12."
     }
   ]
 }
