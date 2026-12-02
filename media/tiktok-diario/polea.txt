@@ -1,0 +1,18 @@
+Sube 100 kilos haciendo la fuerza de 50. No es más fuerte: lleva una POLEA MÓVIL 💪
+
+🔧 Polea fija: tiras de 100 kg. Solo cambia la dirección.
+🔧 Polea móvil: la carga cuelga de 2 tramos de cuerda → 100 ÷ 2 = 50 kg… pero para subirla 1 m recoges 2 m de cuerda.
+
+⚠️ La trampa del examen: «tres poleas móviles» no siempre da lo mismo.
+• Oviedo 2025: 200 kg con 3 móviles, una tirando de otra (potencial) → 200 ÷ 2 ÷ 2 ÷ 2 = 25 kg
+• Ibiza 2025: 180 kg con 3 fijas y 3 móviles en el mismo polipasto (factorial) → 6 tramos → 30 kg
+Antes de contestar, mira cómo van montadas.
+
+Las poleas también han caído en Santiago 2024 y Barcelona 2019.
+
+📍 ¿De qué comunidad opositas?
+🔗 Más de 500 exámenes reales en Bombero Flash: pruébala 7 días, enlace en mi perfil.
+
+📚 Fuentes: temario oficial de bombero, tema de física (máquinas simples: polea fija F = R, polea móvil F = R/2, polipasto factorial F = R/2n, potencial F = R/2ⁿ); exámenes oficiales Ayto. de Oviedo 2025, Consell de Ibiza 2025, Ayto. de Santiago 2024 y Generalitat de Cataluña 2019.
+
+#oposicionesbombero #bomberos #testdebombero #opositores #bomberoflash
