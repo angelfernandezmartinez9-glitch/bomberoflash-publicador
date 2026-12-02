@@ -145,6 +145,12 @@ def publicar_post(post, uid):
             # Fotograma de portada (milisegundos desde el inicio). Sin él, Instagram
             # elige uno al azar y a veces sale una palabra suelta de los subtítulos.
             extra["thumb_offset"] = int(post["portada_ms"])
+        if post.get("prueba"):
+            # Reel de prueba: Instagram lo enseña solo a quien NO nos sigue.
+            # "auto" (o true): si funciona bien, Instagram lo pasa solo a los seguidores
+            # (SS_PERFORMANCE). "manual": se queda de prueba hasta pasarlo a mano en la app.
+            estrategia = "MANUAL" if str(post["prueba"]).lower() == "manual" else "SS_PERFORMANCE"
+            extra["trial_params"] = json.dumps({"graduation_strategy": estrategia})
         contenedor = llamar("POST", f"{uid}/media", media_type="REELS", video_url=video,
                             caption=post.get("texto", ""),
                             share_to_feed="false" if post.get("solo_reels") else "true",
