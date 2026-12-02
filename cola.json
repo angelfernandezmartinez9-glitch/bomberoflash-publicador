@@ -1887,7 +1887,15 @@
       "nota": "Reel de la app/Telegram (hilo «Crear vídeos enseñando la app y el Telegram», cuenta demo). Programado 25-11 a petición del propietario.",
       "instagram_id": "17930368914436285",
       "enlace": "https://www.instagram.com/reel/DgdXXTFhNG5/",
-      "publicado_en": "2026-12-02T21:02+01:00"
+      "publicado_en": "2026-12-02T21:02+01:00",
+      "privado": {
+        "titulo": "¡Aquí tienes el grupo de Telegram! 🔥",
+        "subtitulo": "Preguntas de examen oficial cada día, gratis.",
+        "boton": "Entrar al grupo",
+        "url": "https://t.me/bomberoflash",
+        "texto": "¡Gracias por comentar! 🔥 Aquí tienes el grupo de Telegram de Bombero Flash, gratis: {url}\n\nCada día preguntas de examen oficial, explicaciones y ranking. ¿Para qué convocatoria te preparas?"
+      },
+      "comentario": "¿Te imaginas tener cada día preguntas de examen oficial de bombero en el móvil, gratis? 👀🚒 Comenta GRUPO y te paso el enlace del grupo de Telegram."
     },
     {
       "id": "reel_41_temas",
