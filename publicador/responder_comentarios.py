@@ -176,14 +176,14 @@ COMENTARIO_SIN_PALABRA = ("¿Te imaginas tener más de 500 exámenes reales de b
 
 def comentario_propio(post):
     """Texto del comentario que la cuenta deja en su propio post (para fijarlo luego en la app).
-    Campo «comentario» en cola.json; false = ninguno. Por defecto, solo en reels desde COMENTARIO_DESDE."""
+    Campo «comentario» en cola.json; false = ninguno. Por defecto, en todo post (no historias) desde COMENTARIO_DESDE (regla del dueño, 2-12)."""
     texto = post.get("comentario")
     if texto is False:
         return None
     if texto:
         return texto
     publicado = (post.get("publicado_en") or post.get("fecha", ""))[:10]
-    if post.get("tipo") != "reel" or publicado < COMENTARIO_DESDE:
+    if post.get("tipo") == "historia" or publicado < COMENTARIO_DESDE:
         return None
     palabra = (post.get("palabra_linkdm") or "").strip().upper()
     return COMENTARIO_DEFECTO.format(palabra=palabra) if palabra else COMENTARIO_SIN_PALABRA
