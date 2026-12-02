@@ -74,12 +74,13 @@ def cargar_estado():
         estado = {}
     estado.setdefault("comentarios", {})
     estado.setdefault("personas", {})
+    estado.setdefault("propios", {})
     return estado
 
 
 def guardar_estado(estado):
     limite = (datetime.now(timezone.utc) - timedelta(days=DIAS_VIGILANCIA + 10)).strftime("%Y-%m-%d")
-    for clave in ("comentarios", "personas"):
+    for clave in ("comentarios", "personas", "propios"):
         estado[clave] = {h: d for h, d in sorted(estado[clave].items()) if d >= limite}
     os.makedirs(os.path.dirname(ESTADO), exist_ok=True)
     with open(ESTADO, "w", encoding="utf-8") as f:
@@ -144,12 +145,16 @@ def toca_responder(post, comentario):
     return not palabra or palabra in normal(comentario.get("text"))
 
 
-def mandar_privado(uid, comentario_id, url):
+def mandar_privado(uid, comentario_id, url, propio=None):
+    """Manda la tarjeta. «propio» (campo «privado» del post en cola.json) cambia título,
+    subtítulo, botón, enlace, imagen o texto: p. ej. el reel del grupo manda el enlace de Telegram."""
+    p = propio or {}
+    url = p.get("url") or url
     destinatario = json.dumps({"comment_id": comentario_id})
     tarjeta = {"attachment": {"type": "template", "payload": {"template_type": "generic", "elements": [{
-        "title": TITULO, "subtitle": SUBTITULO, "image_url": IMAGEN,
+        "title": p.get("titulo", TITULO), "subtitle": p.get("subtitulo", SUBTITULO), "image_url": p.get("imagen", IMAGEN),
         "default_action": {"type": "web_url", "url": url},
-        "buttons": [{"type": "web_url", "url": url, "title": BOTON}],
+        "buttons": [{"type": "web_url", "url": url, "title": p.get("boton", BOTON)[:20]}],
     }]}}}
     try:
         llamar("POST", f"{uid}/messages", recipient=destinatario, message=json.dumps(tarjeta, ensure_ascii=False))
@@ -158,8 +163,30 @@ def mandar_privado(uid, comentario_id, url):
         if "template" not in str(e).lower() and "attachment" not in str(e).lower() and "(#100)" not in str(e):
             raise
     llamar("POST", f"{uid}/messages", recipient=destinatario,
-           message=json.dumps({"text": TEXTO.format(url=url)}, ensure_ascii=False))
+           message=json.dumps({"text": p.get("texto", TEXTO).format(url=url)}, ensure_ascii=False))
     return "texto"
+
+
+COMENTARIO_DESDE = os.environ.get("COMENTARIO_DESDE", "2026-12-02")
+COMENTARIO_DEFECTO = ("¿Te imaginas tener más de 500 exámenes reales de bombero en el móvil? 👀🚒 "
+                      "Comenta {palabra} y te mando 7 días gratis para probarlo.")
+COMENTARIO_SIN_PALABRA = ("¿Te imaginas tener más de 500 exámenes reales de bombero en el móvil? 👀🚒 "
+                          "Pruébalo 7 días gratis: enlace en la bio.")
+
+
+def comentario_propio(post):
+    """Texto del comentario que la cuenta deja en su propio post (para fijarlo luego en la app).
+    Campo «comentario» en cola.json; false = ninguno. Por defecto, solo en reels desde COMENTARIO_DESDE."""
+    texto = post.get("comentario")
+    if texto is False:
+        return None
+    if texto:
+        return texto
+    publicado = (post.get("publicado_en") or post.get("fecha", ""))[:10]
+    if post.get("tipo") != "reel" or publicado < COMENTARIO_DESDE:
+        return None
+    palabra = (post.get("palabra_linkdm") or "").strip().upper()
+    return COMENTARIO_DEFECTO.format(palabra=palabra) if palabra else COMENTARIO_SIN_PALABRA
 
 
 def principal(comprobar=False):
@@ -183,6 +210,22 @@ def principal(comprobar=False):
             print(f"  {post['id']}: no puedo leer los comentarios ({e}).")
             errores += 1
             continue
+        texto_propio = comentario_propio(post)
+        if texto_propio and post["instagram_id"] not in estado["propios"]:
+            ya_esta = any(str((c.get("from") or {}).get("id", "")) == str(uid) and
+                          normal(c.get("text"))[:40] == normal(texto_propio)[:40] for c in lista)
+            if comprobar:
+                print(f"  {post['id']}: falta el comentario propio.")
+            elif ya_esta:
+                estado["propios"][post["instagram_id"]] = hoy
+            else:
+                try:
+                    llamar("POST", f"{post['instagram_id']}/comments", message=texto_propio)
+                    estado["propios"][post["instagram_id"]] = hoy
+                    print(f"  {post['id']}: comentario propio publicado (fíjalo desde la app).")
+                except ErrorInstagram as e:
+                    errores += 1
+                    print(f"  {post['id']}: no se pudo poner el comentario propio ({e}).")
         nuevos = 0
         for c in lista:
             autor = c.get("from") or {}
@@ -206,7 +249,7 @@ def principal(comprobar=False):
                 continue
             url = URL.format(campana=campana(post))
             try:
-                forma = mandar_privado(uid, c["id"], url)
+                forma = mandar_privado(uid, c["id"], url, post.get("privado"))
                 formas[forma] = formas.get(forma, 0) + 1
                 enviados += 1
             except ErrorInstagram as e:

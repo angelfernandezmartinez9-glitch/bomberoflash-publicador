@@ -8,6 +8,8 @@ Para ponerlo en marcha, sigue [CONFIGURAR.md](CONFIGURAR.md) (una sola vez).
 
 - `cola.json` guarda cada post: fecha y hora (hora de Madrid), imágenes, texto y estado (`pendiente`, `publicado` o `error`).
 - En un reel, `"portada_ms"` elige el fotograma de portada (milisegundos desde el inicio, p. ej. `4000`). Sin él, Instagram pone uno al azar.
+- Comentario propio: tras publicar, el «Privado a quien comenta» deja un comentario de la cuenta en cada reel (desde el 2-12) con una pregunta y la palabra. `"comentario": "texto"` lo cambia; `false` lo quita. Instagram no deja fijarlo por la API: se fija desde la app (mantener pulsado → Fijar).
+- `"privado": {"titulo","subtitulo","boton","url","texto"}` cambia el privado que recibe quien comenta ese post (p. ej. el reel del grupo manda el enlace de Telegram).
 - En un reel, `"prueba": true` lo publica como **reel de prueba** (solo lo ven quienes no nos siguen). Con `true` o `"auto"`, si funciona bien Instagram lo pasa solo a los seguidores; con `"manual"` se queda de prueba hasta pasarlo desde la app. Ojo: no lleva `share_to_feed` útil y Meta da errores si se suben más de ~4 de prueba al día.
 - `media/` guarda las imágenes en JPEG, que es el único formato que acepta Instagram por esta vía.
 - `.github/workflows/publicar.yml` se ejecuta en los servidores de GitHub, publica el post que toque y apunta en `cola.json` que ya salió, con su enlace.
