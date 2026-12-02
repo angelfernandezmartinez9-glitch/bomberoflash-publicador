@@ -2226,9 +2226,10 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicando",
       "nota": "Pregunta del día 4/20 (llama de potasio), respuesta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55. 01-12: sale 1 min después de su pregunta (pedido del dueño).",
-      "tras": "historia_preg04_pregunta"
+      "tras": "historia_preg04_pregunta",
+      "publicando_desde": "2026-12-02T15:03+01:00"
     },
     {
       "id": "historia_preg05_pregunta",
