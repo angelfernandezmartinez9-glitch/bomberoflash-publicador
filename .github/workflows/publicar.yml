@@ -1,4 +1,4 @@
-name: Publicar en Instagram y TikTok
+name: Publicar en Instagram, TikTok y YouTube
 
 on:
   # Activo. Mientras no esté el token de Instagram (CONFIGURAR.md), cada ejecución termina sin hacer nada.
@@ -69,6 +69,14 @@ jobs:
           fi
           printf '%s' "$NUEVO" | gh secret set TIKTOK_REFRESH_TOKEN --repo "$GITHUB_REPOSITORY"
           echo "Clave de TikTok renovada y guardada."
+
+      - name: Subir los reels a YouTube Shorts
+        if: always()
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python publicador/youtube.py --${{ github.event.inputs.modo || 'publicar' }}
 
       - name: Guardar el estado de la cola
         if: always()
