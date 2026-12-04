@@ -1,39 +1,33 @@
 name: Privado a quien comenta
 
-# GitHub se salta o retrasa horas las ejecuciones programadas de este repositorio (ver reloj.yml).
-# Por eso este trabajo se queda despierto hasta 5 h 30 min mirando los comentarios cada 3 minutos
-# y, al acabar, se vuelve a lanzar a sí mismo. Es gratis porque el repositorio es público.
-# Para pararlo: Actions → «Privado a quien comenta» → «…» → Disable workflow.
-
 on:
+  schedule:
+    # Cada 10 minutos (GitHub a veces lo retrasa unos minutos). El repositorio es público: no gasta minutos de pago.
+    - cron: "*/10 * * * *"
   workflow_dispatch:
     inputs:
       modo:
         description: "responder o comprobar (comprobar no manda nada)"
         required: true
-        default: "responder"
+        default: "comprobar"
         type: choice
         options: [responder, comprobar]
-  schedule:
-    # Solo de respaldo, por si la cadena se corta: GitHub no garantiza la hora.
-    - cron: "17 */3 * * *"
   push:
     # Solo para probar desde la rama de trabajo: en ella nunca manda privados.
     branches: [claude/project-thread-8hygms]
     paths: [publicador/responder_comentarios.py, .github/workflows/responder-comentarios.yml]
 
 permissions:
-  actions: write
   contents: write
 
 concurrency:
-  group: responder-comentarios-${{ github.event_name == 'push' && 'prueba' || 'main' }}
+  group: responder-comentarios
   cancel-in-progress: false
 
 jobs:
   responder:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
 
@@ -41,39 +35,26 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Comprobar sin mandar nada
-        if: github.event_name == 'push' || github.event.inputs.modo == 'comprobar'
-        env:
-          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
-          IG_USER_ID: ${{ secrets.IG_USER_ID }}
-        run: python publicador/responder_comentarios.py --comprobar
-
-      - name: Responder cada 3 minutos durante 5 h 20 min
-        if: github.event_name != 'push' && github.event.inputs.modo != 'comprobar'
+      - name: Responder comentarios
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: |
-          git config user.name "publicador-bomberoflash"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          fin=$(( $(date +%s) + 320*60 ))
-          pasada=0
-          while [ "$(date +%s)" -lt "$fin" ]; do
-            git pull -q --rebase || true
-            # Los posts de los últimos 3 días, en cada pasada; todos, una de cada diez.
-            if [ $(( pasada % 10 )) -eq 0 ]; then extra=""; else extra="--recientes"; fi
-            python publicador/responder_comentarios.py $extra || echo "Pasada $pasada con error; sigo."
-            if [ -n "$(git status --porcelain -- estado)" ]; then
-              git add estado
-              git commit -q -m "Comentarios: privados mandados"
-              for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
-            fi
-            pasada=$(( pasada + 1 ))
-            sleep 180
-          done
+          MODO="${{ github.event.inputs.modo || 'responder' }}"
+          if [ "${{ github.event_name }}" = "push" ]; then MODO=comprobar; fi
+          if [ "$MODO" = "comprobar" ]; then
+            python publicador/responder_comentarios.py --comprobar
+          else
+            python publicador/responder_comentarios.py
+          fi
 
-      - name: Volver a lanzarse
-        if: github.event_name != 'push' && github.event.inputs.modo != 'comprobar'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh workflow run responder-comentarios.yml --ref main -f modo=responder
+      - name: Guardar a quién se ha respondido
+        if: always() && github.event_name != 'push'
+        run: |
+          if [ -n "$(git status --porcelain -- estado)" ]; then
+            git config user.name "publicador-bomberoflash"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add estado
+            git commit -m "Comentarios: privados mandados"
+            for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+          fi

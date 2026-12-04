@@ -8,6 +8,8 @@ Para ponerlo en marcha, sigue [CONFIGURAR.md](CONFIGURAR.md) (una sola vez).
 
 - `cola.json` guarda cada post: fecha y hora (hora de Madrid), imágenes, texto y estado (`pendiente`, `publicado` o `error`).
 - En un reel, `"portada_ms"` elige el fotograma de portada (milisegundos desde el inicio, p. ej. `4000`). Sin él, Instagram pone uno al azar.
+- Comentario propio: tras publicar, el «Privado a quien comenta» deja un comentario de la cuenta en cada post y reel (no en historias; desde el 2-12) con una pregunta y la palabra. `"comentario": "texto"` lo cambia; `false` lo quita. Instagram no deja fijarlo por la API: se fija desde la app (mantener pulsado → Fijar).
+- `"privado": {"titulo","subtitulo","boton","url","texto"}` cambia el privado que recibe quien comenta ese post (p. ej. el reel del grupo manda el enlace de Telegram).
 - En un reel, `"prueba": true` lo publica como **reel de prueba** (solo lo ven quienes no nos siguen). Con `true` o `"auto"`, si funciona bien Instagram lo pasa solo a los seguidores; con `"manual"` se queda de prueba hasta pasarlo desde la app. Ojo: no lleva `share_to_feed` útil y Meta da errores si se suben más de ~4 de prueba al día.
 - `media/` guarda las imágenes en JPEG, que es el único formato que acepta Instagram por esta vía.
 - `.github/workflows/publicar.yml` se ejecuta en los servidores de GitHub, publica el post que toque y apunta en `cola.json` que ya salió, con su enlace.
@@ -40,3 +42,7 @@ Del 18 de octubre al 13 de noviembre de 2026:
 - 18:00: los 14 apuntes que Metricool ya no pudo publicar en octubre por el límite de 20 posts al mes del plan gratuito (tetraedro, RCP, EBEP, panel naranja, entidades locales, triaje, rollover, Constitución, diferencial, motobombas, Glasgow, Diputación, presión y extintores).
 
 Las ejecuciones automáticas ya están activas: mientras falte el token de Instagram terminan sin hacer nada. En cuanto se guarde el secreto `IG_ACCESS_TOKEN` (CONFIGURAR.md) empieza a publicar. Si el token llega tarde, los posts atrasados salen de uno en uno cada 20 h.
+
+## YouTube Shorts
+
+Cada reel de la cola sale también como Short público en YouTube a su hora (`publicador/youtube.py`, desde `youtube_desde` en `cola.json`). No suben carruseles, historias ni reels de prueba. Campos opcionales por post: `titulo_youtube`, `texto_youtube` y `redes` (sin "youtube" no sale allí). Para conectarlo una vez: [CONFIGURAR_YOUTUBE.md](CONFIGURAR_YOUTUBE.md).

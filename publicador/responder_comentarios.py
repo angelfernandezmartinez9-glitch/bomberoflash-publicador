@@ -23,7 +23,6 @@ Modos:
   python publicador/responder_comentarios.py              responde lo que toque
   python publicador/responder_comentarios.py --comprobar  lee los comentarios y dice cuántos
                                                           respondería, sin mandar nada
-  python publicador/responder_comentarios.py --recientes  solo los posts de los últimos 3 días
 
 Variables de entorno: IG_ACCESS_TOKEN, IG_USER_ID (opcional), IG_API_VERSION,
 DESDE (por defecto 2026-11-29), MAX_PRIVADOS (por defecto 40 por ejecución).
@@ -75,12 +74,13 @@ def cargar_estado():
         estado = {}
     estado.setdefault("comentarios", {})
     estado.setdefault("personas", {})
+    estado.setdefault("propios", {})
     return estado
 
 
 def guardar_estado(estado):
     limite = (datetime.now(timezone.utc) - timedelta(days=DIAS_VIGILANCIA + 10)).strftime("%Y-%m-%d")
-    for clave in ("comentarios", "personas"):
+    for clave in ("comentarios", "personas", "propios"):
         estado[clave] = {h: d for h, d in sorted(estado[clave].items()) if d >= limite}
     os.makedirs(os.path.dirname(ESTADO), exist_ok=True)
     with open(ESTADO, "w", encoding="utf-8") as f:
@@ -96,12 +96,8 @@ def campana(post):
     return normal(base.split("-", 1)[-1] if base[:1].isdigit() else base)[:30] or "comentario"
 
 
-def posts_vigilados(cola, solo_recientes=False):
-    """Posts y reels publicados desde DESDE y en los últimos días (comentarios aún contestables).
-
-    Con solo_recientes, solo los de los últimos 3 días (las pasadas rápidas; los viejos reciben
-    pocos comentarios y se miran cada varias pasadas, para no gastar llamadas a Instagram).
-    """
+def posts_vigilados(cola):
+    """Posts y reels publicados desde DESDE y en los últimos días (comentarios aún contestables)."""
     ahora = datetime.now(timezone.utc)
     vigilados = []
     for post in cola["posts"]:
@@ -120,8 +116,6 @@ def posts_vigilados(cola, solo_recientes=False):
             continue
         # Un post viejo puede recibir comentarios nuevos; se vigila 60 días.
         if ahora - cuando > timedelta(days=DIAS_VIGILANCIA):
-            continue
-        if solo_recientes and ahora - cuando > timedelta(days=3):
             continue
         vigilados.append(post)
     return vigilados
@@ -151,35 +145,17 @@ def toca_responder(post, comentario):
     return not palabra or palabra in normal(comentario.get("text"))
 
 
-def privado_del_post(post):
-    """Mensaje del post: el de la prueba de 7 días, o el propio si cola.json trae «privado».
-
-    «privado» admite: enlace, titulo (máx. 80), subtitulo (máx. 80), boton (máx. 20), imagen
-    (URL; "" para sin imagen) y texto (el de reserva si Instagram no acepta la tarjeta; puede
-    llevar {url}). Lo que falte se toma de la prueba de 7 días.
-    """
-    propio = post.get("privado") or {}
-    url = propio.get("enlace") or URL.format(campana=campana(post))
-    return {
-        "url": url,
-        "titulo": (propio.get("titulo") or TITULO)[:80],
-        "subtitulo": (propio.get("subtitulo") or SUBTITULO)[:80],
-        "boton": (propio.get("boton") or BOTON)[:20],
-        "imagen": propio.get("imagen", IMAGEN),
-        "texto": (propio.get("texto") or TEXTO).replace("{url}", url),
-    }
-
-
-def mandar_privado(uid, comentario_id, m):
+def mandar_privado(uid, comentario_id, url, propio=None):
+    """Manda la tarjeta. «propio» (campo «privado» del post en cola.json) cambia título,
+    subtítulo, botón, enlace, imagen o texto: p. ej. el reel del grupo manda el enlace de Telegram."""
+    p = propio or {}
+    url = p.get("url") or url
     destinatario = json.dumps({"comment_id": comentario_id})
-    elemento = {
-        "title": m["titulo"], "subtitle": m["subtitulo"],
-        "default_action": {"type": "web_url", "url": m["url"]},
-        "buttons": [{"type": "web_url", "url": m["url"], "title": m["boton"]}],
-    }
-    if m["imagen"]:
-        elemento["image_url"] = m["imagen"]
-    tarjeta = {"attachment": {"type": "template", "payload": {"template_type": "generic", "elements": [elemento]}}}
+    tarjeta = {"attachment": {"type": "template", "payload": {"template_type": "generic", "elements": [{
+        "title": p.get("titulo", TITULO), "subtitle": p.get("subtitulo", SUBTITULO), "image_url": p.get("imagen", IMAGEN),
+        "default_action": {"type": "web_url", "url": url},
+        "buttons": [{"type": "web_url", "url": url, "title": p.get("boton", BOTON)[:20]}],
+    }]}}}
     try:
         llamar("POST", f"{uid}/messages", recipient=destinatario, message=json.dumps(tarjeta, ensure_ascii=False))
         return "tarjeta"
@@ -187,11 +163,33 @@ def mandar_privado(uid, comentario_id, m):
         if "template" not in str(e).lower() and "attachment" not in str(e).lower() and "(#100)" not in str(e):
             raise
     llamar("POST", f"{uid}/messages", recipient=destinatario,
-           message=json.dumps({"text": m["texto"]}, ensure_ascii=False))
+           message=json.dumps({"text": p.get("texto", TEXTO).format(url=url)}, ensure_ascii=False))
     return "texto"
 
 
-def principal(comprobar=False, solo_recientes=False):
+COMENTARIO_DESDE = os.environ.get("COMENTARIO_DESDE", "2026-12-02")
+COMENTARIO_DEFECTO = ("¿Te imaginas tener más de 500 exámenes reales de bombero en el móvil? 👀🚒 "
+                      "Comenta {palabra} y te mando 7 días gratis para probarlo.")
+COMENTARIO_SIN_PALABRA = ("¿Te imaginas tener más de 500 exámenes reales de bombero en el móvil? 👀🚒 "
+                          "Pruébalo 7 días gratis: enlace en la bio.")
+
+
+def comentario_propio(post):
+    """Texto del comentario que la cuenta deja en su propio post (para fijarlo luego en la app).
+    Campo «comentario» en cola.json; false = ninguno. Por defecto, en todo post (no historias) desde COMENTARIO_DESDE (regla del dueño, 2-12)."""
+    texto = post.get("comentario")
+    if texto is False:
+        return None
+    if texto:
+        return texto
+    publicado = (post.get("publicado_en") or post.get("fecha", ""))[:10]
+    if post.get("tipo") == "historia" or publicado < COMENTARIO_DESDE:
+        return None
+    palabra = (post.get("palabra_linkdm") or "").strip().upper()
+    return COMENTARIO_DEFECTO.format(palabra=palabra) if palabra else COMENTARIO_SIN_PALABRA
+
+
+def principal(comprobar=False):
     if not os.environ.get("IG_ACCESS_TOKEN"):
         print("Falta IG_ACCESS_TOKEN: no hago nada.")
         return 0
@@ -200,7 +198,7 @@ def principal(comprobar=False, solo_recientes=False):
     estado = cargar_estado()
     hoy = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     limite_comentario = datetime.now(timezone.utc) - timedelta(days=DIAS_VENTANA)
-    vigilados = posts_vigilados(cola, solo_recientes)
+    vigilados = posts_vigilados(cola)
     print(f"Posts vigilados: {len(vigilados)} (publicados desde {DESDE}).")
 
     enviados = errores = ya = 0
@@ -212,6 +210,22 @@ def principal(comprobar=False, solo_recientes=False):
             print(f"  {post['id']}: no puedo leer los comentarios ({e}).")
             errores += 1
             continue
+        texto_propio = comentario_propio(post)
+        if texto_propio and post["instagram_id"] not in estado["propios"]:
+            ya_esta = any(str((c.get("from") or {}).get("id", "")) == str(uid) and
+                          normal(c.get("text"))[:40] == normal(texto_propio)[:40] for c in lista)
+            if comprobar:
+                print(f"  {post['id']}: falta el comentario propio.")
+            elif ya_esta:
+                estado["propios"][post["instagram_id"]] = hoy
+            else:
+                try:
+                    llamar("POST", f"{post['instagram_id']}/comments", message=texto_propio)
+                    estado["propios"][post["instagram_id"]] = hoy
+                    print(f"  {post['id']}: comentario propio publicado (fíjalo desde la app).")
+                except ErrorInstagram as e:
+                    errores += 1
+                    print(f"  {post['id']}: no se pudo poner el comentario propio ({e}).")
         nuevos = 0
         for c in lista:
             autor = c.get("from") or {}
@@ -233,8 +247,9 @@ def principal(comprobar=False, solo_recientes=False):
             nuevos += 1
             if comprobar or enviados >= MAX_PRIVADOS:
                 continue
+            url = URL.format(campana=campana(post))
             try:
-                forma = mandar_privado(uid, c["id"], privado_del_post(post))
+                forma = mandar_privado(uid, c["id"], url, post.get("privado"))
                 formas[forma] = formas.get(forma, 0) + 1
                 enviados += 1
             except ErrorInstagram as e:
@@ -256,4 +271,4 @@ def principal(comprobar=False, solo_recientes=False):
 
 
 if __name__ == "__main__":
-    sys.exit(principal(comprobar="--comprobar" in sys.argv, solo_recientes="--recientes" in sys.argv))
+    sys.exit(principal(comprobar="--comprobar" in sys.argv))

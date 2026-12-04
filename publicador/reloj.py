@@ -48,6 +48,20 @@ def lanzar_publicar(motivo):
     return True
 
 
+CADA_PRIVADOS = timedelta(minutes=int(os.environ.get("RELOJ_PRIVADOS_MIN", "10")))
+
+
+def lanzar_privados():
+    """GitHub casi nunca lanza a su hora el «schedule» de responder-comentarios.yml
+    (el 2-12 solo una vez en 24 h): el reloj lo lanza cada 10 minutos."""
+    r = subprocess.run(["gh", "workflow", "run", "responder-comentarios.yml", "--ref", "main", "-f", "modo=responder"],
+                       capture_output=True, text=True)
+    if r.returncode != 0:
+        print(f"::warning::No se pudo lanzar «Privado a quien comenta»: {r.stderr.strip()}", flush=True)
+        return False
+    return True
+
+
 def decidir(cola, desde, ahora, ultimo_lanzamiento):
     """Devuelve el motivo para lanzar «Publicar» o None."""
     zona = ZoneInfo(cola.get("zona", "Europe/Madrid"))
@@ -78,7 +92,15 @@ def main():
     # por si el reloj anterior terminó justo antes de una hora de publicación.
     desde = datetime.now(zona) - timedelta(minutes=20)
     ultimo = None
+    ultimo_privados = None
     while time.monotonic() - inicio < DURACION:
+        ahora_m = datetime.now(zona)
+        if ultimo_privados is None or ahora_m - ultimo_privados >= CADA_PRIVADOS:
+            try:
+                if lanzar_privados():
+                    ultimo_privados = ahora_m
+            except Exception as e:
+                print(f"::warning::Fallo al lanzar los privados: {e}", flush=True)
         try:
             cola = leer_cola()
             ahora = datetime.now(zona)

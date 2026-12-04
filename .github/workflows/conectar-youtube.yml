@@ -1,0 +1,45 @@
+name: Conectar YouTube
+
+# Se lanza a mano una vez (CONFIGURAR_YOUTUBE.md): cambia el código que da Google al
+# autorizar la app por la clave permanente y la guarda en el secreto YT_REFRESH_TOKEN.
+on:
+  workflow_dispatch:
+    inputs:
+      codigo:
+        description: "Código que enseña la página de YouTube después de autorizar (caduca en unos minutos)"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  conectar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Pedir a Google la clave permanente
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_CODIGO: ${{ github.event.inputs.codigo }}
+          TOKEN_OUT: ${{ runner.temp }}/youtube.txt
+        run: python publicador/youtube.py --conectar
+
+      - name: Guardarla en los secretos
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          NUEVO="$(cat "$RUNNER_TEMP/youtube.txt")"
+          echo "::add-mask::$NUEVO"
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::error::Falta el secreto GH_PAT (paso 3 de CONFIGURAR_YOUTUBE.md). Créalo y vuelve a conectar."
+            exit 1
+          fi
+          printf '%s' "$NUEVO" | gh secret set YT_REFRESH_TOKEN --repo "$GITHUB_REPOSITORY"
+          echo "Listo: YouTube conectado."

@@ -1,6 +1,7 @@
 {
   "zona": "Europe/Madrid",
   "tiktok_desde": "2026-11-23 00:00",
+  "youtube_desde": "2026-12-04 00:00",
   "posts": [
     {
       "id": "apunte_a_tetraedro",
@@ -1634,7 +1635,10 @@
       ],
       "texto": "BUP, BRP, BUM y BFL. Una de estas autobombas no existe. ¿La ves? 🚒\n\nVehículos de bomberos, lo que cae en el examen:\n✔ B + dónde trabaja (U, R, F, N) + peso (L, P): 8 autobombas. No hay «medias».\n✔ La BUP lleva más agua que la BRP: 3.200 frente a 2.400 l.\n✔ Cisternas mínimas: 800, 2.400, 3.200 y 8.000 l.\n✔ FER sí existe. FRE, VGL y BCU, no.\n✔ Clases por masa: 3 · 7,5 · 16 t.\n✔ La categoría 2 es la rural; la 3, la todo terreno.\n✔ Autoescala: 75° como máximo, no 90°.\n\n¿Cuántas sabías?\n🔗 Prueba Bombero Flash 7 días: tienes el enlace en la bio.\n\n#oposicionesbombero #bomberos #vehiculosdebomberos #oposiciones #bomberoflash",
       "ia": false,
-      "estado": "pendiente"
+      "estado": "publicado",
+      "instagram_id": "17923846092310775",
+      "enlace": "https://www.instagram.com/p/Dgfx_Y9GRrQ/",
+      "publicado_en": "2026-12-03T19:32+01:00"
     },
     {
       "id": "carrusel_27-cte",
@@ -1871,10 +1875,7 @@
       "nota": "Reel de la app/Telegram (hilo «Crear vídeos enseñando la app y el Telegram», cuenta demo). Programado 25-11 a petición del propietario. Final rehecho sin «gratis»: prueba de 7 días.",
       "instagram_id": "17917959405481313",
       "enlace": "https://www.instagram.com/reel/DgaykzkKli3/",
-      "publicado_en": "2026-12-01T21:02+01:00",
-      "privado": {
-        "titulo": "¡Gracias por comentar! 🔥 ¿De qué comunidad opositas? Contéstame"
-      }
+      "publicado_en": "2026-12-01T21:02+01:00"
     },
     {
       "id": "reel_40_grupo",
@@ -1884,19 +1885,21 @@
       "imagenes": [],
       "texto": "¿Estudias solo para bombero? Únete a nuestro grupo de Telegram 📲\n\n10:00 y 16:00 pregunta de examen oficial · 21:00 pregunta de libro · explicación completa por privado · resumen y top 3 por la mañana · reto del domingo con ranking. Gratis.\n\n💬 Comenta GRUPO y te paso el enlace.\n\n#oposicionesbombero #telegram #bomberos #opositores #bomberoflash",
       "ia": false,
-      "estado": "publicando",
+      "estado": "publicado",
       "palabra_linkdm": "GRUPO",
       "portada_ms": 1000,
       "nota": "Reel de la app/Telegram (hilo «Crear vídeos enseñando la app y el Telegram», cuenta demo). Programado 25-11 a petición del propietario.",
-      "publicando_desde": "2026-12-02T21:00+01:00",
+      "instagram_id": "17930368914436285",
+      "enlace": "https://www.instagram.com/reel/DgdXXTFhNG5/",
+      "publicado_en": "2026-12-02T21:02+01:00",
       "privado": {
-        "enlace": "https://t.me/bomberoflash",
-        "titulo": "¡Aquí tienes el grupo de Telegram! 📲 Entra y te llega la próxima pregunta",
+        "titulo": "¡Aquí tienes el grupo de Telegram! 🔥",
         "subtitulo": "Preguntas de examen oficial cada día, gratis.",
         "boton": "Entrar al grupo",
-        "imagen": "",
-        "texto": "¡Aquí tienes el grupo de Telegram! 📲 {url}\n\nPreguntas de examen oficial a las 10:00 y a las 16:00, pregunta de libro a las 21:00 y reto el domingo. Gratis."
-      }
+        "url": "https://t.me/bomberoflash",
+        "texto": "¡Gracias por comentar! 🔥 Aquí tienes el grupo de Telegram de Bombero Flash, gratis: {url}\n\nCada día preguntas de examen oficial, explicaciones y ranking. ¿Para qué convocatoria te preparas?"
+      },
+      "comentario": "¿Te imaginas tener cada día preguntas de examen oficial de bombero en el móvil, gratis? 👀🚒 Comenta GRUPO y te paso el enlace del grupo de Telegram."
     },
     {
       "id": "reel_41_temas",
@@ -1906,10 +1909,13 @@
       "imagenes": [],
       "texto": "¿Qué temas caen más en el examen de bombero? 🔥\n\nOrdenamos las preguntas de cientos de exámenes oficiales por tema: tocas una tarjeta y haces un test solo con lo que cae. Y si te falta teoría, apuntes de cada tema.\n\n💬 Comenta TEMAS y te mando la prueba de 7 días.\n\n#oposicionesbombero #temariobombero #bomberos #opositores #bomberoflash",
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "palabra_linkdm": "TEMAS",
       "portada_ms": 1000,
-      "nota": "Reel de la app/Telegram (hilo «Crear vídeos enseñando la app y el Telegram», cuenta demo). Programado 25-11 a petición del propietario. Final rehecho sin «gratis»: prueba de 7 días."
+      "nota": "Reel de la app/Telegram (hilo «Crear vídeos enseñando la app y el Telegram», cuenta demo). Programado 25-11 a petición del propietario. Final rehecho sin «gratis»: prueba de 7 días.",
+      "instagram_id": "17932732626182864",
+      "enlace": "https://www.instagram.com/reel/Dgf8TszSnGg/",
+      "publicado_en": "2026-12-03T21:03+01:00"
     },
     {
       "id": "reel_42_bot",
@@ -2257,8 +2263,11 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
-      "nota": "Pregunta del día 5/20 (quemaduras), pregunta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55."
+      "estado": "publicado",
+      "nota": "Pregunta del día 5/20 (quemaduras), pregunta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55.",
+      "instagram_id": "18424625827155019",
+      "enlace": "https://www.instagram.com/stories/bombero_flash/4044034278291334039",
+      "publicado_en": "2026-12-03T15:01+01:00"
     },
     {
       "id": "historia_preg05_respuesta",
@@ -2269,9 +2278,12 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "nota": "Pregunta del día 5/20 (quemaduras), respuesta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55. 01-12: sale 1 min después de su pregunta (pedido del dueño).",
-      "tras": "historia_preg05_pregunta"
+      "tras": "historia_preg05_pregunta",
+      "instagram_id": "18121976261599559",
+      "enlace": "https://www.instagram.com/stories/bombero_flash/4044034923333498281",
+      "publicado_en": "2026-12-03T15:02+01:00"
     },
     {
       "id": "historia_preg06_pregunta",
@@ -2762,10 +2774,13 @@
       "imagenes": [],
       "texto": "Un camión de mercancías peligrosas pierde líquido. ¿Dónde montas la descontaminación? 🚛☣️\n\n❌ Zona fría: punto perdido.\n✅ Zona TEMPLADA (la estación o corredor de descontaminación va ahí).\n\nMás cosas que caen en el test de bombero:\n🚑 Sanitarios y mando (PMA): zona fría\n⚠️ Solo en la zona fría puede haber personal sin EPI\n📏 Zona caliente: como regla general unos 50 m… medidos desde el BORDE del charco, no desde el centro\n\nHa caído en Granada 2025, Soria 2019, Córdoba 2021 y Sevilla 2024.\n\n¿De qué comunidad opositas? 👇\nComenta «ZONAS» y te mando la prueba de 7 días de Bombero Flash: más de 500 exámenes reales.\n\nFuentes: temario oficial de bombero, tema de mercancías peligrosas (zonificación: caliente, templada y fría); exámenes oficiales de Granada 2025 y 2018, Soria 2019, Córdoba 2021, Sevilla 2024 y Granada 2020.\n\n#oposicionesbombero #bomberos #testdebombero #mercanciaspeligrosas #bomberoflash",
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "palabra_linkdm": "ZONAS",
       "portada_ms": 10800,
-      "nota": "Reel ZONAS (zonificación en mercancías peligrosas, tema 12), estilo dibujos. Hecho 01-12."
+      "nota": "Reel ZONAS (zonificación en mercancías peligrosas, tema 12), estilo dibujos. Hecho 01-12.",
+      "instagram_id": "18094130690248011",
+      "enlace": "https://www.instagram.com/reel/DgdaUyRBBXj/",
+      "publicado_en": "2026-12-02T21:27+01:00"
     },
     {
       "id": "reel_54_columna",
@@ -2775,10 +2790,13 @@
       "imagenes": [],
       "texto": "Piso 12 ardiendo… y los bomberos no tienden mangueras por la escalera desde la calle. ¿Por qué? 🏢🔥\n\nPorque el edificio ya tiene su tubería: la COLUMNA SECA.\n💧 Está vacía y es de uso exclusivo de los bomberos\n🚒 La autobomba la llena desde la calle, a menos de 18 m de la toma\n\nLa trampa del examen: ¿en qué plantas tiene salida?\n✅ En las plantas pares hasta la octava… y en todas a partir de ahí.\n🧮 Edificio de 12 plantas = 8 salidas (2, 4, 6, 8, 9, 10, 11 y 12)\n\nHa caído en Almería 2021, Zaragoza 2016, Teruel 2025 y Córdoba 2022.\n\n¿Lo sabías? 👇\nComenta «COLUMNA» y te mando la prueba de 7 días de Bombero Flash: más de 500 exámenes reales.\n\nFuentes: RD 513/2017, Reglamento de Instalaciones de Protección contra Incendios (columna seca); CTE DB SI 5 (acceso del equipo de bombeo a menos de 18 m de la toma); exámenes oficiales de Almería 2021, Zaragoza 2016, Teruel 2025, Córdoba 2022 y Granada 2018.\n\n#oposicionesbombero #bomberos #testdebombero #columnaseca #bomberoflash",
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "palabra_linkdm": "COLUMNA",
       "portada_ms": 22600,
-      "nota": "Reel COLUMNA SECA (tema 6), estilo dibujos. Hecho 01-12."
+      "nota": "Reel COLUMNA SECA (tema 6), estilo dibujos. Hecho 01-12.",
+      "instagram_id": "18130889063473993",
+      "enlace": "https://www.instagram.com/reel/DgfFRg5u5Hx/",
+      "publicado_en": "2026-12-03T13:02+01:00"
     },
     {
       "id": "reel_55_polea",
@@ -2788,10 +2806,13 @@
       "imagenes": [],
       "texto": "Sube 100 kilos haciendo la fuerza de 50. No es más fuerte: lleva una POLEA MÓVIL 💪\n\n🔧 Polea fija: tiras de 100 kg. Solo cambia la dirección.\n🔧 Polea móvil: la carga cuelga de 2 tramos de cuerda → 100 ÷ 2 = 50 kg… pero para subirla 1 m recoges 2 m de cuerda.\n\n⚠️ La trampa del examen: «tres poleas móviles» no siempre da lo mismo.\n• Oviedo 2025: 200 kg con 3 móviles, una tirando de otra (potencial) → 200 ÷ 2 ÷ 2 ÷ 2 = 25 kg\n• Ibiza 2025: 180 kg con 3 fijas y 3 móviles en el mismo polipasto (factorial) → 6 tramos → 30 kg\nAntes de contestar, mira cómo van montadas.\n\nLas poleas también han caído en Santiago 2024 y Barcelona 2019.\n\n¿De qué comunidad opositas? 👇\nComenta «POLEA» y te mando la prueba de 7 días de Bombero Flash: más de 500 exámenes reales.\n\n📚 Fuentes: temario oficial de bombero, tema de física (máquinas simples: polea fija F = R, polea móvil F = R/2, polipasto factorial F = R/2n, potencial F = R/2ⁿ); exámenes oficiales Ayto. de Oviedo 2025, Consell de Ibiza 2025, Ayto. de Santiago 2024 y Generalitat de Cataluña 2019.\n\n#oposicionesbombero #bomberos #testdebombero #opositores #bomberoflash",
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "palabra_linkdm": "POLEA",
       "portada_ms": 4200,
-      "nota": "Reel POLEA (física, poleas y polipastos), estilo dibujos. Hecho 02-12 a partir del reel de bombero.ninja."
+      "nota": "Reel POLEA (física, poleas y polipastos), estilo dibujos. Hecho 02-12 a partir del reel de bombero.ninja.",
+      "instagram_id": "18132238382488551",
+      "enlace": "https://www.instagram.com/reel/DgfgxKYono2/",
+      "publicado_en": "2026-12-03T17:02+01:00"
     },
     {
       "id": "reel_56_ascensor",
@@ -2801,10 +2822,128 @@
       "imagenes": [],
       "texto": "Si ves a un bombero que corta la corriente de un ascensor en pleno apagón… no se ha vuelto loco 🛗⚡\n\nRescate de una persona encerrada en un ascensor, como cae en el test de bombero:\n1️⃣ Primero, la gente: hablar con ella, calmarla y saber en qué planta está la cabina.\n2️⃣ Después, al cuarto de máquinas: se corta y se bloquea el interruptor de fuerza, haya apagón o no, porque la luz puede volver en mitad de la maniobra.\n💡 Pero el alumbrado de la cabina no se toca: a oscuras, la angustia se dispara.\n\n⚠️ La trampa del examen: si se va la luz, lo que para la cabina es el freno (electromecánico), no el paracaídas. El paracaídas solo actúa por exceso de velocidad, mandado por el limitador.\n\nHa caído en Motril 2022, Huesca 2024, Diputación de Sevilla 2024 y Diputación de Soria 2025.\n\n¿De qué comunidad opositas? 👇\nComenta «ASCENSOR» y te mando la prueba de 7 días de Bombero Flash: más de 500 exámenes reales.\n\nFuentes: temario oficial de bombero, tema de ascensores y apertura de puertas (rescate: método PAS, cortar el circuito de fuerza en cualquier caso y mantener el alumbrado de la cabina; el freno actúa ante un corte de corriente y el paracaídas por exceso de velocidad). Exámenes oficiales de Motril 2022, Ayuntamiento de Huesca 2024, Diputación de Sevilla 2024 y Diputación de Soria 2025.\n\n#oposicionesbombero #bomberos #testdebombero #rescate #bomberoflash",
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "palabra_linkdm": "ASCENSOR",
       "portada_ms": 5600,
-      "nota": "Reel ASCENSOR (rescate en ascensor, freno vs paracaídas), estilo dibujos. Aprobado por el dueño 02-12."
+      "nota": "Reel ASCENSOR (rescate en ascensor, freno vs paracaídas), estilo dibujos. Aprobado por el dueño 02-12.",
+      "instagram_id": "18096614264287853",
+      "enlace": "https://www.instagram.com/reel/DghqByohtlV/",
+      "publicado_en": "2026-12-04T13:02+01:00"
+    },
+    {
+      "id": "reel_57_prueba_backdraft",
+      "fecha": "2026-12-03 16:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-57-prueba-backdraft.mp4",
+      "imagenes": [],
+      "texto": "¿Flashover o backdraft? 🔥 Es la trampa que más se repite en el examen de bombero. Esto es un backdraft real, grabado en el simulador de los bomberos de Ginebra.\n\n1️⃣ Sin oxígeno: el fuego sigue soltando gases sin quemar. Están por encima de su límite superior de inflamabilidad (LSI): demasiado ricos para arder.\n2️⃣ Las señales: humo denso y amarillento, cristales negros, puerta y pomo calientes, y humo que entra y sale por las rendijas (el incendio «respira»).\n3️⃣ Se abre la puerta: entra aire por abajo y la mezcla baja a su rango de inflamabilidad.\n4️⃣ Llega a las llamas del fondo y deflagra hacia fuera. Es una deflagración (subsónica, hasta 0,1 bar), no una detonación.\n\n⚠️ Trampa de examen: el backdraft lo provoca la entrada de aire, no la temperatura. El flashover sí depende de la temperatura (la radiación).\n\n📝 Cádiz 2022 (Bombero): «Si desde el exterior parece que el incendio respira y exhala… son síntomas de un:» → Backdraught o backdraft. También cayó en Córdoba 2025 (Sargento) y en Granada 2025.\n\n¿De qué comunidad opositas? 👇\nComenta «BACKDRAFT» y te mando la prueba de 7 días de Bombero Flash: más de 500 exámenes reales.\n\n#bomberos #backdraft #oposicionesbombero #bombero #incendios\n.\n.\n.\n🎥 Vídeo: «Pompiers Genève - Simulateur Backdraft & FGI», Service d'Incendie et de Secours - Ville de Genève, licencia CC BY 3.0 (creativecommons.org/licenses/by/3.0). Recortado, ralentizado y con rótulos y voz añadidos.\n📚 Fuentes: Temario de Bombero Flash, tema 3 (backdraft o tiro de retorno, UNE-EN ISO 13943; indicadores; flashover frente a backdraft). Preguntas reales: Cádiz 2022 Bombero, Córdoba 2025 Sargento, Diputación de Granada 2025.",
+      "ia": false,
+      "estado": "publicado",
+      "palabra_linkdm": "BACKDRAFT",
+      "portada_ms": 1500,
+      "prueba": true,
+      "redes": [
+        "instagram"
+      ],
+      "nota": "Primer REEL DE PRUEBA (solo no seguidores): el backdraft real aprobado el 28-11 con gancho nuevo «¿Flashover o backdraft?» en los 3 primeros segundos. Prueba de la función trial reels (PR #68).",
+      "instagram_id": "18579818686078855",
+      "enlace": "https://www.instagram.com/reel/DgfZ2sph2y6/",
+      "publicado_en": "2026-12-03T16:02+01:00"
+    },
+    {
+      "id": "reel_58_ventilador",
+      "fecha": "2026-12-05 13:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-58-ventilador.mp4",
+      "imagenes": [],
+      "texto": "Si ves a un bombero metiendo aire con un ventilador en una casa en llamas… no se ha vuelto loco 🌀🔥\n\nVentilación por presión positiva (VPP), como cae en el test de bombero:\n1️⃣ Antes de arrancar el ventilador, se abre la salida de humos (Almería Poniente 2023).\n2️⃣ El ventilador, a barlovento: con el viento a su espalda (Cádiz 2022, 2023 y 2026).\n💡 Curiosidad: con viento a favor de más de fuerza 4 Beaufort, el ventilador casi no aporta nada (Cádiz 2017).\n3️⃣ El cono de aire debe tapar toda la puerta. Si no la sella, o la salida es más pequeña que la entrada, el humo vuelve hacia la entrada: es el «cortocircuito» (Navarra 2017, La Rioja 2017).\n📏 Bien hecha, es eficaz hasta 300 m en un recinto cerrado y sin obstáculos (Linares 2019).\n\n⚠️ La trampa: en la VPP ofensiva el aire atraviesa el foco y puede hacer crecer el incendio, así que va coordinada con el agua (Soria 2023 y 2025). En la defensiva el aire no atraviesa el foco: limpia escaleras y pasillos (Navarra 2023, León 2022, Segovia 2023).\n\n¿De qué comunidad opositas? 👇\nComenta «VENTILADOR» y te mando la prueba de 7 días de Bombero Flash: más de 500 exámenes reales.\n\nFuentes: temario oficial de bombero, tema de ventilación en incendios de interior (VPP ofensiva y defensiva, colocación del ventilador, cortocircuito). Exámenes oficiales de Almería Poniente 2023, Consorcio de Cádiz 2017/2022/2023/2026, Navarra 2017 y 2023, La Rioja 2017 (cabo), Linares 2019, Diputación de Soria 2023 y 2025, Diputación de León 2022 y Ayto. de Segovia 2023.\n\n#oposicionesbombero #bomberos #testdebombero #incendios #bomberoflash",
+      "ia": false,
+      "estado": "pendiente",
+      "palabra_linkdm": "VENTILADOR",
+      "portada_ms": 5000,
+      "comentario": "¿Sabrías decir qué se abre primero en una VPP, la entrada o la salida? 👀🌀 Comenta VENTILADOR y te mando 7 días gratis con más de 500 exámenes reales.",
+      "nota": "Reel VENTILADOR (VPP), estilo dibujos. El dueño lo dio por bueno el 02-12."
+    },
+    {
+      "id": "reel_59_rio",
+      "fecha": "2026-12-04 17:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-59-rio.mp4",
+      "imagenes": [],
+      "texto": "Si ves a un bombero que no se tira al río para salvar a alguien… no es un cobarde 🌊\n\nAsí se rescata en una riada, como lo pide el temario de bombero:\n1️⃣ Primero tu seguridad y la de tu equipo: si el rescatador cae al agua, el rescate se duplica.\n2️⃣ Se empieza desde la orilla, con la bolsa de rescate: cuerda flotante de 15 a 25 m. Gritas «¡CUERDA!», lanzas un poco río arriba y, cuando la agarra, la corriente la lleva sola hacia la orilla, como un péndulo.\n⚠️ Solo sirve si la víctima está consciente y puede agarrarla.\n3️⃣ ¿Adónde la llevas? A una contracorriente: detrás de un obstáculo el agua frena y corre al revés. Es el «aparcamiento» del río.\n🕳️ En inundaciones urbanas, si se levanta la tapa de una alcantarilla se forma un remolino que arrastra a quien pasa por encima.\n\nHa caído en Córdoba 2025, Sevilla 2025, Valencia 2018, Alicante 2021 y 2022, Granada 2024 y 2025, Salamanca 2025 y Cádiz 2017.\n\n¿De qué comunidad opositas? 👇\nComenta «RÍO» y te mando la prueba de 7 días de Bombero Flash: más de 500 exámenes reales.\n\nFuentes: temario oficial de bombero, tema de otros rescates (rescate acuático: preceptos básicos, bolsa de rescate, accidentes hidrotopográficos). Exámenes oficiales de Ayto. de Córdoba 2025 (cabo), Ayto. de Sevilla 2025, Ayto. de Valencia 2018, Consorcio de Alicante 2021 y 2022, Granada 2024 (cabo) y Diputación de Granada 2025, Ayto. de Salamanca 2025 y Cádiz 2017.\n\n#oposicionesbombero #bomberos #testdebombero #rescate #bomberoflash",
+      "ia": false,
+      "estado": "pendiente",
+      "palabra_linkdm": "RÍO",
+      "portada_ms": 4000,
+      "comentario": "¿Sabías que en una riada lo primero NO es la víctima? 👀🌊 Comenta RÍO y te mando 7 días gratis con más de 500 exámenes reales de bombero.",
+      "nota": "Reel RÍO (rescate acuático, tema 25), estilo dibujos, teoría primero y exámenes al final. Aprobado por el dueño 02-12."
+    },
+    {
+      "id": "reel_60_harina",
+      "fecha": "2026-12-05 17:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-60-harina.mp4",
+      "imagenes": [],
+      "texto": "💥 Examen de bombero: ¿cuánta harina hace falta para que explote una sala? Menos de 3 kilos.\n\n⚠️ Un saco de harina casi no arde. El peligro está cuando flota en el aire: cada granito queda rodeado de oxígeno y arden todos a la vez.\n\n✅ Lo que tienes que saber:\n1️⃣ Un polvo puede deflagrar con partículas de menos de 0,42 mm.\n2️⃣ Explosión secundaria: la primera levanta el polvo de vigas y estanterías, y la segunda es la grande.\n3️⃣ Nunca agua a chorro: agua nebulizada, sin remover. Polvo de aluminio o magnesio: nada de agua, arena seca.\n\nHa caído en Almería Poniente 2018, Salamanca 2022 y Ciudad Real 2026.\n\n💬 ¿Opositas a bombero en España? Comenta HARINA 👇\nPrueba Bombero Flash 7 días · enlace en la bio.\n\n#bomberos #oposicionesbombero #oposicionesespaña #temariobombero #bombero\n.\n.\n.\n📚 Fuentes: Temario de Bombero Flash, tema 3 (Teoría del fuego: polvos combustibles) y tema 4 (extinción de polvos combustibles). Exámenes de bombero de Almería Poniente 2018, Salamanca 2022 y Consorcio de Ciudad Real 2026.",
+      "ia": false,
+      "estado": "pendiente",
+      "palabra_linkdm": "HARINA",
+      "portada_ms": 4200,
+      "comentario": "¿Sabías lo de la explosión secundaria o te ha pillado? 👀 ¿De qué comunidad opositas?",
+      "nota": "Reel HARINA (estilo explicativo). Aprobado por el dueño el 02-12."
+    },
+    {
+      "id": "reel_61_pregunta_gases",
+      "fecha": "2026-12-04 08:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-61-pregunta-gases.mp4",
+      "imagenes": [],
+      "texto": "🧪 Pregunta del día · examen de bombero (Almería Poniente 2026)\n\n¿Cuál de estos gases es más ligero que el aire?\nA) Butano\nB) Propano\nC) Dióxido de carbono\nD) Acetileno\n\n⏱️ En el vídeo tienes 5 segundos. La respuesta sale al final.\n\n💬 Comenta tu letra 👇 y te mando 7 días gratis de Bombero Flash, con más de 500 exámenes reales de bombero.\n\n#bomberos #oposicionesbombero #oposicionesespaña #testbombero #bombero\n.\n.\n.\n📚 Fuente: examen de bombero de Almería Poniente 2026 (pregunta 46). Densidad relativa al aire (aire = 1): acetileno 0,9; propano y CO₂ 1,5; butano 2,0.",
+      "ia": false,
+      "estado": "publicado",
+      "palabra_linkdm": "GASES",
+      "portada_ms": 11500,
+      "comentario": "¿Qué letra has marcado antes de ver la solución? 👀 Si quieres más preguntas así, prueba Bombero Flash 7 días gratis: enlace en la bio.",
+      "nota": "Pregunta del día de las 8:00 (acuerdo con el dueño 03-12: una publicación diaria a las 8:00 en IG y TikTok, medir 2 semanas frente al mediodía). Pregunta real del banco: bf-exam-pb-11a6d098210ee04a-q-0046.",
+      "instagram_id": "18013010231781664",
+      "enlace": "https://www.instagram.com/reel/DghHs7QKpnN/",
+      "publicado_en": "2026-12-04T08:02+01:00"
+    },
+    {
+      "id": "historia_reaccion_fuego_1",
+      "fecha": "2026-12-05 13:20",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-reaccion-fuego/1-portada.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "en_revision",
+      "nota": "PDF reacción al fuego C-s2,d1 (1/3). Aprobada por el usuario 04-12 12:54. 04-12 12:58: aplazada a mañana; el dueño quiere aviso antes de publicar."
+    },
+    {
+      "id": "historia_reaccion_fuego_2",
+      "fecha": "2026-12-05 13:21",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-reaccion-fuego/2-texto.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "en_revision",
+      "nota": "PDF reacción al fuego C-s2,d1 (2/3). Aprobada por el usuario 04-12 12:54. 04-12 12:58: aplazada a mañana; el dueño quiere aviso antes de publicar."
+    },
+    {
+      "id": "historia_reaccion_fuego_3",
+      "fecha": "2026-12-05 13:22",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-reaccion-fuego/3-por-dentro.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "en_revision",
+      "nota": "PDF reacción al fuego C-s2,d1 (3/3). Aprobada por el usuario 04-12 12:54. 04-12 12:58: aplazada a mañana; el dueño quiere aviso antes de publicar."
     }
   ]
 }
