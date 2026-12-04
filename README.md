@@ -42,3 +42,7 @@ Del 18 de octubre al 13 de noviembre de 2026:
 - 18:00: los 14 apuntes que Metricool ya no pudo publicar en octubre por el límite de 20 posts al mes del plan gratuito (tetraedro, RCP, EBEP, panel naranja, entidades locales, triaje, rollover, Constitución, diferencial, motobombas, Glasgow, Diputación, presión y extintores).
 
 Las ejecuciones automáticas ya están activas: mientras falte el token de Instagram terminan sin hacer nada. En cuanto se guarde el secreto `IG_ACCESS_TOKEN` (CONFIGURAR.md) empieza a publicar. Si el token llega tarde, los posts atrasados salen de uno en uno cada 20 h.
+
+## YouTube Shorts
+
+Cada reel de la cola sale también como Short público en YouTube a su hora (`publicador/youtube.py`, desde `youtube_desde` en `cola.json`). No suben carruseles, historias ni reels de prueba. Campos opcionales por post: `titulo_youtube`, `texto_youtube` y `redes` (sin "youtube" no sale allí). Para conectarlo una vez: [CONFIGURAR_YOUTUBE.md](CONFIGURAR_YOUTUBE.md).
