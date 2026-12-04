@@ -2908,39 +2908,39 @@
     },
     {
       "id": "historia_reaccion_fuego_1",
-      "fecha": "2026-12-04 13:20",
+      "fecha": "2026-12-05 13:20",
       "tipo": "historia",
       "imagenes": [
         "media/historias-reaccion-fuego/1-portada.jpg"
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
-      "nota": "PDF reacción al fuego C-s2,d1 (1/3). Aprobada por el usuario 04-12 12:54."
+      "estado": "en_revision",
+      "nota": "PDF reacción al fuego C-s2,d1 (1/3). Aprobada por el usuario 04-12 12:54. 04-12 12:58: aplazada a mañana; el dueño quiere aviso antes de publicar."
     },
     {
       "id": "historia_reaccion_fuego_2",
-      "fecha": "2026-12-04 13:21",
+      "fecha": "2026-12-05 13:21",
       "tipo": "historia",
       "imagenes": [
         "media/historias-reaccion-fuego/2-texto.jpg"
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
-      "nota": "PDF reacción al fuego C-s2,d1 (2/3). Aprobada por el usuario 04-12 12:54."
+      "estado": "en_revision",
+      "nota": "PDF reacción al fuego C-s2,d1 (2/3). Aprobada por el usuario 04-12 12:54. 04-12 12:58: aplazada a mañana; el dueño quiere aviso antes de publicar."
     },
     {
       "id": "historia_reaccion_fuego_3",
-      "fecha": "2026-12-04 13:22",
+      "fecha": "2026-12-05 13:22",
       "tipo": "historia",
       "imagenes": [
         "media/historias-reaccion-fuego/3-por-dentro.jpg"
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
-      "nota": "PDF reacción al fuego C-s2,d1 (3/3). Aprobada por el usuario 04-12 12:54."
+      "estado": "en_revision",
+      "nota": "PDF reacción al fuego C-s2,d1 (3/3). Aprobada por el usuario 04-12 12:54. 04-12 12:58: aplazada a mañana; el dueño quiere aviso antes de publicar."
     }
   ]
 }
