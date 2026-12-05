@@ -3169,6 +3169,27 @@
       "ia": false,
       "estado": "pendiente",
       "nota": "Serie vídeos reales de fenómenos del fuego (el dueño tiene licencia de los 14 vídeos, 28-11). Programado al terminar por la regla del dueño del 05-12."
+    },
+    {
+      "id": "reel_75_arbol_navidad",
+      "fecha": "2026-12-10 21:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-75-arbol-navidad.mp4",
+      "imagenes": [],
+      "texto": "🎄 Son las 2 de la mañana. Todos duermen… pero las luces del árbol siguen encendidas, enchufadas a una regleta con cuatro cosas más.\n\n🔌 El enchufe se calienta, salta una chispa y un árbol seco queda envuelto en llamas en menos de 9 segundos.\n⬇️ El humo sube al techo y baja como una manta negra hasta el sofá. Y no: el humo no te despierta, sus gases te dejan todavía más dormido.\n🔥 En menos de un minuto todo el salón arde a la vez.\n\n🎓 En el examen de bombero esto es el FLASHOVER: la combustión súbita generalizada.\n\n✅ Lo que piden los bomberos:\n1️⃣ Apaga las luces del árbol al irte a dormir.\n2️⃣ No sobrecargues las regletas.\n3️⃣ Pon un detector de humo: es barato y te avisa a tiempo.\n\n👇 Comenta ÁRBOL y te mando un test de examen gratis.\n📲 Mándaselo a quien ya haya puesto el árbol.\n\nCon Bombero Flash entrenas con más de 500 exámenes reales de bombero. Pruébalo 7 días: enlace en la bio.\n\n#bomberos #oposicionesbombero #navidad #incendio #seguridad\n.\n.\n📚 Fuentes: NIST (National Institute of Standards and Technology), ensayo de incendio de un árbol de Navidad seco: envuelto en llamas en menos de 9 segundos. CPSC (EE. UU.), pruebas con árboles secos: flashover del salón en menos de 1 minuto. Comunidad de Madrid, campaña #NavidadSegura (ASEM112): desconectar las luces al ir a dormir, no sobrecargar regletas y tener detectores de humo. USFA: los gases del humo producen somnolencia y pueden impedir que te despiertes.",
+      "ia": false,
+      "estado": "pendiente",
+      "palabra_linkdm": "ÁRBOL",
+      "portada_ms": 1000,
+      "comentario": "¿Tú apagas las luces del árbol antes de dormir? 🎄🔥 Comenta ÁRBOL y te mando un test de examen gratis.",
+      "privado": {
+        "titulo": "🎄 Tu test de examen de bombero",
+        "subtitulo": "Preguntas reales, gratis y sin registrarte.",
+        "boton": "Hacer el test",
+        "url": "https://bomberoflash.es/?visita",
+        "texto": "¡Gracias por comentar! 🎄🔥 Aquí tienes un test con preguntas reales de examen de bombero, gratis y sin registrarte: {url}\n\nSi te gusta, prueba Bombero Flash 7 días con más de 500 exámenes: bomberoflash.es/planes"
+      },
+      "nota": "Reel 3D ÁRBOL DE NAVIDAD (7 planos Blender en el PC del dueño). Programado al terminar por la regla del dueño del 05-12 («cada vez que me hagas un video lo dejes programado ya»)."
     }
   ]
 }
