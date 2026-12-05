@@ -3193,6 +3193,27 @@
         "texto": "¡Gracias por comentar! 🎄🔥 Aquí tienes un test con preguntas reales de examen de bombero, gratis y sin registrarte: {url}\n\nSi te gusta, prueba Bombero Flash 7 días con más de 500 exámenes: bomberoflash.es/planes"
       },
       "nota": "Reel 3D ÁRBOL DE NAVIDAD (7 planos Blender en el PC del dueño). Programado al terminar por la regla del dueño del 05-12 («cada vez que me hagas un video lo dejes programado ya»)."
+    },
+    {
+      "id": "reel_76_app_brag",
+      "fecha": "2026-12-10 17:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-76-app-brag.mp4",
+      "imagenes": [],
+      "texto": "🚒 ¿Opositas a bombero? Esto es Bombero Flash en 20 segundos.\n\n📚 Más de 500 exámenes oficiales de bombero, filtrados por comunidad, año y tipo.\n⚔️ Duelos 1 contra 1 con un compañero: mismas preguntas, mismo reloj.\n🏆 Simulacro quincenal: el mismo examen para todos y un ranking con opositores de toda España.\n\n👇 Comenta APP y te mando un test de examen gratis, sin registrarte.\n\nPrueba Bombero Flash 7 días: enlace en la bio.\n\n#bomberos #oposicionesbombero #oposiciones #bombero #test",
+      "ia": false,
+      "estado": "pendiente",
+      "palabra_linkdm": "APP",
+      "portada_ms": 2600,
+      "comentario": "¿De qué comunidad opositas? 🚒 Comenta APP y te mando un test de examen gratis.",
+      "privado": {
+        "titulo": "🚒 Tu test de examen de bombero",
+        "subtitulo": "Preguntas reales, gratis y sin registrarte.",
+        "boton": "Hacer el test",
+        "url": "https://bomberoflash.es/?visita",
+        "texto": "¡Gracias por comentar! 🚒 Aquí tienes un test con preguntas reales de examen de bombero, gratis y sin registrarte: {url}\n\nSi te gusta, prueba Bombero Flash 7 días con más de 500 exámenes: bomberoflash.es/planes"
+      },
+      "nota": "Reel promo de la app hecho con /brag (repositorio latent-spaces/brag, MIT) a partir del reel que mandó el dueño el 05-12. Capturas reales de la app con alumnos ficticios, música sintetizada, 22 s. Programado al terminar por la regla del 05-12."
     }
   ]
 }
