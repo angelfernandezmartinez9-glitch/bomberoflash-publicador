@@ -2930,8 +2930,8 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "en_revision",
-      "nota": "PDF reacción al fuego C-s2,d1 (1/3). Aprobada por el usuario 04-12 12:54. 04-12 12:58: aplazada a mañana; el dueño quiere aviso antes de publicar."
+      "estado": "pendiente",
+      "nota": "PDF reacción al fuego C-s2,d1 (1/3). Aprobada por el usuario 04-12 12:54. 04-12 12:58: aplazada a mañana; el dueño quiere aviso antes de publicar. 05-12 10:01: aprobada por el dueño."
     },
     {
       "id": "historia_reaccion_fuego_2",
@@ -2942,8 +2942,8 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "en_revision",
-      "nota": "PDF reacción al fuego C-s2,d1 (2/3). Aprobada por el usuario 04-12 12:54. 04-12 12:58: aplazada a mañana; el dueño quiere aviso antes de publicar."
+      "estado": "pendiente",
+      "nota": "PDF reacción al fuego C-s2,d1 (2/3). Aprobada por el usuario 04-12 12:54. 04-12 12:58: aplazada a mañana; el dueño quiere aviso antes de publicar. 05-12 10:01: aprobada por el dueño."
     },
     {
       "id": "historia_reaccion_fuego_3",
@@ -2954,8 +2954,8 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "en_revision",
-      "nota": "PDF reacción al fuego C-s2,d1 (3/3). Aprobada por el usuario 04-12 12:54. 04-12 12:58: aplazada a mañana; el dueño quiere aviso antes de publicar."
+      "estado": "pendiente",
+      "nota": "PDF reacción al fuego C-s2,d1 (3/3). Aprobada por el usuario 04-12 12:54. 04-12 12:58: aplazada a mañana; el dueño quiere aviso antes de publicar. 05-12 10:01: aprobada por el dueño."
     },
     {
       "id": "reel_62_sarten",
