@@ -3278,6 +3278,27 @@
         "texto": "¡Gracias por comentar! 🚒 Aquí tienes un test con preguntas reales de examen de bombero, gratis y sin registrarte: {url}\n\nSi te gusta, prueba Bombero Flash 7 días con más de 500 exámenes: bomberoflash.es/planes"
       },
       "nota": "Reel APP rehecho (v2) con /brag completo + Hyperframes tras el «no» del dueño al primero: grabación real de la app con alumnos ficticios, voz Manu Arias, 46 s. Archivos en project-files videos/reel-app-brag-v2/."
+    },
+    {
+      "id": "reel_80_barra_cristal",
+      "fecha": "2026-12-12 21:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-80-barra-cristal.mp4",
+      "imagenes": [],
+      "texto": "🚒 ¿Opositas a bombero? Así es Bombero Flash por dentro.\n\n📚 Más de 500 exámenes oficiales de toda España\n🧩 Psicotécnicos y exámenes por temas\n🏆 Simulacros con ranking y Batalla Test 1 contra 1\n💬 Mensajes para mandarle preguntas a tus compañeros\n🌙 Y modo noche para estudiar hasta tarde\n\n👇 Comenta DENTRO y te mando un test de examen, sin registrarte.\n\nPrueba Bombero Flash 7 días: enlace en la bio.\n\n🎵 Música: Sascha Ende, ende.app (CC BY 4.0)\n\n#bomberos #oposicionesbombero #oposiciones #bombero #test",
+      "ia": false,
+      "estado": "pendiente",
+      "palabra_linkdm": "DENTRO",
+      "portada_ms": 5000,
+      "comentario": "¿Qué es lo primero que abrirías: exámenes, psicotécnicos o el duelo? 🚒 Comenta DENTRO y te mando un test de examen.",
+      "privado": {
+        "titulo": "🚒 Tu test de examen de bombero",
+        "subtitulo": "Preguntas reales y sin registrarte.",
+        "boton": "Hacer el test",
+        "url": "https://bomberoflash.es/?visita",
+        "texto": "¡Gracias por comentar! 🚒 Aquí tienes un test con preguntas reales de examen de bombero, sin registrarte: {url}\n\nSi te gusta, prueba Bombero Flash 7 días con más de 500 exámenes: bomberoflash.es/planes"
+      },
+      "nota": "Reel «barra de cristal» copiando el formato de instagram.com/reel/DgjWMe4BnN6 (05-12). Archivos en project-files videos/reel-barra-cristal/."
     }
   ]
 }
