@@ -3221,6 +3221,27 @@
       "ia": false,
       "estado": "pendiente",
       "nota": "Serie vídeos reales de fenómenos del fuego. Programado al terminar por la regla del dueño del 05-12. Vídeo de Centro Zaragoza/Bridgehill que mandó el dueño el 05-12."
+    },
+    {
+      "id": "reel_79_app",
+      "fecha": "2026-12-10 17:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-79-app.mp4",
+      "imagenes": [],
+      "texto": "🚒 ¿Opositas a bombero? Esto es todo lo que tienes en Bombero Flash:\n\n📚 Más de 500 exámenes oficiales de toda España: eliges tu comunidad en el mapa y cada pregunta trae su explicación.\n🎯 Las preguntas de examen ordenadas tema a tema, para ver qué cae más.\n📕 Temario general y específico en test: Libro Rojo, Libro Azul y más.\n🧩 Psicotécnicos con las baterías de verdad (dominós, BAT-7, TIG-2).\n🏆 Simulacro cada 15 días con opositores de toda España y ranking.\n⚔️ Duelos 1 contra 1 con un compañero.\n🧠 Trucos de memoria: convierte números en palabras.\n📍 Modo Madrid y Navarra, solo con tu convocatoria.\n\n👇 Comenta APP y te mando un test de examen gratis, sin registrarte.\n\nPrueba Bombero Flash 7 días: enlace en la bio.\n\n🎵 Música: Sascha Ende, ende.app (CC BY 4.0)\n\n#bomberos #oposicionesbombero #oposiciones #bombero #test",
+      "ia": false,
+      "estado": "pendiente",
+      "palabra_linkdm": "APP",
+      "portada_ms": 5200,
+      "comentario": "¿De qué comunidad opositas? 🚒 Comenta APP y te mando un test de examen gratis.",
+      "privado": {
+        "titulo": "🚒 Tu test de examen de bombero",
+        "subtitulo": "Preguntas reales, gratis y sin registrarte.",
+        "boton": "Hacer el test",
+        "url": "https://bomberoflash.es/?visita",
+        "texto": "¡Gracias por comentar! 🚒 Aquí tienes un test con preguntas reales de examen de bombero, gratis y sin registrarte: {url}\n\nSi te gusta, prueba Bombero Flash 7 días con más de 500 exámenes: bomberoflash.es/planes"
+      },
+      "nota": "Reel APP rehecho (v2) con /brag completo + Hyperframes tras el «no» del dueño al primero: grabación real de la app con alumnos ficticios, voz Manu Arias, 46 s. Archivos en project-files videos/reel-app-brag-v2/."
     }
   ]
 }
