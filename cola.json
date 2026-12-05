@@ -3278,6 +3278,27 @@
         "texto": "¡Gracias por comentar! 🚒 Aquí tienes un test con preguntas reales de examen de bombero, gratis y sin registrarte: {url}\n\nSi te gusta, prueba Bombero Flash 7 días con más de 500 exámenes: bomberoflash.es/planes"
       },
       "nota": "Reel APP rehecho (v2) con /brag completo + Hyperframes tras el «no» del dueño al primero: grabación real de la app con alumnos ficticios, voz Manu Arias, 46 s. Archivos en project-files videos/reel-app-brag-v2/."
+    },
+    {
+      "id": "reel_80_ablandado_real",
+      "fecha": "2026-12-13 13:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-80-ablandado-real.mp4",
+      "imagenes": [],
+      "texto": "🚒 Si ves a un bombero echando agua al techo por una ventana… no está fallando. Es el ABLANDADO, y cae en el examen de bombero.\n\n1️⃣ Desde la calle, un chorro sólido a un punto fijo del techo.\n2️⃣ El agua rebota y cae como lluvia por toda la habitación: enfría los gases y las paredes y baja la potencia del incendio antes de que entren los compañeros.\n3️⃣ Y llega mucho más al fondo de lo que parece desde fuera.\n\nLas 3 reglas:\n✅ Chorro sólido, nunca cono abierto: si tapas la ventana, empujas humo y vapor hacia dentro (efecto pistón).\n✅ Lanza fija, sin barrer.\n✅ Aplicaciones de 5 a 30 s con pausas de 15 a 45 s. Caudal medio: 100-250 l/min.\n\n⚠️ La trampa: aunque se hace desde fuera, NO es defensivo. Es ataque exterior OFENSIVO.\n\n📝 Ha caído en Córdoba 2024, Granada 2018 y 2022, Zaragoza 2017 y 2022, Navarra 2023 y 2024, Madrid 2025 y muchos más.\n\n👇 Comenta TECHO y te mando gratis por privado el PDF con las 16 preguntas reales de examen sobre el ablandado, con soluciones y chuleta.\n\nBombero Flash: más de 500 exámenes reales de bombero de toda España. Pruébala 7 días gratis: enlace en la bio.\n\n#oposicionesbombero #bomberos #bombero #incendios #oposiciones\n.\n.\n.\n🎥 Vídeo: @mccormack_ray (práctica en torre de entrenamiento). Recortado, a cámara lenta, con rótulos y voz añadidos.\n📚 Fuentes: temario de bombero, incendios de interior (ataque exterior ofensivo o ablandado); exámenes oficiales de Córdoba, Granada, Zaragoza, Navarra y Ayuntamiento de Madrid.",
+      "ia": false,
+      "estado": "pendiente",
+      "palabra_linkdm": "TECHO",
+      "portada_ms": 4600,
+      "comentario": "¿Sabías que el ablandado NO es defensivo? 👀🚒 Comenta TECHO y te mando por privado las 16 preguntas de examen que han caído del ablandado.",
+      "privado": {
+        "titulo": "¡Aquí tienes tu PDF! 🚒 16 preguntas de examen",
+        "subtitulo": "El ablandado: cómo se hace, la trampa y soluciones.",
+        "boton": "Descargar el PDF",
+        "url": "https://raw.githubusercontent.com/angelfernandezmartinez9-glitch/bomberoflash-publicador/main/regalos/ablandado-preguntas.pdf",
+        "texto": "¡Gracias por comentar! 🚒 Aquí tienes el PDF del ablandado: cómo se hace, la trampa del examen y 16 preguntas de exámenes oficiales con soluciones: {url}\n\nSi quieres practicar con más de 500 exámenes de bombero, prueba Bombero Flash 7 días gratis: bomberoflash.es/planes"
+      },
+      "nota": "Reel ABLANDADO sobre el vídeo de @mccormack_ray que mandó el dueño el 05-12 (autor del clip sin licencia declarada; crédito en vídeo y texto, como el de Astaná). Primer reel del estilo cinético sin cajas (GSAP, palabras al ritmo de la voz). Programado al terminar por la regla del dueño del 05-12. Archivos en project-files reels-diarios/videos-reales/motor-kinetico/."
     }
   ]
 }
