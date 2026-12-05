@@ -1934,6 +1934,14 @@
       "ia": false,
       "estado": "publicado",
       "palabra_linkdm": "BOT",
+      "privado": {
+        "titulo": "¡Aquí tienes el bot de Bombero Flash! 🤖",
+        "subtitulo": "Exámenes oficiales en Telegram: eliges provincia y haces el test gratis.",
+        "boton": "Abrir el bot",
+        "url": "https://t.me/bomberospreguntas_bot",
+        "texto": "¡Gracias por comentar! 🤖 Aquí tienes el bot de Telegram de Bombero Flash: {url}\n\nEliges comunidad y provincia, haces el test de examen oficial y ves la explicación y tu nota. ¿De qué provincia opositas?"
+      },
+      "comentario": "¿De qué provincia opositas? 👀🚒 Comenta BOT y te paso por privado el bot de Telegram con exámenes oficiales de bombero, gratis.",
       "portada_ms": 1000,
       "nota": "Reel de la app/Telegram (hilo «Crear vídeos enseñando la app y el Telegram», cuenta demo). Programado 25-11 a petición del propietario.",
       "instagram_id": "18662082967058939",
