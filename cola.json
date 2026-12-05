@@ -2933,8 +2933,9 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
-      "nota": "PDF reacción al fuego C-s2,d1 (1/3). Aprobada por el usuario 04-12 12:54. 04-12 12:58: aplazada a mañana; el dueño quiere aviso antes de publicar. 05-12 10:01: aprobada por el dueño."
+      "estado": "publicando",
+      "nota": "PDF reacción al fuego C-s2,d1 (1/3). Aprobada por el usuario 04-12 12:54. 04-12 12:58: aplazada a mañana; el dueño quiere aviso antes de publicar. 05-12 10:01: aprobada por el dueño.",
+      "publicando_desde": "2026-12-05T13:22+01:00"
     },
     {
       "id": "historia_reaccion_fuego_2",
