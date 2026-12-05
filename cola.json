@@ -3113,6 +3113,66 @@
       "portada_ms": 3500,
       "comentario": "¿Te sabías el truco del 29 o te ha pillado el acetileno? 👀 ¿De qué comunidad opositas?",
       "nota": "Versión mejorada (trampa + truco + uso en el trabajo + exámenes) de la pregunta de los gases del 04-12. Programada al terminar por la regla del dueño del 05-12."
+    },
+    {
+      "id": "historia_54plazas_1",
+      "fecha": "2026-12-06 20:00",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-2026-12-06/h1-54-plazas.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "en_revision",
+      "nota": "Serie venta «54 plazas» (1/5). Capturas y cifras comprobadas 05-12. Pendiente del visto bueno del dueño."
+    },
+    {
+      "id": "historia_54plazas_2",
+      "fecha": "2026-12-06 20:01",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-2026-12-06/h2-que-cae.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "en_revision",
+      "nota": "Serie venta «54 plazas» (2/5). Capturas y cifras comprobadas 05-12. Pendiente del visto bueno del dueño."
+    },
+    {
+      "id": "historia_54plazas_3",
+      "fecha": "2026-12-06 20:02",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-2026-12-06/h3-501-examenes.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "en_revision",
+      "nota": "Serie venta «54 plazas» (3/5). Capturas y cifras comprobadas 05-12. Pendiente del visto bueno del dueño."
+    },
+    {
+      "id": "historia_54plazas_4",
+      "fecha": "2026-12-06 20:03",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-2026-12-06/h4-asi-se-usa.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "en_revision",
+      "nota": "Serie venta «54 plazas» (4/5). Capturas y cifras comprobadas 05-12. Pendiente del visto bueno del dueño."
+    },
+    {
+      "id": "historia_54plazas_5",
+      "fecha": "2026-12-06 20:04",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-2026-12-06/h5-pruebalo.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "en_revision",
+      "nota": "Serie venta «54 plazas» (5/5). Capturas y cifras comprobadas 05-12. Pendiente del visto bueno del dueño."
     }
   ]
 }
