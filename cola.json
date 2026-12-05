@@ -2331,8 +2331,11 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
-      "nota": "Pregunta del día 7/20 (altura de aspiración), pregunta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55."
+      "estado": "publicado",
+      "nota": "Pregunta del día 7/20 (altura de aspiración), pregunta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55.",
+      "instagram_id": "18378947395213584",
+      "enlace": "https://www.instagram.com/stories/bombero_flash/4045483890168325958",
+      "publicado_en": "2026-12-05T15:01+01:00"
     },
     {
       "id": "historia_preg07_respuesta",
@@ -2343,9 +2346,12 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "nota": "Pregunta del día 7/20 (altura de aspiración), respuesta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55. 01-12: sale 1 min después de su pregunta (pedido del dueño).",
-      "tras": "historia_preg07_pregunta"
+      "tras": "historia_preg07_pregunta",
+      "instagram_id": "18447281278179097",
+      "enlace": "https://www.instagram.com/stories/bombero_flash/4045484540922997429",
+      "publicado_en": "2026-12-05T15:02+01:00"
     },
     {
       "id": "historia_preg08_pregunta",
@@ -2901,11 +2907,14 @@
       "imagenes": [],
       "texto": "💥 Examen de bombero: ¿cuánta harina hace falta para que explote una sala? Menos de 3 kilos.\n\n⚠️ Un saco de harina casi no arde. El peligro está cuando flota en el aire: cada granito queda rodeado de oxígeno y arden todos a la vez.\n\n✅ Lo que tienes que saber:\n1️⃣ Un polvo puede deflagrar con partículas de menos de 0,42 mm.\n2️⃣ Explosión secundaria: la primera levanta el polvo de vigas y estanterías, y la segunda es la grande.\n3️⃣ Nunca agua a chorro: agua nebulizada, sin remover. Polvo de aluminio o magnesio: nada de agua, arena seca.\n\nHa caído en Almería Poniente 2018, Salamanca 2022 y Ciudad Real 2026.\n\n💬 ¿Opositas a bombero en España? Comenta HARINA 👇\nPrueba Bombero Flash 7 días · enlace en la bio.\n\n#bomberos #oposicionesbombero #oposicionesespaña #temariobombero #bombero\n.\n.\n.\n📚 Fuentes: Temario de Bombero Flash, tema 3 (Teoría del fuego: polvos combustibles) y tema 4 (extinción de polvos combustibles). Exámenes de bombero de Almería Poniente 2018, Salamanca 2022 y Consorcio de Ciudad Real 2026.",
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "palabra_linkdm": "HARINA",
       "portada_ms": 4200,
       "comentario": "¿Sabías lo de la explosión secundaria o te ha pillado? 👀 ¿De qué comunidad opositas?",
-      "nota": "Reel HARINA (estilo explicativo). Aprobado por el dueño el 02-12."
+      "nota": "Reel HARINA (estilo explicativo). Aprobado por el dueño el 02-12.",
+      "instagram_id": "18472894507189102",
+      "enlace": "https://www.instagram.com/reel/DgkqY5GtZTh/",
+      "publicado_en": "2026-12-05T17:03+01:00"
     },
     {
       "id": "reel_61_pregunta_gases",
