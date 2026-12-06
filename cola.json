@@ -3147,11 +3147,12 @@
       "imagenes": [],
       "texto": "🧪 Examen de bombero: hay una fuga. ¿Qué gas sube, el butano o el acetileno?\n\nSale el acetileno, y aquí falla casi todo el mundo. El truco para no fallar nunca más: el aire «pesa» 29. Si el gas pesa menos de 29, sube (metano 16, amoníaco 17, acetileno 26). Si pesa más, se queda abajo (propano 44, CO₂ 44, butano 58).\n\n🚒 En el trabajo: con fuga de butano se mide con el explosímetro abajo; con gas natural, arriba.\n\n📋 Ha caído en 8 exámenes: Almería 2010 y 2026, Córdoba 2026, Huesca 2022, Salamanca 2025, Sevilla 2021, Linares 2023 y Albacete 2024.\n\n💬 Comenta GASES y te mando 7 días gratis de Bombero Flash, con más de 500 exámenes reales.\n\n#bomberos #oposicionesbombero #oposicionesespaña #testbombero #bombero\n.\n.\n.\n📚 Masa molecular aproximada (g/mol): aire 29, metano 16, amoníaco 17, acetileno 26, propano 44, CO₂ 44, butano 58.",
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicando",
       "palabra_linkdm": "GASES",
       "portada_ms": 3500,
       "comentario": "¿Te sabías el truco del 29 o te ha pillado el acetileno? 👀 ¿De qué comunidad opositas?",
-      "nota": "Versión mejorada (trampa + truco + uso en el trabajo + exámenes) de la pregunta de los gases del 04-12. Programada al terminar por la regla del dueño del 05-12."
+      "nota": "Versión mejorada (trampa + truco + uso en el trabajo + exámenes) de la pregunta de los gases del 04-12. Programada al terminar por la regla del dueño del 05-12.",
+      "publicando_desde": "2026-12-06T08:01+01:00"
     },
     {
       "id": "reel_71_flashover_real",
