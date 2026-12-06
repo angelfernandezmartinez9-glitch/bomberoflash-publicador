@@ -9,6 +9,8 @@ en GitHub y usa la API oficial de Instagram (el mismo token que el publicador).
 Qué comentarios reciben privado:
   - Reels, carruseles e imágenes con «palabra_linkdm» en cola.json: solo si el comentario contiene
     esa palabra (sin mirar mayúsculas ni tildes). Sin palabra: cualquier comentario.
+  - Reels de pregunta (id con «pregunta» o «todos_los_comentarios»: true): cualquier comentario,
+    porque la gente contesta con la letra.
   - Nunca comentarios sin letras (solo emojis) ni escritos en otro alfabeto (cirílico, árabe…).
   - Nunca los de la propia cuenta, ni las historias.
   - Una vez por persona y post. Instagram además solo deja responder en privado una vez a cada
@@ -150,6 +152,9 @@ def toca_responder(post, comentario):
     texto = comentario.get("text") or ""
     if not escritura_latina(texto):
         return False
+    # Reels de pregunta tipo test: la gente comenta la letra (A, B…), no la palabra.
+    if post.get("todos_los_comentarios") or "pregunta" in str(post.get("id", "")):
+        return True
     palabra = normal(post.get("palabra_linkdm") or "").strip()
     # Reels, carruseles e imágenes: si el post pide «Comenta X», solo quien escribe X.
     return not palabra or palabra in normal(texto)
