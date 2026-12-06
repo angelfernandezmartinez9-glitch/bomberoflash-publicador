@@ -3374,6 +3374,30 @@
       "ia": false,
       "estado": "en_revision",
       "nota": "Serie venta «54 plazas» (5/5). Capturas y cifras comprobadas 05-12. Pendiente del visto bueno del dueño."
+    },
+    {
+      "id": "historia_simulacro1_1",
+      "fecha": "2026-12-07 20:00",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-2026-12-07/s1-te-atreves.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "en_revision",
+      "nota": "Reto Simulacro nº 1 (1/2), cierra 15-12 23:00. Pendiente del visto bueno del dueño."
+    },
+    {
+      "id": "historia_simulacro1_2",
+      "fecha": "2026-12-07 20:01",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-2026-12-07/s2-cierra-martes.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "en_revision",
+      "nota": "Reto Simulacro nº 1 (2/2), cierra 15-12 23:00. Pendiente del visto bueno del dueño."
     }
   ]
 }
