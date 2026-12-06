@@ -6,6 +6,7 @@ Lee respuestas/<archivo>.json: {"media": id, "respuestas": [{"persona": huella d
 No responde dos veces: si el comentario ya tiene una respuesta de la cuenta, lo salta.
 En los registros (públicos) solo salen cuentas, nunca nombres ni textos.
 Uso: python publicador/responder_en_hilo.py respuestas/x.json [--comprobar]
+Si falta «persona», basta con «contiene».
 """
 import hashlib
 import json
@@ -31,7 +32,7 @@ def main():
     print(f"Comentarios en el post: {len(lista)}")
     hechas = saltadas = sin_encontrar = 0
     for i, r in enumerate(cfg["respuestas"], 1):
-        cand = [c for c in lista if huella(c.get("username")) == r["persona"]
+        cand = [c for c in lista if (not r.get("persona") or huella(c.get("username")) == r["persona"])
                 and (not r.get("contiene") or normal(r["contiene"]) in normal(c.get("text")))
                 and (not r.get("excluye") or normal(r["excluye"]) not in normal(c.get("text")))]
         if len(cand) != 1:

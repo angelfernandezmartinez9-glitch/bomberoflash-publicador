@@ -28,4 +28,4 @@ jobs:
           MODO: comprobar
         run: |
           if [ "$MODO" = "comprobar" ]; then F=--comprobar; else F=; fi
-          python publicador/responder_en_hilo.py respuestas/reel_64_astana.json $F
+          python publicador/responder_en_hilo.py respuestas/reel_64_astana_2.json $F
