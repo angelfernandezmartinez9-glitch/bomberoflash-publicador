@@ -137,6 +137,11 @@ def api(token, ruta, cuerpo=None):
 
 # ---------------------------------------------------------------- textos y archivos
 
+def imagenes_tiktok(post):
+    """Fotos para TikTok: las 1080x1920 de "imagenes_tiktok" si las hay; si no, las de Instagram."""
+    return post.get("imagenes_tiktok") or post["imagenes"]
+
+
 def texto_tiktok(post):
     """Texto del post para TikTok: el mismo que en Instagram, pero sin «Comenta X y te mando…»."""
     if post.get("texto_tiktok"):
@@ -222,7 +227,7 @@ def subir_video(token, ruta_local, post):
 
 
 def subir_fotos(token, post):
-    fotos = [url_fotos(r) for r in post["imagenes"]]
+    fotos = [url_fotos(r) for r in imagenes_tiktok(post)]
     if not 1 <= len(fotos) <= 35:
         raise ErrorTikTok("Un post de fotos de TikTok lleva entre 1 y 35 fotos.")
     titulo, descripcion = titulo_y_descripcion(texto_tiktok(post))
@@ -345,7 +350,7 @@ def modo_publicar(simular=False):
             if post.get("tipo") == "reel":
                 print("    vídeo:", post["video"])
             else:
-                for r in post["imagenes"]:
+                for r in imagenes_tiktok(post):
                     print("    foto:", url_fotos(r) if os.environ.get("TIKTOK_MEDIA_BASE_URL") or os.environ.get("GITHUB_REPOSITORY") else r)
             print("    texto:", texto.replace("\n", " ⏎ ")[:300])
         return 0
