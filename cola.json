@@ -1396,10 +1396,11 @@
       "imagenes": [],
       "texto": "⚡ Examen de bombero: una persona se ha quedado pegada a un cable en su casa. ¿La separas con la mano o cortas antes la corriente?\n\n⚠️ Casi todo el mundo tira de ella. Error: la corriente pasa a tu cuerpo y ya sois dos víctimas. Y no se suelta porque no puede: por encima de 10 mA los músculos se tetanizan y la mano se queda agarrada al cable.\n\n✅ Así se hace:\n1️⃣ Primero, corta la corriente en el cuadro: el interruptor general o el diferencial.\n2️⃣ ¿No puedes, o tardarías demasiado? Sepárala con material aislante y seco (un palo de madera seca, guantes dieléctricos…), tirando de la ropa y sin tocar su piel. Este rescate directo, solo en baja tensión, como la de una casa.\n3️⃣ Después (guías ERC 2025): llama al 112 con el altavoz y comprueba si respira, 10 segundos como máximo. Si no respira: RCP (30:2) y el desfibrilador cuanto antes.\n🏥 Aunque parezca que está bien, siempre al hospital: riesgo de arritmias.\n\n💬 ¿Opositas a bombero en España? Comenta DESCARGA y te mando sus preguntas de examen.\n✅ Prueba Bombero Flash 7 días: tienes el enlace en la bio.\n\n#bomberos #oposicionesbombero #riesgoelectrico #oposicionesespaña #bombero\n.\n.\n.\n📚 Fuentes: Temario de Bombero Flash, tema 18 (Electricidad y riesgo eléctrico): umbrales de corriente según UNE 20572-1 (0,5 mA percepción, 10 mA no soltar) y apartado 8.4 «Rescate de personas electrocutadas»; tema 13 (Primeros auxilios), 7.7 «Electrocución y rayo». Guías del European Resuscitation Council (ERC) 2025, Primeros Auxilios: seguridad, 112 en manos libres, comprobar la respiración un máximo de 10 s, RCP y DEA cuanto antes.",
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicando",
       "palabra_linkdm": "DESCARGA",
       "portada_ms": 6800,
-      "nota": "28-11: movido del 28-11 13:00 al 6-12 21:00 para dejar sitio al reel del techo (orden de Firme)."
+      "nota": "28-11: movido del 28-11 13:00 al 6-12 21:00 para dejar sitio al reel del techo (orden de Firme).",
+      "publicando_desde": "2026-12-06T21:01+01:00"
     },
     {
       "id": "reel_34_boilover",
