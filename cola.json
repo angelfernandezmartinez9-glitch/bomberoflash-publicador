@@ -3185,9 +3185,11 @@
       "tipo": "reel",
       "imagenes": [],
       "ia": false,
-      "estado": "publicando",
+      "estado": "publicado",
       "nota": "Serie vídeos reales de fenómenos del fuego (el dueño tiene licencia de los 14 vídeos, 28-11). Programado al terminar por la regla del dueño del 05-12.",
-      "publicando_desde": "2026-12-07T13:01+01:00"
+      "instagram_id": "18023353259968772",
+      "enlace": "https://www.instagram.com/reel/DgpYeb7q5eP/",
+      "publicado_en": "2026-12-07T13:02+01:00"
     },
     {
       "id": "reel_72_rollover_real",
