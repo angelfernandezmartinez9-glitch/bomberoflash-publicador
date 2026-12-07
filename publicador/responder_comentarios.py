@@ -7,9 +7,11 @@ publicados desde cola.json y, a cada persona que comenta, le manda UN privado co
 en GitHub y usa la API oficial de Instagram (el mismo token que el publicador).
 
 Qué comentarios reciben privado:
-  - Reels: cualquier comentario.
-  - Carruseles e imágenes con «palabra_linkdm» en cola.json: solo si el comentario contiene esa
-    palabra (sin mirar mayúsculas ni tildes). Sin palabra: cualquier comentario.
+  - Reels, carruseles e imágenes con «palabra_linkdm» en cola.json: solo si el comentario contiene
+    esa palabra (sin mirar mayúsculas ni tildes). Sin palabra: cualquier comentario.
+  - Reels de pregunta (id con «pregunta» o «todos_los_comentarios»: true): cualquier comentario,
+    porque la gente contesta con la letra.
+  - Nunca comentarios sin letras (solo emojis) ni escritos en otro alfabeto (cirílico, árabe…).
   - Nunca los de la propia cuenta, ni las historias.
   - Una vez por persona y post. Instagram además solo deja responder en privado una vez a cada
     comentario y durante 7 días.
@@ -138,11 +140,24 @@ def comentarios(media_id):
     return lista
 
 
+def escritura_latina(texto):
+    """True si el comentario tiene letras y todas son del alfabeto latino. Un comentario en
+    cirílico, árabe, chino… no es de alguien de España: no se le escribe (06-12-2026, el reel
+    de Astaná se movió por Kazajistán y Rusia y el robot mandó 135 privados en dos días)."""
+    letras = [c for c in (texto or "") if c.isalpha()]
+    return bool(letras) and all(unicodedata.name(c, "").startswith("LATIN") for c in letras)
+
+
 def toca_responder(post, comentario):
-    if post.get("tipo") == "reel":
+    texto = comentario.get("text") or ""
+    if not escritura_latina(texto):
+        return False
+    # Reels de pregunta tipo test: la gente comenta la letra (A, B…), no la palabra.
+    if post.get("todos_los_comentarios") or "pregunta" in str(post.get("id", "")):
         return True
     palabra = normal(post.get("palabra_linkdm") or "").strip()
-    return not palabra or palabra in normal(comentario.get("text"))
+    # Reels, carruseles e imágenes: si el post pide «Comenta X», solo quien escribe X.
+    return not palabra or palabra in normal(texto)
 
 
 def mandar_privado(uid, comentario_id, url, propio=None):
