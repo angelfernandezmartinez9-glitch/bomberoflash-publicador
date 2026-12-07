@@ -190,6 +190,7 @@
   "ba065c4e49e50801cacb": "2026-12-07",
   "bd85a0d5887d127c36f9": "2026-12-05",
   "bdc503ba121d7c9a10b3": "2026-12-06",
+  "be98cdcc1916231534ef": "2026-12-07",
   "bed31a9a36d970331faa": "2026-12-03",
   "bf9fbaf3bcf1d7c92c96": "2026-12-03",
   "bfa2d6ecf6276fa89c01": "2026-12-06",
@@ -252,6 +253,7 @@
    "carrusel_28-hidraulica": 1,
    "carrusel_29-epi": 1,
    "carrusel_30-formulas": 1,
+   "reel_37_agua": 1,
    "reel_40_grupo": 1,
    "reel_42_bot": 2,
    "reel_58_ventilador": 1,
@@ -259,7 +261,7 @@
    "reel_60_harina": 2,
    "reel_63_bateria": 1,
    "reel_68_gases_truco": 7,
-   "total": 20
+   "total": 21
   }
  },
  "personas": {
@@ -398,6 +400,7 @@
   "7b4447d8570bcec23a62": "2026-12-06",
   "7d1d7e2cc04075d720b9": "2026-12-05",
   "80bf399cb4f38d9d73d6": "2026-12-01",
+  "8159d1288777d11b2e4b": "2026-12-07",
   "82c1501b478c3d10ee86": "2026-12-06",
   "844cb610bd41602a9c1a": "2026-12-02",
   "85d4218cc95fc35056da": "2026-12-05",
