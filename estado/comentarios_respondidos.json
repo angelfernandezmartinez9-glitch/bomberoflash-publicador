@@ -116,6 +116,7 @@
   "76b2f5dcedf23af6f01e": "2026-12-06",
   "77856835cc30b41c9805": "2026-12-05",
   "77c0cb0e26a0c6d55e34": "2026-12-03",
+  "785ecd1dcce1d9f13162": "2026-12-07",
   "78861e037577364a7006": "2026-12-01",
   "79d68afccb17c399e476": "2026-12-07",
   "7a72ab7b3c9a1b7aa2f0": "2026-12-06",
@@ -250,6 +251,7 @@
    "carrusel_24-excarcelacion": 1,
    "carrusel_28-hidraulica": 1,
    "carrusel_29-epi": 1,
+   "carrusel_30-formulas": 1,
    "reel_40_grupo": 1,
    "reel_42_bot": 2,
    "reel_58_ventilador": 1,
@@ -257,7 +259,7 @@
    "reel_60_harina": 2,
    "reel_63_bateria": 1,
    "reel_68_gases_truco": 7,
-   "total": 19
+   "total": 20
   }
  },
  "personas": {
@@ -469,6 +471,7 @@
   "ca5871d4fead82b41946": "2026-12-07",
   "cb438c4dc3085e420e10": "2026-12-06",
   "cd1ddbca03778db88fc4": "2026-12-04",
+  "cd45fcc53d0e5612c220": "2026-12-07",
   "ce0472e033d863eeea58": "2026-12-01",
   "ce89e431d2a06ada24dd": "2026-12-02",
   "cf67afb2bc0346f5c375": "2026-12-05",
