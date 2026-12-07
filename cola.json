@@ -2411,9 +2411,11 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "publicando",
+      "estado": "publicado",
       "nota": "Pregunta del día 9/20 (panel 225), pregunta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55.",
-      "publicando_desde": "2026-12-07T15:01+01:00"
+      "instagram_id": "17907376533608231",
+      "enlace": "https://www.instagram.com/stories/bombero_flash/4046933575505741083",
+      "publicado_en": "2026-12-07T15:01+01:00"
     },
     {
       "id": "historia_preg09_respuesta",
