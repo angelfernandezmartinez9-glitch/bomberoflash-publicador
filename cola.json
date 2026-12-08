@@ -3367,55 +3367,55 @@
     },
     {
       "id": "historia_app_dentro_1",
-      "fecha": "2026-12-08 20:15",
+      "fecha": "2026-12-08 22:00",
       "tipo": "historia",
       "imagenes": [
-        "media/historias-2026-12-08/a1-en-el-movil.jpg"
+        "media/historias-2026-12-08/b1-pc-y-movil.jpg"
       ],
       "texto": "",
       "ia": false,
       "estado": "en_revision",
-      "nota": "Serie «Bombero Flash por dentro» (1/5): Libros de test. Sustituye a las de extintor que el dueño rechazó 08-12. Esperando su OK."
+      "nota": "Serie «Bombero Flash por dentro» (1/5): Libros de test. Sustituye a las de extintor que el dueño rechazó 08-12. Esperando su OK. 21:25 dueño: le gusta la 5; 1-4 rehechas con versión de PC y varias imágenes."
     },
     {
       "id": "historia_app_dentro_2",
-      "fecha": "2026-12-08 20:16",
+      "fecha": "2026-12-08 22:01",
       "tipo": "historia",
       "imagenes": [
-        "media/historias-2026-12-08/a2-examenes.jpg"
+        "media/historias-2026-12-08/b2-examenes.jpg"
       ],
       "texto": "",
       "ia": false,
       "estado": "en_revision",
-      "nota": "Serie «Bombero Flash por dentro» (2/5): 501 exámenes. Sustituye a las de extintor que el dueño rechazó 08-12. Esperando su OK."
+      "nota": "Serie «Bombero Flash por dentro» (2/5): 501 exámenes. Sustituye a las de extintor que el dueño rechazó 08-12. Esperando su OK. 21:25 dueño: le gusta la 5; 1-4 rehechas con versión de PC y varias imágenes."
     },
     {
       "id": "historia_app_dentro_3",
-      "fecha": "2026-12-08 20:17",
+      "fecha": "2026-12-08 22:02",
       "tipo": "historia",
       "imagenes": [
-        "media/historias-2026-12-08/a3-temas.jpg"
+        "media/historias-2026-12-08/b3-temas.jpg"
       ],
       "texto": "",
       "ia": false,
       "estado": "en_revision",
-      "nota": "Serie «Bombero Flash por dentro» (3/5): Exámenes por temas. Sustituye a las de extintor que el dueño rechazó 08-12. Esperando su OK."
+      "nota": "Serie «Bombero Flash por dentro» (3/5): Exámenes por temas. Sustituye a las de extintor que el dueño rechazó 08-12. Esperando su OK. 21:25 dueño: le gusta la 5; 1-4 rehechas con versión de PC y varias imágenes."
     },
     {
       "id": "historia_app_dentro_4",
-      "fecha": "2026-12-08 20:18",
+      "fecha": "2026-12-08 22:03",
       "tipo": "historia",
       "imagenes": [
-        "media/historias-2026-12-08/a4-explicadas.jpg"
+        "media/historias-2026-12-08/b4-psicotecnicos.jpg"
       ],
       "texto": "",
       "ia": false,
       "estado": "en_revision",
-      "nota": "Serie «Bombero Flash por dentro» (4/5): Explicaciones. Sustituye a las de extintor que el dueño rechazó 08-12. Esperando su OK."
+      "nota": "Serie «Bombero Flash por dentro» (4/5): Explicaciones. Sustituye a las de extintor que el dueño rechazó 08-12. Esperando su OK. 21:25 dueño: le gusta la 5; 1-4 rehechas con versión de PC y varias imágenes."
     },
     {
       "id": "historia_app_dentro_5",
-      "fecha": "2026-12-08 20:19",
+      "fecha": "2026-12-08 22:04",
       "tipo": "historia",
       "imagenes": [
         "media/historias-2026-12-08/a5-pruebalo.jpg"
@@ -3423,7 +3423,7 @@
       "texto": "",
       "ia": false,
       "estado": "en_revision",
-      "nota": "Serie «Bombero Flash por dentro» (5/5): Pruébalo 7 días. Sustituye a las de extintor que el dueño rechazó 08-12. Esperando su OK."
+      "nota": "Serie «Bombero Flash por dentro» (5/5): Pruébalo 7 días. Sustituye a las de extintor que el dueño rechazó 08-12. Esperando su OK. 21:25 dueño: le gusta la 5; 1-4 rehechas con versión de PC y varias imágenes."
     }
   ]
 }
