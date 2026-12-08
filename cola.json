@@ -1396,10 +1396,13 @@
       "imagenes": [],
       "texto": "⚡ Examen de bombero: una persona se ha quedado pegada a un cable en su casa. ¿La separas con la mano o cortas antes la corriente?\n\n⚠️ Casi todo el mundo tira de ella. Error: la corriente pasa a tu cuerpo y ya sois dos víctimas. Y no se suelta porque no puede: por encima de 10 mA los músculos se tetanizan y la mano se queda agarrada al cable.\n\n✅ Así se hace:\n1️⃣ Primero, corta la corriente en el cuadro: el interruptor general o el diferencial.\n2️⃣ ¿No puedes, o tardarías demasiado? Sepárala con material aislante y seco (un palo de madera seca, guantes dieléctricos…), tirando de la ropa y sin tocar su piel. Este rescate directo, solo en baja tensión, como la de una casa.\n3️⃣ Después (guías ERC 2025): llama al 112 con el altavoz y comprueba si respira, 10 segundos como máximo. Si no respira: RCP (30:2) y el desfibrilador cuanto antes.\n🏥 Aunque parezca que está bien, siempre al hospital: riesgo de arritmias.\n\n💬 ¿Opositas a bombero en España? Comenta DESCARGA y te mando sus preguntas de examen.\n✅ Prueba Bombero Flash 7 días: tienes el enlace en la bio.\n\n#bomberos #oposicionesbombero #riesgoelectrico #oposicionesespaña #bombero\n.\n.\n.\n📚 Fuentes: Temario de Bombero Flash, tema 18 (Electricidad y riesgo eléctrico): umbrales de corriente según UNE 20572-1 (0,5 mA percepción, 10 mA no soltar) y apartado 8.4 «Rescate de personas electrocutadas»; tema 13 (Primeros auxilios), 7.7 «Electrocución y rayo». Guías del European Resuscitation Council (ERC) 2025, Primeros Auxilios: seguridad, 112 en manos libres, comprobar la respiración un máximo de 10 s, RCP y DEA cuanto antes.",
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "palabra_linkdm": "DESCARGA",
       "portada_ms": 6800,
-      "nota": "28-11: movido del 28-11 13:00 al 6-12 21:00 para dejar sitio al reel del techo (orden de Firme)."
+      "nota": "28-11: movido del 28-11 13:00 al 6-12 21:00 para dejar sitio al reel del techo (orden de Firme).",
+      "instagram_id": "17995271700098340",
+      "enlace": "https://www.instagram.com/reel/Dgnqh7eC2n0/",
+      "publicado_en": "2026-12-06T21:02+01:00"
     },
     {
       "id": "reel_34_boilover",
@@ -1706,7 +1709,10 @@
       ],
       "texto": "Fuga de cloro. ¿Entras con traje tipo 3 o nivel III? ☣️\n\nLos EPI que más se cruzan en el examen de bombero:\n✔ Nivel III = tipo 1: el único hermético a los gases.\n✔ Trajes químicos del 1 al 6: el contaminante es más grueso y menos peligroso.\n✔ Categoría I hasta 50 °C; categoría III desde 100 °C.\n✔ CE 0123: el número es el organismo notificado, no el lote.\n✔ EN 469: X calor, Y agua, Z vapor.\n✔ Cascos 443, 16471, 16473, 12492 y 14458.\n✔ Guantes 388, 407 y 659 (mínimos 3‑2‑3‑3).\n✔ Botas: A antiestática, I aislante.\n\n¿Cuántas sabías?\n🔗 Prueba Bombero Flash 7 días: tienes el enlace en la bio.\n\n#oposicionesbombero #bomberos #epi #oposiciones #bomberoflash",
       "ia": false,
-      "estado": "pendiente"
+      "estado": "publicado",
+      "instagram_id": "17956679865301302",
+      "enlace": "https://www.instagram.com/p/DgngVc1jPv3/",
+      "publicado_en": "2026-12-06T19:32+01:00"
     },
     {
       "id": "carrusel_30-formulas",
@@ -1726,7 +1732,10 @@
       ],
       "texto": "Botella de 6 l a 300 bar. Gastas 50 l/min. ¿Cuántos minutos trabajas? ⏱️\n\nLas fórmulas del examen de bombero, sin calculadora:\n✔ Autonomía de trabajo: restas la alarma (55 ± 5 bar).\n✔ 10 m de agua = 1 bar. 1 bar son 100.000 Pa.\n✔ PB = PL + HG + PC y F = P × S.\n✔ Autoescala: H = L · sen 75°.\n✔ Mapas: quita dos ceros (y al cuadrado con superficies).\n✔ Explosímetro: % del LII, no de gas.\n✔ De l/min a m³/h: × 0,06. Reacción: R = 2 · P · S.\n\n¿Cuántas sabías?\n👉 bomberoflash.es · 7 días de prueba (enlace en la bio).\n\n#oposicionesbombero #bomberos #formulas #oposiciones #bomberoflash",
       "ia": false,
-      "estado": "pendiente"
+      "estado": "publicado",
+      "instagram_id": "18154437949478910",
+      "enlace": "https://www.instagram.com/p/DgqFHgFjocW/",
+      "publicado_en": "2026-12-07T19:32+01:00"
     },
     {
       "id": "carrusel_31-altura",
@@ -1744,10 +1753,20 @@
         "media/carruseles-apuntes/31-altura_09.jpg",
         "media/carruseles-apuntes/31-altura_10.jpg"
       ],
-      "texto": "Dos anclajes a 120°. ¿Cuánto carga cada uno? 🧗\n\nRescate en altura, lo que cae en el examen de bombero:\n✔ 0° 50 %, 60° 58 %, 120° 100 % en cada anclaje.\n✔ Factor de caída = caída ÷ cuerda. En rescate, nunca más de 1.\n✔ El peso no entra en el factor.\n✔ Doble cuerda: EN 12841 A, B y C.\n✔ Semiestáticas EN 1891: tipo A 22 kN, tipo B 18 kN.\n✔ Anticaídas solo en el dorsal y el esternal.\n✔ Nudos: nueve, ocho, gaza simple, ballestrinque.\n\n¿Cuántas acertaste?\n💬 Comenta FLASH y te mando el enlace para probar Bombero Flash 7 días.\n\n#oposicionesbombero #bomberos #rescate #oposiciones #bomberoflash",
+      "texto": "Dos anclajes a 120°. ¿Cuánto carga cada uno? 🧗\n\nRescate en altura, lo que cae en el examen de bombero:\n✔ 0° 50 %, 60° 58 %, 120° 100 % en cada anclaje.\n✔ Factor de caída = caída ÷ cuerda. En rescate, nunca más de 1.\n✔ El peso no entra en el factor.\n✔ Doble cuerda: EN 12841 A, B y C.\n✔ Semiestáticas EN 1891: tipo A 22 kN, tipo B 18 kN.\n✔ Anticaídas solo en el dorsal y el esternal.\n✔ Nudos: nueve, ocho, gaza simple, ballestrinque.\n\n¿Cuántas acertaste?\n💬 Comenta FLASH y te mando un test de examen de bombero gratis.\n\n#oposicionesbombero #bomberos #rescate #oposiciones #bomberoflash",
       "ia": false,
-      "estado": "pendiente",
-      "palabra_linkdm": "FLASH"
+      "estado": "publicado",
+      "palabra_linkdm": "FLASH",
+      "privado": {
+        "titulo": "🧗 Tu test de examen de bombero",
+        "subtitulo": "Preguntas reales, gratis y sin registrarte.",
+        "boton": "Hacer el test",
+        "url": "https://bomberoflash.es/?visita",
+        "texto": "¡Gracias por comentar! 🚒 Aquí tienes un test con preguntas reales de examen de bombero, gratis y sin registrarte: {url}\n\nSi te gusta, prueba Bombero Flash 7 días con más de 500 exámenes: bomberoflash.es/planes"
+      },
+      "instagram_id": "18650557270055680",
+      "enlace": "https://www.instagram.com/p/Dgsp9QbDnZT/",
+      "publicado_en": "2026-12-08T19:32+01:00"
     },
     {
       "id": "historia_b25_oferta",
@@ -2374,8 +2393,11 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
-      "nota": "Pregunta del día 8/20 (caudal l/h), pregunta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55."
+      "estado": "publicado",
+      "nota": "Pregunta del día 8/20 (caudal l/h), pregunta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55.",
+      "instagram_id": "17901233313613692",
+      "enlace": "https://www.instagram.com/stories/bombero_flash/4046209362196693463",
+      "publicado_en": "2026-12-06T15:02+01:00"
     },
     {
       "id": "historia_preg08_respuesta",
@@ -2386,9 +2408,12 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "nota": "Pregunta del día 8/20 (caudal l/h), respuesta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55. 01-12: sale 1 min después de su pregunta (pedido del dueño).",
-      "tras": "historia_preg08_pregunta"
+      "tras": "historia_preg08_pregunta",
+      "instagram_id": "17957694378294074",
+      "enlace": "https://www.instagram.com/stories/bombero_flash/4046210012229960725",
+      "publicado_en": "2026-12-06T15:04+01:00"
     },
     {
       "id": "historia_preg09_pregunta",
@@ -2399,8 +2424,11 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
-      "nota": "Pregunta del día 9/20 (panel 225), pregunta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55."
+      "estado": "publicado",
+      "nota": "Pregunta del día 9/20 (panel 225), pregunta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55.",
+      "instagram_id": "17907376533608231",
+      "enlace": "https://www.instagram.com/stories/bombero_flash/4046933575505741083",
+      "publicado_en": "2026-12-07T15:01+01:00"
     },
     {
       "id": "historia_preg09_respuesta",
@@ -2411,9 +2439,12 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "nota": "Pregunta del día 9/20 (panel 225), respuesta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55. 01-12: sale 1 min después de su pregunta (pedido del dueño).",
-      "tras": "historia_preg09_pregunta"
+      "tras": "historia_preg09_pregunta",
+      "instagram_id": "18134698471919137",
+      "enlace": "https://www.instagram.com/stories/bombero_flash/4046934197008770748",
+      "publicado_en": "2026-12-07T15:02+01:00"
     },
     {
       "id": "historia_preg10_pregunta",
@@ -2424,8 +2455,11 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
-      "nota": "Pregunta del día 10/20 (ADR clase 8), pregunta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55."
+      "estado": "publicado",
+      "nota": "Pregunta del día 10/20 (ADR clase 8), pregunta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55.",
+      "instagram_id": "18050210651832577",
+      "enlace": "https://www.instagram.com/stories/bombero_flash/4047658376905599021",
+      "publicado_en": "2026-12-08T15:01+01:00"
     },
     {
       "id": "historia_preg10_respuesta",
@@ -2436,9 +2470,12 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "nota": "Pregunta del día 10/20 (ADR clase 8), respuesta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55. 01-12: sale 1 min después de su pregunta (pedido del dueño).",
-      "tras": "historia_preg10_pregunta"
+      "tras": "historia_preg10_pregunta",
+      "instagram_id": "18345503299258566",
+      "enlace": "https://www.instagram.com/stories/bombero_flash/4047659007837986117",
+      "publicado_en": "2026-12-08T15:03+01:00"
     },
     {
       "id": "historia_preg11_pregunta",
@@ -2905,11 +2942,14 @@
       "imagenes": [],
       "texto": "Si ves a un bombero que no se tira al río para salvar a alguien… no es un cobarde 🌊\n\nAsí se rescata en una riada, como lo pide el temario de bombero:\n1️⃣ Primero tu seguridad y la de tu equipo: si el rescatador cae al agua, el rescate se duplica.\n2️⃣ Se empieza desde la orilla, con la bolsa de rescate: cuerda flotante de 15 a 25 m. Gritas «¡CUERDA!», lanzas un poco río arriba y, cuando la agarra, la corriente la lleva sola hacia la orilla, como un péndulo.\n⚠️ Solo sirve si la víctima está consciente y puede agarrarla.\n3️⃣ ¿Adónde la llevas? A una contracorriente: detrás de un obstáculo el agua frena y corre al revés. Es el «aparcamiento» del río.\n🕳️ En inundaciones urbanas, si se levanta la tapa de una alcantarilla se forma un remolino que arrastra a quien pasa por encima.\n\nHa caído en Córdoba 2025, Sevilla 2025, Valencia 2018, Alicante 2021 y 2022, Granada 2024 y 2025, Salamanca 2025 y Cádiz 2017.\n\n¿De qué comunidad opositas? 👇\nComenta «RÍO» y te mando la prueba de 7 días de Bombero Flash: más de 500 exámenes reales.\n\nFuentes: temario oficial de bombero, tema de otros rescates (rescate acuático: preceptos básicos, bolsa de rescate, accidentes hidrotopográficos). Exámenes oficiales de Ayto. de Córdoba 2025 (cabo), Ayto. de Sevilla 2025, Ayto. de Valencia 2018, Consorcio de Alicante 2021 y 2022, Granada 2024 (cabo) y Diputación de Granada 2025, Ayto. de Salamanca 2025 y Cádiz 2017.\n\n#oposicionesbombero #bomberos #testdebombero #rescate #bomberoflash",
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "palabra_linkdm": "RÍO",
       "portada_ms": 4000,
       "comentario": "¿Sabías que en una riada lo primero NO es la víctima? 👀🌊 Comenta RÍO y te mando 7 días gratis con más de 500 exámenes reales de bombero.",
-      "nota": "Reel RÍO (rescate acuático, tema 25), estilo dibujos, teoría primero y exámenes al final. Aprobado por el dueño 02-12."
+      "nota": "Reel RÍO (rescate acuático, tema 25), estilo dibujos, teoría primero y exámenes al final. Aprobado por el dueño 02-12.",
+      "instagram_id": "18078799721782927",
+      "enlace": "https://www.instagram.com/reel/DgmzxI_sHwQ/",
+      "publicado_en": "2026-12-06T13:03+01:00"
     },
     {
       "id": "reel_60_harina",
@@ -3032,11 +3072,14 @@
       "imagenes": [],
       "texto": "🔥 Examen de bombero: la bombona de butano se prende por la válvula y sale un dardo de fuego. ¿Apagas la llama?\n\n⚠️ Casi todo el mundo diría que sí… y es un error. Si apagas la llama y el gas sigue saliendo, se forma una nube invisible que pesa más que el aire, se queda pegada al suelo y a la primera chispa explota. Mientras arde, la llama se está comiendo ese gas.\n\n✅ Lo correcto:\n1️⃣ Cerrar la llave si se puede.\n2️⃣ Si no, dejar que arda.\n3️⃣ Enfriar la bombona con agua.\n\n📝 ¿Por qué enfriarla? Dentro el butano está licuado a presión. Si se calienta, la presión sube, el recipiente revienta y todo ese líquido hierve de golpe: es una BLEVE, una explosión física seguida de una bola de fuego.\n\nHa caído en Valencia, Burgos, Cádiz, Córdoba y Málaga.\n\n¿De qué comunidad opositas? 👇\nComenta «BOMBONA» y te mando la prueba de 7 días de Bombero Flash: más de 500 exámenes reales.\n\nFuentes: temario oficial de bombero (gases licuados, BLEVE, actuación en fugas incendiadas); exámenes oficiales de Valencia 2017, Burgos 2017, Cádiz 2026, Córdoba 2021 y Málaga 2024.\n\n#oposicionesbombero #bomberos #testdebombero #seguridadencasa #bomberoflash",
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "palabra_linkdm": "BOMBONA",
       "portada_ms": 6000,
       "comentario": "¿Tú habrías apagado la llama? 👀🔥 Comenta BOMBONA y te mando 7 días de prueba con más de 500 exámenes reales de bombero.",
-      "nota": "Estilo guía (dardo de fuego, BLEVE). Dueño 05-12 09:45: «el de la bombona es toppp»."
+      "nota": "Estilo guía (dardo de fuego, BLEVE). Dueño 05-12 09:45: «el de la bombona es toppp».",
+      "instagram_id": "18112650863338116",
+      "enlace": "https://www.instagram.com/reel/DgpzyZmoI5r/",
+      "publicado_en": "2026-12-07T17:01+01:00"
     },
     {
       "id": "reel_68_enchufe",
@@ -3046,25 +3089,31 @@
       "imagenes": [],
       "texto": "⚡ Examen de bombero: tu hijo mete una horquilla en el enchufe y le pasa la corriente. ¿Qué le salva: el automático o el diferencial?\n\n⚠️ Casi todo el mundo diría que el automático… y es un error. El magnetotérmico (el que salta cuando enchufas demasiadas cosas) protege los cables de sobrecargas y cortocircuitos. Para saltar necesita muchos amperios, y a una persona la pueden matar unos pocos miliamperios.\n\n✅ El que le salva es el diferencial:\n1️⃣ Compara la corriente que entra con la que vuelve.\n2️⃣ Si falta un poco, se está escapando a tierra… a través del cuerpo.\n3️⃣ Con solo 30 mA (alta sensibilidad) corta en una fracción de segundo.\n\n🔘 Tiene un botón de prueba (T): púlsalo cada mes para comprobar que funciona.\n\n📝 Ha caído en Sevilla, Málaga, Madrid, Fuengirola, Jaén y Teruel.\n\n¿De qué comunidad opositas? 👇\nComenta «ENCHUFE» y te mando la prueba de 7 días de Bombero Flash: más de 500 exámenes reales.\n\nFuentes: temario oficial de bombero (electricidad, instalaciones de baja tensión, riesgo eléctrico); REBT (RD 842/2002), ITC-BT-24 y ITC-BT-25 (diferenciales de alta sensibilidad de 30 mA). Exámenes oficiales de Ayto. de Sevilla 2023, Consorcio de Málaga 2024, Ayto. de Madrid 2021, Fuengirola 2025, Ayto. de Jaén 2023 y Diputación de Teruel 2025.\n\n#oposicionesbombero #bomberos #testdebombero #seguridadencasa #bomberoflash",
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "palabra_linkdm": "ENCHUFE",
       "portada_ms": 8200,
       "comentario": "¿Sabías que el automático no te protege a ti? 👀⚡ Comenta ENCHUFE y te mando 7 días de prueba con más de 500 exámenes reales de bombero.",
-      "nota": "Estilo guía nivel BOMBONA (diferencial vs magnetotérmico). Regla del dueño 05-12: todo vídeo terminado se programa al momento."
+      "nota": "Estilo guía nivel BOMBONA (diferencial vs magnetotérmico). Regla del dueño 05-12: todo vídeo terminado se programa al momento.",
+      "instagram_id": "17881871622566415",
+      "enlace": "https://www.instagram.com/reel/DgnPEK9MdtW/",
+      "publicado_en": "2026-12-06T17:02+01:00"
     },
     {
       "id": "reel_69_piscina",
-      "fecha": "2026-12-08 17:00",
+      "fecha": "2026-12-07 21:00",
       "tipo": "reel",
       "video": "media/reels/reel-69-piscina.mp4",
       "imagenes": [],
       "texto": "🏊 Examen de bombero: sacas a un bañista de la piscina. No responde y no respira. ¿Empiezas con 30 compresiones, como en una RCP normal?\n\n⚠️ Casi todo el mundo diría que sí… y es un error. En un adulto que cae fulminado se empieza por el pecho, pero en un ahogado el corazón se ha parado por falta de oxígeno. Si solo aprietas, mueves sangre sin oxígeno.\n\n✅ Lo correcto (ERC 2025):\n1️⃣ Abre la vía aérea y tapa la nariz.\n2️⃣ 5 ventilaciones de rescate, viendo cómo sube el pecho.\n3️⃣ Después, 30 compresiones y 2 ventilaciones.\n\n📝 Y no inmovilices el cuello de entrada: solo si se ha tirado de cabeza o hay un golpe.\n\nHa caído en Sevilla, Cáceres, Albacete, A Coruña, Córdoba y Cartagena.\n\n¿De qué comunidad opositas? 👇\nComenta «PISCINA» y te mando la prueba de 7 días de Bombero Flash: más de 500 exámenes reales.\n\nFuentes: European Resuscitation Council Guidelines 2025 (Special Circumstances, ahogamiento: empezar con 5 ventilaciones y seguir con RCP estándar) y temario oficial de bombero (soporte vital, rescate acuático). Exámenes oficiales de Ayto. de Sevilla 2023, Diputación de Cáceres 2025, Ayto. de Albacete 2020, Ayto. de A Coruña 2024, Consorcio de Córdoba 2025 y Cartagena 2026.\n\n#oposicionesbombero #bomberos #testdebombero #primerosauxilios #bomberoflash",
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "palabra_linkdm": "PISCINA",
       "portada_ms": 7800,
       "comentario": "¿Tú habrías empezado por el pecho? 👀🏊 Comenta PISCINA y te mando 7 días de prueba con más de 500 exámenes reales de bombero.",
-      "nota": "Estilo guía nivel BOMBONA (ahogado: 5 ventilaciones primero, ERC 2025). Regla del dueño 05-12: todo vídeo terminado se programa al momento."
+      "nota": "Estilo guía nivel BOMBONA (ahogado: 5 ventilaciones primero, ERC 2025). Regla del dueño 05-12: todo vídeo terminado se programa al momento.",
+      "instagram_id": "17959084704295408",
+      "enlace": "https://www.instagram.com/reel/DgqPQd4Bt13/",
+      "publicado_en": "2026-12-07T21:01+01:00"
     },
     {
       "id": "reel_70_manta",
@@ -3072,13 +3121,20 @@
       "tipo": "reel",
       "video": "media/reels/reel-70-manta.mp4",
       "imagenes": [],
-      "texto": "❄️ Examen de bombero: tu abuelo lleva toda la noche en el suelo del salón y está helado. Le pones una manta térmica: ¿el dorado o el plateado tocando su cuerpo?\n\n⚠️ Casi todo el mundo pone el dorado, porque parece el lado que da calor… y es un error. La manta no da calor: solo devuelve el que pierde el cuerpo. El plateado refleja el calor que sale de la piel y lo devuelve hacia él.\n\n✅ Plateado hacia dentro, dorado hacia fuera.\n\n📝 Y la hipotermia no es solo cosa de la montaña: también pasa en casa y en la ciudad.\n🌡️ Menos de 35 °C: hipotermia. Menos de 28 °C: grave.\n❤️ Si no respira, la reanimación se alarga: el frío protege el cerebro.\n\nHa caído en Guadalajara, Huesca, Navarra, Huelva, Motril y Barcelona.\n\n¿De qué comunidad opositas? 👇\nComenta «MANTA» y te mando la prueba de 7 días de Bombero Flash: más de 500 exámenes reales.\n\nFuentes: temario oficial de bombero (primeros auxilios, lesiones por frío) y ERC 2025 (hipotermia accidental: reanimación prolongada). Exámenes oficiales de Ayto. de Guadalajara 2025, Ayto. de Huesca 2024, Navarra 2023, Ayto. de Huelva 2023, Motril 2025 y Generalitat de Cataluña 2018.\n\n#oposicionesbombero #bomberos #testdebombero #primerosauxilios #bomberoflash",
+      "texto": "❄️ Examen de bombero: tu abuelo lleva toda la noche en el suelo del salón y está helado. Le pones una manta térmica: ¿el dorado o el plateado tocando su cuerpo?\n\n⚠️ Casi todo el mundo pone el dorado, porque parece el lado que da calor… y es un error. La manta no da calor: solo devuelve el que pierde el cuerpo. El plateado refleja el calor que sale de la piel y lo devuelve hacia él.\n\n✅ Plateado hacia dentro, dorado hacia fuera.\n\n📝 Y la hipotermia no es solo cosa de la montaña: también pasa en casa y en la ciudad.\n🌡️ Menos de 35 °C: hipotermia. Menos de 28 °C: grave.\n❤️ Si no respira, la reanimación se alarga: el frío protege el cerebro.\n\nHa caído en Guadalajara, Huesca, Navarra, Huelva, Motril y Barcelona.\n\n¿De qué comunidad opositas? 👇\nComenta «MANTA» y te mando un test de examen de bombero gratis, sin registrarte.\n\nFuentes: temario oficial de bombero (primeros auxilios, lesiones por frío) y ERC 2025 (hipotermia accidental: reanimación prolongada). Exámenes oficiales de Ayto. de Guadalajara 2025, Ayto. de Huesca 2024, Navarra 2023, Ayto. de Huelva 2023, Motril 2025 y Generalitat de Cataluña 2018.\n\n#oposicionesbombero #bomberos #testdebombero #primerosauxilios #bomberoflash",
       "ia": false,
       "estado": "pendiente",
       "palabra_linkdm": "MANTA",
       "portada_ms": 8800,
-      "comentario": "¿Tú qué lado habrías puesto hacia dentro? 👀❄️ Comenta MANTA y te mando 7 días de prueba con más de 500 exámenes reales de bombero.",
-      "nota": "Estilo guía nivel BOMBONA (manta térmica, hipotermia en casa). Regla del dueño 05-12: todo vídeo terminado se programa al momento."
+      "comentario": "¿Tú qué lado habrías puesto hacia dentro? 👀❄️ Comenta MANTA y te mando un test de examen de bombero gratis.",
+      "nota": "Estilo guía nivel BOMBONA (manta térmica, hipotermia en casa). Regla del dueño 05-12: todo vídeo terminado se programa al momento.",
+      "privado": {
+        "titulo": "❄️ Tu test de examen de bombero",
+        "subtitulo": "Preguntas reales, gratis y sin registrarte.",
+        "boton": "Hacer el test",
+        "url": "https://bomberoflash.es/?visita",
+        "texto": "¡Gracias por comentar! 🚒 Aquí tienes un test con preguntas reales de examen de bombero, gratis y sin registrarte: {url}\n\nSi te gusta, prueba Bombero Flash 7 días con más de 500 exámenes: bomberoflash.es/planes"
+      }
     },
     {
       "id": "reel_64_astana",
@@ -3099,13 +3155,13 @@
     },
     {
       "id": "reel_65_puerta",
-      "fecha": "2026-12-07 21:00",
+      "fecha": "2026-12-08 17:00",
       "tipo": "reel",
       "video": "media/reels/reel-65-puerta.mp4",
       "imagenes": [],
       "texto": "🔥 Los dos abren la misma puerta en un incendio. A uno le sale una bola de fuego a la cara. Al otro, no.\n\nLa diferencia son 3 pasos:\n1️⃣ Comprobar el calor: una pulsación de agua al tercio superior de la puerta. Si se evapora al momento, detrás hay mucho calor.\n2️⃣ Colocarte: agachado, en el lado seguro según hacia dónde abre la puerta y protegido por la pared, que aguanta más que la puerta.\n3️⃣ Abrir solo un poco: mirar por encima y por debajo del plano neutro. Si hay colchón de gases, dos pulsaciones a las esquinas superiores del fondo, y se vuelve a cerrar.\n\n⚠️ La trampa: abrir de golpe un incendio que se está ahogando por falta de oxígeno. Entra aire y llega el backdraft. Así cayó en Santander 2026.\n\n🏠 Y en casa: duerme con la puerta cerrada. En las pruebas de UL FSRI, la habitación con la puerta cerrada se quedó por debajo de 38 °C; la abierta pasó de 500 °C.\n\n👇 Comenta ABRIR y te mando por privado las preguntas de examen que han caído de esto.\n📌 Guárdalo para repasar.\n\nBombero Flash: más de 500 exámenes reales de bombero de toda España. Pruébala 7 días gratis: enlace en la bio.\n\n#oposicionesbombero #bomberos #oposiciones #bombero #incendios\n.\n.\n📚 Fuentes: temario de bombero, tema de teoría del fuego (técnicas de apertura de puertas y backdraft); examen Ayuntamiento de Santander 2026 (bombero); UL FSRI, «Close Before You Doze» (fsri.org).",
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "palabra_linkdm": "ABRIR",
       "portada_ms": 5600,
       "comentario": "¿Tú la habrías abierto de golpe? 👀🔥 Comenta ABRIR y te mando por privado las 15 preguntas de examen que han caído de esto.",
@@ -3116,7 +3172,10 @@
         "url": "https://raw.githubusercontent.com/angelfernandezmartinez9-glitch/bomberoflash-publicador/main/regalos/abrir-puerta-preguntas.pdf",
         "texto": "¡Gracias por comentar! 🔥 Aquí tienes el PDF con los 3 pasos para abrir una puerta en un incendio y 15 preguntas de exámenes oficiales con soluciones: {url}\n\nSi quieres practicar con más de 500 exámenes de bombero, prueba Bombero Flash 7 días gratis: bomberoflash.es/planes"
       },
-      "nota": "Reel ABRIR PUERTA: primer reel con el formato de la referencia DgiQExnhWWY (pantalla partida, lista 1/3-2/3-3/3, «Comenta X» = regalo PDF). Aprobado por el dueño 05-12 01:05 («este reel ya está y me gusta, prográmalo»)."
+      "nota": "Reel ABRIR PUERTA: primer reel con el formato de la referencia DgiQExnhWWY (pantalla partida, lista 1/3-2/3-3/3, «Comenta X» = regalo PDF). Aprobado por el dueño 05-12 01:05 («este reel ya está y me gusta, prográmalo»).",
+      "instagram_id": "18404726272201809",
+      "enlace": "https://www.instagram.com/reel/DgsYlyqh3Ks/",
+      "publicado_en": "2026-12-08T17:01+01:00"
     },
     {
       "id": "reel_66_humo_escalera",
@@ -3126,7 +3185,7 @@
       "imagenes": [],
       "texto": "🔥 Son las 3 de la mañana, huele a quemado, abres la puerta… y la escalera de tu edificio está llena de humo. ¿Bajas corriendo?\n\n❌ Es justo lo que hace casi todo el mundo… y lo que más mata. La caja de escalera funciona como una chimenea: el humo caliente y tóxico sube por ella muy rápido.\n\n✅ Lo que dicen los bomberos:\n1️⃣ Cierra la puerta. Tu puerta es tu escudo.\n2️⃣ Toallas mojadas en las rendijas para que no entre el humo.\n3️⃣ Vete a una ventana o balcón lejos del fuego, llama al 112 y haz señales.\n🚫 Nunca cojas el ascensor.\n\n🎓 En el examen de bombero esto es el EFECTO CHIMENEA: el humo sube por escaleras y huecos verticales.\n\n👇 Comenta TOALLA y te mando más preguntas como esta.\n📲 Mándaselo a alguien que viva en un piso.\n\nCon Bombero Flash entrenas con más de 500 exámenes reales de bombero. Pruébalo 7 días: enlace en la bio.\n\n#bomberos #oposicionesbombero #incendio #seguridad #emergencias\n.\n.\n📚 Fuente: Bomberos Comunidad de Madrid, «Cómo actuar en caso de incendio de vivienda» (si hay humo en la escalera, no salga; cierre puertas, tape rendijas con toallas mojadas, pida ayuda desde ventana o balcón y llame al 112; no use el ascensor).",
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "palabra_linkdm": "TOALLA",
       "portada_ms": 1000,
       "comentario": "¿Tú habrías bajado corriendo? 👀🔥 Comenta TOALLA y te mando más preguntas de examen como esta.",
@@ -3137,7 +3196,10 @@
         "url": "https://bomberoflash.es/?visita",
         "texto": "¡Gracias por comentar! 🔥 Aquí tienes un test con preguntas reales de examen de bombero, gratis y sin registrarte: {url}\n\nSi te gusta, prueba Bombero Flash 7 días con más de 500 exámenes: bomberoflash.es/planes"
       },
-      "nota": "Reel 3D HUMO EN LA ESCALERA (Blender en el PC del dueño). Aprobado por el dueño 05-12 09:39 («prográmalo»)."
+      "nota": "Reel 3D HUMO EN LA ESCALERA (Blender en el PC del dueño). Aprobado por el dueño 05-12 09:39 («prográmalo»).",
+      "instagram_id": "18164348755507137",
+      "enlace": "https://www.instagram.com/reel/Dgs0K1mBQ7c/",
+      "publicado_en": "2026-12-08T21:02+01:00"
     },
     {
       "id": "reel_68_gases_truco",
@@ -3147,11 +3209,14 @@
       "imagenes": [],
       "texto": "🧪 Examen de bombero: hay una fuga. ¿Qué gas sube, el butano o el acetileno?\n\nSale el acetileno, y aquí falla casi todo el mundo. El truco para no fallar nunca más: el aire «pesa» 29. Si el gas pesa menos de 29, sube (metano 16, amoníaco 17, acetileno 26). Si pesa más, se queda abajo (propano 44, CO₂ 44, butano 58).\n\n🚒 En el trabajo: con fuga de butano se mide con el explosímetro abajo; con gas natural, arriba.\n\n📋 Ha caído en 8 exámenes: Almería 2010 y 2026, Córdoba 2026, Huesca 2022, Salamanca 2025, Sevilla 2021, Linares 2023 y Albacete 2024.\n\n💬 Comenta GASES y te mando 7 días gratis de Bombero Flash, con más de 500 exámenes reales.\n\n#bomberos #oposicionesbombero #oposicionesespaña #testbombero #bombero\n.\n.\n.\n📚 Masa molecular aproximada (g/mol): aire 29, metano 16, amoníaco 17, acetileno 26, propano 44, CO₂ 44, butano 58.",
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "palabra_linkdm": "GASES",
       "portada_ms": 3500,
       "comentario": "¿Te sabías el truco del 29 o te ha pillado el acetileno? 👀 ¿De qué comunidad opositas?",
-      "nota": "Versión mejorada (trampa + truco + uso en el trabajo + exámenes) de la pregunta de los gases del 04-12. Programada al terminar por la regla del dueño del 05-12."
+      "nota": "Versión mejorada (trampa + truco + uso en el trabajo + exámenes) de la pregunta de los gases del 04-12. Programada al terminar por la regla del dueño del 05-12.",
+      "instagram_id": "18104351981543312",
+      "enlace": "https://www.instagram.com/reel/DgmRTWJhaQd/",
+      "publicado_en": "2026-12-06T08:02+01:00"
     },
     {
       "id": "reel_71_flashover_real",
@@ -3164,8 +3229,11 @@
       "tipo": "reel",
       "imagenes": [],
       "ia": false,
-      "estado": "pendiente",
-      "nota": "Serie vídeos reales de fenómenos del fuego (el dueño tiene licencia de los 14 vídeos, 28-11). Programado al terminar por la regla del dueño del 05-12."
+      "estado": "publicado",
+      "nota": "Serie vídeos reales de fenómenos del fuego (el dueño tiene licencia de los 14 vídeos, 28-11). Programado al terminar por la regla del dueño del 05-12.",
+      "instagram_id": "18023353259968772",
+      "enlace": "https://www.instagram.com/reel/DgpYeb7q5eP/",
+      "publicado_en": "2026-12-07T13:02+01:00"
     },
     {
       "id": "reel_72_rollover_real",
@@ -3178,8 +3246,11 @@
       "tipo": "reel",
       "imagenes": [],
       "ia": false,
-      "estado": "pendiente",
-      "nota": "Serie vídeos reales de fenómenos del fuego (el dueño tiene licencia de los 14 vídeos, 28-11). Programado al terminar por la regla del dueño del 05-12."
+      "estado": "publicado",
+      "nota": "Serie vídeos reales de fenómenos del fuego (el dueño tiene licencia de los 14 vídeos, 28-11). Programado al terminar por la regla del dueño del 05-12.",
+      "instagram_id": "17958106890341728",
+      "enlace": "https://www.instagram.com/reel/Dgr9J5rAVHf/",
+      "publicado_en": "2026-12-08T13:01+01:00"
     },
     {
       "id": "reel_73_gases_real",
@@ -3301,8 +3372,69 @@
       "nota": "Reel ABLANDADO sobre el vídeo de @mccormack_ray que mandó el dueño el 05-12 (autor del clip sin licencia declarada; crédito en vídeo y texto, como el de Astaná). Primer reel del estilo cinético sin cajas (GSAP, palabras al ritmo de la voz). Programado al terminar por la regla del dueño del 05-12. Archivos en project-files reels-diarios/videos-reales/motor-kinetico/."
     },
     {
+      "id": "historia_app_dentro_1",
+      "fecha": "2026-12-08 23:30",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-2026-12-08/d1-libros.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "publicando",
+      "nota": "Serie «Bombero Flash por dentro» (1/5): Libros de test. Sustituye a las de extintor que el dueño rechazó 08-12. Esperando su OK. 21:25 dueño: le gusta la 5; 1-4 rehechas con versión de PC y varias imágenes. 21:30: sin repetir pantallas ni fotos de temas (v3). 21:43: v4 (portadas, Madrid en móvil, explicación completa). 22:30 dueño: no subir aún; v5 (Andalucía, 3 móviles con la BLEVE de Cádiz 2026). Hora por decidir. 22:36: vuelta a v4 tal cual + Navarra en vez de Madrid + 3.er móvil. 23:29 dueño: «Pónlas ahora para subir» → pendiente.",
+      "publicando_desde": "2026-12-08T23:30+01:00"
+    },
+    {
+      "id": "historia_app_dentro_2",
+      "fecha": "2026-12-08 23:31",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-2026-12-08/d2-examenes.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "pendiente",
+      "nota": "Serie «Bombero Flash por dentro» (2/5): 501 exámenes. Sustituye a las de extintor que el dueño rechazó 08-12. Esperando su OK. 21:25 dueño: le gusta la 5; 1-4 rehechas con versión de PC y varias imágenes. 21:30: sin repetir pantallas ni fotos de temas (v3). 21:43: v4 (portadas, Madrid en móvil, explicación completa). 22:30 dueño: no subir aún; v5 (Andalucía, 3 móviles con la BLEVE de Cádiz 2026). Hora por decidir. 22:36: vuelta a v4 tal cual + Navarra en vez de Madrid + 3.er móvil. 23:29 dueño: «Pónlas ahora para subir» → pendiente."
+    },
+    {
+      "id": "historia_app_dentro_3",
+      "fecha": "2026-12-08 23:32",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-2026-12-08/d3b-explicacion-bleve.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "pendiente",
+      "nota": "Serie «Bombero Flash por dentro» (3/5): Exámenes por temas. Sustituye a las de extintor que el dueño rechazó 08-12. Esperando su OK. 21:25 dueño: le gusta la 5; 1-4 rehechas con versión de PC y varias imágenes. 21:30: sin repetir pantallas ni fotos de temas (v3). 21:43: v4 (portadas, Madrid en móvil, explicación completa). 22:30 dueño: no subir aún; v5 (Andalucía, 3 móviles con la BLEVE de Cádiz 2026). Hora por decidir. 22:36: vuelta a v4 tal cual + Navarra en vez de Madrid + 3.er móvil. 23:29 dueño: «Pónlas ahora para subir» → pendiente."
+    },
+    {
+      "id": "historia_app_dentro_4",
+      "fecha": "2026-12-08 23:33",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-2026-12-08/d4-psicotecnicos.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "pendiente",
+      "nota": "Serie «Bombero Flash por dentro» (4/5): Explicaciones. Sustituye a las de extintor que el dueño rechazó 08-12. Esperando su OK. 21:25 dueño: le gusta la 5; 1-4 rehechas con versión de PC y varias imágenes. 21:30: sin repetir pantallas ni fotos de temas (v3). 21:43: v4 (portadas, Madrid en móvil, explicación completa). 22:30 dueño: no subir aún; v5 (Andalucía, 3 móviles con la BLEVE de Cádiz 2026). Hora por decidir. 22:36: vuelta a v4 tal cual + Navarra en vez de Madrid + 3.er móvil. 23:16: móvil con un ejercicio de psicotécnico (Factor G, series). 23:29 dueño: «Pónlas ahora para subir» → pendiente."
+    },
+    {
+      "id": "historia_app_dentro_5",
+      "fecha": "2026-12-08 23:34",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-2026-12-08/a5-pruebalo.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "pendiente",
+      "nota": "Serie «Bombero Flash por dentro» (5/5): Pruébalo 7 días. Sustituye a las de extintor que el dueño rechazó 08-12. Esperando su OK. 21:25 dueño: le gusta la 5; 1-4 rehechas con versión de PC y varias imágenes. 22:30 dueño: no subir aún; v5 (Andalucía, 3 móviles con la BLEVE de Cádiz 2026). Hora por decidir. 22:36: vuelta a v4 tal cual + Navarra en vez de Madrid + 3.er móvil. 23:29 dueño: «Pónlas ahora para subir» → pendiente."
+    },
+    {
       "id": "carrusel_32-convocatorias",
-      "fecha": "2026-12-06 11:00",
+      "fecha": "2026-12-09 11:00",
       "tipo": "carrusel",
       "imagenes": [
         "media/carruseles-2026-12-05/A-convocatorias_01.jpg",
