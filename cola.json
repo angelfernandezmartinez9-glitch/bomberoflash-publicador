@@ -3395,8 +3395,9 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
-      "nota": "Serie «Bombero Flash por dentro» (2/5): 501 exámenes. Sustituye a las de extintor que el dueño rechazó 08-12. Esperando su OK. 21:25 dueño: le gusta la 5; 1-4 rehechas con versión de PC y varias imágenes. 21:30: sin repetir pantallas ni fotos de temas (v3). 21:43: v4 (portadas, Madrid en móvil, explicación completa). 22:30 dueño: no subir aún; v5 (Andalucía, 3 móviles con la BLEVE de Cádiz 2026). Hora por decidir. 22:36: vuelta a v4 tal cual + Navarra en vez de Madrid + 3.er móvil. 23:29 dueño: «Pónlas ahora para subir» → pendiente."
+      "estado": "publicando",
+      "nota": "Serie «Bombero Flash por dentro» (2/5): 501 exámenes. Sustituye a las de extintor que el dueño rechazó 08-12. Esperando su OK. 21:25 dueño: le gusta la 5; 1-4 rehechas con versión de PC y varias imágenes. 21:30: sin repetir pantallas ni fotos de temas (v3). 21:43: v4 (portadas, Madrid en móvil, explicación completa). 22:30 dueño: no subir aún; v5 (Andalucía, 3 móviles con la BLEVE de Cádiz 2026). Hora por decidir. 22:36: vuelta a v4 tal cual + Navarra en vez de Madrid + 3.er móvil. 23:29 dueño: «Pónlas ahora para subir» → pendiente.",
+      "publicando_desde": "2026-12-08T23:32+01:00"
     },
     {
       "id": "historia_app_dentro_3",
