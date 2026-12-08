@@ -52,7 +52,8 @@ DESDE = os.environ.get("DESDE", "2026-11-29")
 MAX_PRIVADOS = int(os.environ.get("MAX_PRIVADOS", "40"))
 MAX_DIA_POST = int(os.environ.get("MAX_DIA_POST", "25"))
 MAX_DIA = int(os.environ.get("MAX_DIA", "60"))
-DIAS_VIGILANCIA = 60  # cuántos días se vigila cada post
+DIAS_VIGILANCIA = 60  # cuántos días se guardan las huellas
+DIAS_RESPUESTA = int(os.environ.get("DIAS_RESPUESTA", "4"))  # 08-12: solo se escribe a quien comenta un post de los últimos días; los viejos virales (Astaná, gases) traían sobre todo gente de fuera
 DIAS_VENTANA = 7  # Instagram no deja responder en privado a comentarios de más de 7 días
 
 CUENTA = "bombero_flash"
@@ -129,7 +130,7 @@ def posts_vigilados(cola):
         except ValueError:
             continue
         # Un post viejo puede recibir comentarios nuevos; se vigila 60 días.
-        if ahora - cuando > timedelta(days=DIAS_VIGILANCIA):
+        if ahora - cuando > timedelta(days=DIAS_RESPUESTA):
             continue
         vigilados.append(post)
     return vigilados
@@ -201,8 +202,9 @@ def toca_responder(post, comentario):
     if post.get("todos_los_comentarios") or "pregunta" in str(post.get("id", "")):
         return True
     palabra = normal(post.get("palabra_linkdm") or "").strip()
-    # Reels, carruseles e imágenes: si el post pide «Comenta X», solo quien escribe X.
-    return not palabra or palabra in normal(texto)
+    # Reels, carruseles e imágenes: solo quien escribe la palabra del post. Sin palabra, nadie
+    # (08-12-2026: los posts sin palabra mandaban la tarjeta a cualquier comentario, sobre todo de fuera).
+    return bool(palabra) and palabra in normal(texto)
 
 
 def mandar_privado(uid, comentario_id, url, propio=None):
