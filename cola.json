@@ -3217,8 +3217,9 @@
       "tipo": "reel",
       "imagenes": [],
       "ia": false,
-      "estado": "pendiente",
-      "nota": "Serie vídeos reales de fenómenos del fuego (el dueño tiene licencia de los 14 vídeos, 28-11). Programado al terminar por la regla del dueño del 05-12."
+      "estado": "publicando",
+      "nota": "Serie vídeos reales de fenómenos del fuego (el dueño tiene licencia de los 14 vídeos, 28-11). Programado al terminar por la regla del dueño del 05-12.",
+      "publicando_desde": "2026-12-08T13:00+01:00"
     },
     {
       "id": "reel_73_gases_real",
