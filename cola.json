@@ -3387,7 +3387,8 @@
       "texto": "",
       "ia": false,
       "estado": "en_revision",
-      "nota": "Extintor (2/3): respuesta, 1 min después de la pregunta. Hecha 08-12 tras día flojo; esperando OK del dueño."
+      "nota": "Extintor (2/3): respuesta, 1 min después de la pregunta. Hecha 08-12 tras día flojo; esperando OK del dueño.",
+      "tras": "historia_extintor_1_pregunta"
     },
     {
       "id": "historia_extintor_3_pruebalo",
@@ -3399,7 +3400,8 @@
       "texto": "",
       "ia": false,
       "estado": "en_revision",
-      "nota": "Extintor (3/3): más de 500 exámenes + prueba 7 días. Hecha 08-12 tras día flojo; esperando OK del dueño."
+      "nota": "Extintor (3/3): más de 500 exámenes + prueba 7 días. Hecha 08-12 tras día flojo; esperando OK del dueño.",
+      "tras": "historia_extintor_2_respuesta"
     }
   ]
 }
