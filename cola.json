@@ -3370,6 +3370,66 @@
         "texto": "¡Gracias por comentar! 🚒 Aquí tienes el PDF del ablandado: cómo se hace, la trampa del examen y 16 preguntas de exámenes oficiales con soluciones: {url}\n\nSi quieres practicar con más de 500 exámenes de bombero, prueba Bombero Flash 7 días gratis: bomberoflash.es/planes"
       },
       "nota": "Reel ABLANDADO sobre el vídeo de @mccormack_ray que mandó el dueño el 05-12 (autor del clip sin licencia declarada; crédito en vídeo y texto, como el de Astaná). Primer reel del estilo cinético sin cajas (GSAP, palabras al ritmo de la voz). Programado al terminar por la regla del dueño del 05-12. Archivos en project-files reels-diarios/videos-reales/motor-kinetico/."
+    },
+    {
+      "id": "historia_app_dentro_1",
+      "fecha": "2026-12-08 23:30",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-2026-12-08/d1-libros.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "pendiente",
+      "nota": "Serie «Bombero Flash por dentro» (1/5): Libros de test. Sustituye a las de extintor que el dueño rechazó 08-12. Esperando su OK. 21:25 dueño: le gusta la 5; 1-4 rehechas con versión de PC y varias imágenes. 21:30: sin repetir pantallas ni fotos de temas (v3). 21:43: v4 (portadas, Madrid en móvil, explicación completa). 22:30 dueño: no subir aún; v5 (Andalucía, 3 móviles con la BLEVE de Cádiz 2026). Hora por decidir. 22:36: vuelta a v4 tal cual + Navarra en vez de Madrid + 3.er móvil. 23:29 dueño: «Pónlas ahora para subir» → pendiente."
+    },
+    {
+      "id": "historia_app_dentro_2",
+      "fecha": "2026-12-08 23:31",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-2026-12-08/d2-examenes.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "pendiente",
+      "nota": "Serie «Bombero Flash por dentro» (2/5): 501 exámenes. Sustituye a las de extintor que el dueño rechazó 08-12. Esperando su OK. 21:25 dueño: le gusta la 5; 1-4 rehechas con versión de PC y varias imágenes. 21:30: sin repetir pantallas ni fotos de temas (v3). 21:43: v4 (portadas, Madrid en móvil, explicación completa). 22:30 dueño: no subir aún; v5 (Andalucía, 3 móviles con la BLEVE de Cádiz 2026). Hora por decidir. 22:36: vuelta a v4 tal cual + Navarra en vez de Madrid + 3.er móvil. 23:29 dueño: «Pónlas ahora para subir» → pendiente."
+    },
+    {
+      "id": "historia_app_dentro_3",
+      "fecha": "2026-12-08 23:32",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-2026-12-08/d3b-explicacion-bleve.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "pendiente",
+      "nota": "Serie «Bombero Flash por dentro» (3/5): Exámenes por temas. Sustituye a las de extintor que el dueño rechazó 08-12. Esperando su OK. 21:25 dueño: le gusta la 5; 1-4 rehechas con versión de PC y varias imágenes. 21:30: sin repetir pantallas ni fotos de temas (v3). 21:43: v4 (portadas, Madrid en móvil, explicación completa). 22:30 dueño: no subir aún; v5 (Andalucía, 3 móviles con la BLEVE de Cádiz 2026). Hora por decidir. 22:36: vuelta a v4 tal cual + Navarra en vez de Madrid + 3.er móvil. 23:29 dueño: «Pónlas ahora para subir» → pendiente."
+    },
+    {
+      "id": "historia_app_dentro_4",
+      "fecha": "2026-12-08 23:33",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-2026-12-08/d4-psicotecnicos.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "pendiente",
+      "nota": "Serie «Bombero Flash por dentro» (4/5): Explicaciones. Sustituye a las de extintor que el dueño rechazó 08-12. Esperando su OK. 21:25 dueño: le gusta la 5; 1-4 rehechas con versión de PC y varias imágenes. 21:30: sin repetir pantallas ni fotos de temas (v3). 21:43: v4 (portadas, Madrid en móvil, explicación completa). 22:30 dueño: no subir aún; v5 (Andalucía, 3 móviles con la BLEVE de Cádiz 2026). Hora por decidir. 22:36: vuelta a v4 tal cual + Navarra en vez de Madrid + 3.er móvil. 23:16: móvil con un ejercicio de psicotécnico (Factor G, series). 23:29 dueño: «Pónlas ahora para subir» → pendiente."
+    },
+    {
+      "id": "historia_app_dentro_5",
+      "fecha": "2026-12-08 23:34",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-2026-12-08/a5-pruebalo.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "pendiente",
+      "nota": "Serie «Bombero Flash por dentro» (5/5): Pruébalo 7 días. Sustituye a las de extintor que el dueño rechazó 08-12. Esperando su OK. 21:25 dueño: le gusta la 5; 1-4 rehechas con versión de PC y varias imágenes. 22:30 dueño: no subir aún; v5 (Andalucía, 3 móviles con la BLEVE de Cádiz 2026). Hora por decidir. 22:36: vuelta a v4 tal cual + Navarra en vez de Madrid + 3.er móvil. 23:29 dueño: «Pónlas ahora para subir» → pendiente."
     }
   ]
 }
