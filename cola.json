@@ -3366,42 +3366,64 @@
       "nota": "Reel ABLANDADO sobre el vídeo de @mccormack_ray que mandó el dueño el 05-12 (autor del clip sin licencia declarada; crédito en vídeo y texto, como el de Astaná). Primer reel del estilo cinético sin cajas (GSAP, palabras al ritmo de la voz). Programado al terminar por la regla del dueño del 05-12. Archivos en project-files reels-diarios/videos-reales/motor-kinetico/."
     },
     {
-      "id": "historia_extintor_1_pregunta",
-      "fecha": "2026-12-08 19:50",
+      "id": "historia_app_dentro_1",
+      "fecha": "2026-12-08 20:15",
       "tipo": "historia",
       "imagenes": [
-        "media/historias-2026-12-08/h1-pregunta.jpg"
+        "media/historias-2026-12-08/a1-en-el-movil.jpg"
       ],
       "texto": "",
       "ia": false,
       "estado": "en_revision",
-      "nota": "Extintor altura 80-120 cm (1/3): pregunta Guadalajara 2025. Hecha 08-12 tras día flojo; esperando OK del dueño."
+      "nota": "Serie «Bombero Flash por dentro» (1/5): Libros de test. Sustituye a las de extintor que el dueño rechazó 08-12. Esperando su OK."
     },
     {
-      "id": "historia_extintor_2_respuesta",
-      "fecha": "2026-12-08 19:51",
+      "id": "historia_app_dentro_2",
+      "fecha": "2026-12-08 20:16",
       "tipo": "historia",
       "imagenes": [
-        "media/historias-2026-12-08/h2-respuesta.jpg"
+        "media/historias-2026-12-08/a2-examenes.jpg"
       ],
       "texto": "",
       "ia": false,
       "estado": "en_revision",
-      "nota": "Extintor (2/3): respuesta, 1 min después de la pregunta. Hecha 08-12 tras día flojo; esperando OK del dueño.",
-      "tras": "historia_extintor_1_pregunta"
+      "nota": "Serie «Bombero Flash por dentro» (2/5): 501 exámenes. Sustituye a las de extintor que el dueño rechazó 08-12. Esperando su OK."
     },
     {
-      "id": "historia_extintor_3_pruebalo",
-      "fecha": "2026-12-08 19:52",
+      "id": "historia_app_dentro_3",
+      "fecha": "2026-12-08 20:17",
       "tipo": "historia",
       "imagenes": [
-        "media/historias-2026-12-08/h3-pruebalo.jpg"
+        "media/historias-2026-12-08/a3-temas.jpg"
       ],
       "texto": "",
       "ia": false,
       "estado": "en_revision",
-      "nota": "Extintor (3/3): más de 500 exámenes + prueba 7 días. Hecha 08-12 tras día flojo; esperando OK del dueño.",
-      "tras": "historia_extintor_2_respuesta"
+      "nota": "Serie «Bombero Flash por dentro» (3/5): Exámenes por temas. Sustituye a las de extintor que el dueño rechazó 08-12. Esperando su OK."
+    },
+    {
+      "id": "historia_app_dentro_4",
+      "fecha": "2026-12-08 20:18",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-2026-12-08/a4-explicadas.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "en_revision",
+      "nota": "Serie «Bombero Flash por dentro» (4/5): Explicaciones. Sustituye a las de extintor que el dueño rechazó 08-12. Esperando su OK."
+    },
+    {
+      "id": "historia_app_dentro_5",
+      "fecha": "2026-12-08 20:19",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-2026-12-08/a5-pruebalo.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "en_revision",
+      "nota": "Serie «Bombero Flash por dentro» (5/5): Pruébalo 7 días. Sustituye a las de extintor que el dueño rechazó 08-12. Esperando su OK."
     }
   ]
 }
