@@ -3490,6 +3490,27 @@
         "texto": "¡Gracias por comentar! 🚒 Aquí tienes un test con preguntas reales de examen de bombero, gratis y sin registrarte: {url}\n\nSi te gusta, prueba Bombero Flash 7 días con más de 500 exámenes: bomberoflash.es/planes"
       },
       "nota": "Reel 3D BÚSQUEDA EN HUMO (14 planos Blender con personajes Quaternius CC0 en el PC del dueño; gancho «Si ves a un bombero…», cortes cada 1-3 s). Programado al terminar por la regla del dueño del 05-12."
+    },
+    {
+      "id": "reel_83_chorro_pulverizada",
+      "fecha": "2026-12-14 19:30",
+      "tipo": "reel",
+      "video": "media/reels/reel-83-chorro-pulverizada.mp4",
+      "imagenes": [],
+      "texto": "🔥 Examen de bombero: mismo fuego, mismos litros de agua… ¿qué enfría más, el chorro compacto o el agua pulverizada?\n\nCasi todo el mundo elige el chorro: llega más lejos y pega más fuerte. Error.\n💧 Del chorro compacto solo trabaja alrededor del 20 % del agua. El resto resbala y acaba en el suelo.\n🌫️ La pulverizada (gotas de 0,3 a 1 mm) tiene muchísima más superficie para robar calor: se aprovecha del 70 al 90 %. Unas 4 veces más.\n\n⚠️ La trampa: el ablandado. Desde la ventana, a un punto fijo del techo, se hace con CHORRO SÓLIDO. Nunca con el cono abierto: tapa la salida de los gases y los empuja hacia dentro (efecto pistón).\n\n📝 Ha caído en Cádiz 2026, Almería Levante 2025 y Almería 2021.\n\n👇 ¿De qué comunidad opositas? Comenta GOTA y te mando un test con preguntas reales de examen.\n📲 Mándaselo a quien oposite contigo.\n\nCon Bombero Flash practicas con más de 500 exámenes oficiales de bombero. Pruébala 7 días: enlace en la bio.\n\n#bomberos #oposicionesbombero #bombero #incendios #bomberoflash\n.\n.\n📚 Fuentes: temario de bombero (agentes extintores: formas de aplicación del agua; incendios de interior: ablandado o ataque exterior ofensivo). Exámenes oficiales: Consorcio de Cádiz 2026 (rendimiento de la pulverizada frente al chorro: «4 veces más»), Almería Levante 2025 (la pulverización fina absorbe más calor) y Ayto. de Almería 2021 (qué es el ataque ablandado).\n",
+      "ia": false,
+      "estado": "pendiente",
+      "palabra_linkdm": "GOTA",
+      "portada_ms": 2600,
+      "comentario": "¿Tú habrías elegido el chorro o la pulverizada? 💧🔥 ¿De qué comunidad opositas? Comenta GOTA y te mando un test de examen gratis.",
+      "privado": {
+        "titulo": "🚒 Tu test de examen de bombero",
+        "subtitulo": "Preguntas reales, gratis y sin registrarte.",
+        "boton": "Hacer el test",
+        "url": "https://bomberoflash.es/?visita",
+        "texto": "¡Gracias por comentar! 🚒 Aquí tienes un test con preguntas reales de examen de bombero, gratis y sin registrarte: {url}\n\nSi te gusta, prueba Bombero Flash 7 días con más de 500 exámenes: bomberoflash.es/planes"
+      },
+      "nota": "Reel 3D GOTA (chorro compacto vs agua pulverizada + trampa del ablandado) a partir de la referencia de @hen_nozzles (Dgs0FijvT-T) que mandó el dueño el 09-12. 17 planos Blender con personajes Quaternius CC0, pantalla partida. Va el 14-12 para no pisar reel_80_ablandado_real (13-12). Programado al terminar por la regla del dueño del 05-12."
     }
   ]
 }
