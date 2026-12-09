@@ -3476,8 +3476,9 @@
       "tipo": "reel",
       "imagenes": [],
       "ia": false,
-      "estado": "pendiente",
-      "nota": "Hecho a partir del reel de referencia Dgqrfr_ilJl (pantalla partida rollover/flashover, 6,7k vistas). Regla del dueño 05-12: todo vídeo terminado se programa al momento. 09-12: sustituido por la versión 3D con personas (Blender + Quaternius CC0)."
+      "estado": "publicando",
+      "nota": "Hecho a partir del reel de referencia Dgqrfr_ilJl (pantalla partida rollover/flashover, 6,7k vistas). Regla del dueño 05-12: todo vídeo terminado se programa al momento. 09-12: sustituido por la versión 3D con personas (Blender + Quaternius CC0).",
+      "publicando_desde": "2026-12-09T19:31+01:00"
     },
     {
       "id": "reel_82_busqueda_humo",
