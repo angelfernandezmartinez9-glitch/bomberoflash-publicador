@@ -3451,7 +3451,7 @@
       "fecha": "2026-12-09 19:30",
       "video": "media/reels/reel-81-flashover-backdraft.mp4",
       "palabra_linkdm": "FUEGO",
-      "portada_ms": 5400,
+      "portada_ms": 2000,
       "texto": "🔥 Examen de bombero: flashover y backdraft. Los dos pueden matar… pero a uno lo provocas tú, al abrir una puerta.\n\n🟠 FLASHOVER: la habitación tiene aire. El humo del techo pasa de 500 °C y su calor baja hasta los muebles: sofá, alfombra y cortinas arden a la vez. Te avisa antes el rollover: lenguas de fuego que ruedan por el techo.\n\n🟡 BACKDRAFT: la habitación está cerrada. El fuego se queda sin oxígeno, casi no hay llamas, pero sigue soltando gases. Abres la puerta, entra aire de golpe… y sale una bola de fuego por el hueco.\n\n👀 Señales antes de abrir: humo amarillento que entra y sale a pulsos (el fuego «respira»), cristales negros y puerta caliente.\n\n⚠️ La trampa del examen: el flashover lo provoca la TEMPERATURA. El backdraft, la ENTRADA DE AIRE.\n\n📝 Ha caído en Huesca 2025, Tenerife 2020, Sevilla 2018, Cádiz 2022 y Salamanca 2022.\n\n👇 ¿De qué comunidad opositas? Comenta FUEGO y te mando por privado un PDF con 15 preguntas de examen de flashover y backdraft, con sus soluciones.\n📲 Mándaselo a quien oposite contigo.\n\nCon Bombero Flash practicas con más de 500 exámenes oficiales de bombero. Pruébala 7 días: enlace en la bio.\n\n#bomberos #oposicionesbombero #flashover #backdraft #bomberoflash\n.\n.\n📚 Fuentes: temario de bombero (teoría del fuego: flashover, rollover y backdraft; UNE-EN ISO 13943). Exámenes oficiales: Diputación de Huesca 2025, Consorcio de Tenerife 2020, Diputación de Sevilla 2018, Cádiz 2022 y Ayto. de Salamanca 2022.",
       "comentario": "¿A cuál lo provocas tú: al flashover o al backdraft? 🔥 Comenta FUEGO y te mando las 15 preguntas de examen con soluciones.",
       "privado": {
@@ -3465,11 +3465,11 @@
       "imagenes": [],
       "ia": false,
       "estado": "pendiente",
-      "nota": "Hecho a partir del reel de referencia Dgqrfr_ilJl (pantalla partida rollover/flashover, 6,7k vistas). Regla del dueño 05-12: todo vídeo terminado se programa al momento."
+      "nota": "Hecho a partir del reel de referencia Dgqrfr_ilJl (pantalla partida rollover/flashover, 6,7k vistas). Regla del dueño 05-12: todo vídeo terminado se programa al momento. 09-12: sustituido por la versión 3D con personas (Blender + Quaternius CC0)."
     },
     {
       "id": "carrusel_32-convocatorias",
-      "fecha": "2026-12-09 11:00",
+      "fecha": "2026-12-10 11:00",
       "tipo": "carrusel",
       "imagenes": [
         "media/carruseles-2026-12-05/A-convocatorias_01.jpg",
