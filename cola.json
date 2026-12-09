@@ -3526,6 +3526,27 @@
         "texto": "¡Gracias por comentar! 🚒 Aquí tienes un test con preguntas reales de examen de bombero, gratis y sin registrarte: {url}\n\nSi te gusta, prueba Bombero Flash 7 días con más de 500 exámenes: bomberoflash.es/planes"
       },
       "nota": "Reel 3D GOTA (chorro compacto vs agua pulverizada + trampa del ablandado) a partir de la referencia de @hen_nozzles (Dgs0FijvT-T) que mandó el dueño el 09-12. 17 planos Blender con personajes Quaternius CC0, pantalla partida. Va el 14-12 para no pisar reel_80_ablandado_real (13-12). Programado al terminar por la regla del dueño del 05-12."
+    },
+    {
+      "id": "reel_84_goch_humo",
+      "fecha": "2026-12-12 19:30",
+      "tipo": "reel",
+      "video": "media/reels/reel-84-goch-humo.mp4",
+      "imagenes": [],
+      "ia": false,
+      "estado": "pendiente",
+      "palabra_linkdm": "HUMO",
+      "portada_ms": 5000,
+      "comentario": "¿Sabías que el humo puede explotar? 💥 ¿De qué comunidad opositas? Comenta HUMO y te mando las 14 preguntas de examen con soluciones.",
+      "privado": {
+        "titulo": "¡Aquí tienes tu PDF! 💥 14 preguntas de examen",
+        "subtitulo": "Flashover, backdraft y explosión de humo: qué dispara cada uno.",
+        "boton": "Descargar el PDF",
+        "url": "https://raw.githubusercontent.com/angelfernandezmartinez9-glitch/bomberoflash-publicador/main/regalos/humo-preguntas.pdf",
+        "texto": "¡Gracias por comentar! 💥 Aquí tienes el PDF «Cuando el humo explota»: flashover, backdraft, explosión de humo y rollover en una tabla y 14 preguntas de exámenes oficiales con soluciones: {url}\n\nSi quieres practicar con más de 500 exámenes de bombero, prueba Bombero Flash 7 días: bomberoflash.es/planes"
+      },
+      "texto": "🔥 Examen de bombero: no mires las llamas. Mira el humo.\n\n📍 Goch (Alemania), 12 de agosto de 2022. Arde una nave llena de palés y abono. Los bomberos llevan pocos minutos allí cuando los gases del humo se encienden de golpe. La onda expansiva lanza a un bombero contra un vehículo; él y su compañero acaban en helicóptero, con quemaduras. A la autoescala se le derrite el plástico.\n\n💨 ¿Cómo puede explotar el humo? Porque el humo es combustible sin quemar. Cuando esos gases se mezclan con el aire y entran en su rango de inflamabilidad, solo falta una chispa.\n\n⚠️ La trampa del examen: tres fenómenos, tres detonantes.\n🟠 Flashover → la temperatura.\n🟡 Backdraft → la entrada de aire.\n🟣 Explosión de humo → una fuente de ignición, muchas veces en otro recinto.\n\n📝 La explosión de humo ha caído en Navarra 2023, Zaragoza 2022, Ferrol 2025 y Palencia 2026.\n\n🫡 Retirarse a tiempo no es huir: es volver a casa.\n\n👇 ¿Opositas a bombero en España? Comenta HUMO y te mando por privado un PDF con 14 preguntas reales de examen de estos fenómenos, con sus soluciones.\n📲 Mándaselo a quien oposite contigo.\n\nCon Bombero Flash practicas con más de 500 exámenes oficiales de bombero. Pruébala 7 días: enlace en la bio.\n\n#bomberos #oposicionesbombero #incendios #bombero #bomberoflash\n.\n.\n🎥 Vídeo: tv-niederrhein («Großbrand mit Explosionen in Goch»). Recortado, con rótulos y voz añadidos.\n📚 Fuentes: informe de la Freiwillige Feuerwehr Goch (12-8-2022) y Policía de Kleve (15-8-2022); temario de bombero, teoría del fuego (flashover, backdraft y explosión de humo; UNE-EN ISO 13943). Exámenes oficiales: Navarra 2023, Ayto. de Zaragoza 2022, Ayto. de Ferrol 2025 y Diputación de Palencia 2026.",
+      "nota": "Reel sobre vídeo real (incendio de Goch 2022, tv-niederrhein vía @rez_hse, sin licencia declarada; se acredita). Pedido por el dueño 09-12 como embudo: historia + explicación + trampa + Comenta HUMO → PDF regalo + prueba 7 días. Motor cinético; archivos en project-files videos/reel-goch-humo/. Programado al terminar por la regla del 05-12."
     }
   ]
 }
