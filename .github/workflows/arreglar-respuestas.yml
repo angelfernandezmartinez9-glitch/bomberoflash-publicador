@@ -1,0 +1,28 @@
+name: Arreglar respuestas sueltas
+
+on:
+  push:
+    branches: [claude/arreglar-respuestas-1796858620]
+    paths: [respuestas_arreglo/**]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: arreglar-respuestas
+  cancel-in-progress: false
+
+jobs:
+  arreglar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Arreglar
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python publicador/arreglar_respuestas.py respuestas_arreglo/2026-12-09.json

@@ -1,0 +1,132 @@
+{
+ "modo": "comprobar",
+ "desde": "2026-12-09T22:00:00",
+ "posts": [
+  {
+   "media": "18000843678109682",
+   "respuestas": [
+    {
+     "persona": "4682faf4af8c69e4",
+     "contiene": "choro",
+     "texto": "¡Buen apunte! Esa pulsación corta a la puerta antes de abrir también nos dice mucho de cómo está el humo dentro 💪"
+    },
+    {
+     "persona": "1be6182044b437d2",
+     "contiene": "fuego",
+     "texto": "¡Te lo hemos mandado por privado! Mucho ánimo con la oposición 📩"
+    }
+   ]
+  },
+  {
+   "media": "17996871812851365",
+   "respuestas": [
+    {
+     "persona": "e733d7eacddccf1c",
+     "contiene": "manta",
+     "texto": "¡Ya lo tienes en privado! A ver qué nota sacas en el test 💪"
+    },
+    {
+     "persona": "007c879c6f2117d6",
+     "contiene": "mismo",
+     "texto": "Tienes razón en que en la práctica la diferencia es pequeña: lo que más abriga es que la manta tape bien y corte el viento. Pero en el examen la respuesta que dan por buena es plateado hacia dentro con frío, y por eso la contamos así 😉"
+    }
+   ]
+  },
+  {
+   "media": "18141100324636018",
+   "respuestas": [
+    {
+     "persona": "52d8b9f17bc05d15",
+     "contiene": "plano",
+     "texto": "¡Enviado por privado! El plano neutro cae mucho en examen 😉"
+    }
+   ]
+  },
+  {
+   "media": "18650557270055680",
+   "respuestas": [
+    {
+     "persona": "6086242fcad3bffc",
+     "contiene": "100",
+     "texto": "¡Correcto! A 120° cada anclaje carga el 100 % del peso, por eso en rescate se busca un ángulo lo más cerrado posible 💪"
+    }
+   ]
+  },
+  {
+   "media": "17958106890341728",
+   "respuestas": [
+    {
+     "persona": "c7c187e1de533563",
+     "contiene": "rollover",
+     "texto": "¡Correcto, es el rollover! Te lo hemos mandado por privado 🔥"
+    },
+    {
+     "persona": "a8188e3b3d3bbcff",
+     "contiene": "rollover",
+     "texto": "¡Bien visto! Ya lo tienes en privado 🔥"
+    }
+   ]
+  },
+  {
+   "media": "18154437949478910",
+   "respuestas": [
+    {
+     "persona": "ade4e8de80e34979",
+     "contiene": "36",
+     "texto": "¡Casi! 36 min es la autonomía total. Si restas los 50 bar de la alarma te quedan 30 min de trabajo: (300 − 50) × 6 = 1.500 l ÷ 50 = 30 min. Lo tienes en la 2.ª foto 😉"
+    },
+    {
+     "persona": "12fc19742e2e0bc5",
+     "contiene": "36",
+     "texto": "¡Muy cerca! 36 min sería la autonomía total. La de trabajo es hasta que salta la alarma: restas 50 bar y salen 30 min."
+    },
+    {
+     "persona": "cd09c9b7611c7daa",
+     "contiene": "1800",
+     "texto": "¡El cálculo está bien hecho! Solo falta un paso: antes de dividir se restan los 50 bar de la alarma. (300 − 50) × 6 = 1.500 l ÷ 50 = 30 min de trabajo."
+    },
+    {
+     "persona": "36a310f4b592422b",
+     "contiene": "30",
+     "texto": "¡Correcto! 30 min de trabajo antes de que salte la alarma 💪"
+    },
+    {
+     "persona": "c49ec4b7d24e2675",
+     "contiene": "1500",
+     "texto": "¡Exacto, así se hace! Explicado paso a paso."
+    },
+    {
+     "persona": "f350c10abbbac9af",
+     "contiene": "36",
+     "texto": "¡Casi! 36 min es la autonomía total. Restando los 50 bar de la alarma quedan 30 min de trabajo."
+    },
+    {
+     "persona": "0f15a4c669f302e8",
+     "contiene": "litros",
+     "texto": "¡Buena observación! Litros y presión no son lo mismo: multiplicarlos da los litros de aire que habría a presión atmosférica (ley de Boyle), que es como lo piden en el examen. Y los 6 l son el dato del enunciado; en el parque son muy habituales las de 6,8 l."
+    },
+    {
+     "persona": "a73e9ef4aadb5afb",
+     "contiene": "coeficiente",
+     "texto": "Buena pregunta. Si el enunciado o las bases dan un coeficiente reductor (por cómo se comprime el aire a 300 bar), se aplica. Si no lo dan, como aquí, se calcula sin él."
+    },
+    {
+     "persona": "3076a2b15d427156",
+     "contiene": "escaleras",
+     "texto": "Te contestamos: los 50 l/min son el dato que da el enunciado, así que da igual lo que estés haciendo. En la realidad cambia mucho: en reposo se gasta bastante menos y con mucho esfuerzo, como subir escaleras con el equipo, bastante más.",
+     "forzar": true
+    }
+   ]
+  },
+  {
+   "media": "18112650863338116",
+   "respuestas": [
+    {
+     "persona": "fcfe49887c6d8fd4",
+     "contiene": "butano",
+     "texto": "¡Eso es! Mientras el gas arde no se forma la nube, por eso se deja arder. El peligro de BLEVE viene si el fuego calienta la propia bombona, y por eso se enfría con agua 💧"
+    }
+   ]
+  }
+ ]
+}
