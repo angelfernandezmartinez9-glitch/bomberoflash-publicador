@@ -3292,8 +3292,11 @@
       "tipo": "reel",
       "imagenes": [],
       "ia": false,
-      "estado": "pendiente",
-      "nota": "Serie vídeos reales de fenómenos del fuego (el dueño tiene licencia de los 14 vídeos, 28-11). Programado al terminar por la regla del dueño del 05-12."
+      "estado": "publicado",
+      "nota": "Serie vídeos reales de fenómenos del fuego (el dueño tiene licencia de los 14 vídeos, 28-11). Programado al terminar por la regla del dueño del 05-12.",
+      "instagram_id": "17984300750921018",
+      "enlace": "https://www.instagram.com/reel/DgxG1t0T8K8/",
+      "publicado_en": "2026-12-10T13:02+01:00"
     },
     {
       "id": "reel_75_arbol_navidad",
@@ -3570,8 +3573,29 @@
       "nota": "Segundo reel con el vídeo de Astaná (referencia Dgg3chQMXt2 de @tonygoi, ViralHog pide licencia: licensing@ViralHog.com; se acredita). Pedido por el dueño 09-12: explicar qué pasó + embudo. Tema: humo negro → nube blanca = vapor (1.700 l, 540 cal, enfriamiento principal). Archivos en project-files videos/reel-astana-humo/. Programado al terminar por la regla del 05-12."
     },
     {
+      "id": "reel_86_lanza_directo",
+      "fecha": "2026-12-13 19:30",
+      "tipo": "reel",
+      "video": "media/reels/reel-86-lanza.mp4",
+      "imagenes": [],
+      "ia": false,
+      "estado": "pendiente",
+      "palabra_linkdm": "LANZA",
+      "portada_ms": 3200,
+      "comentario": "¿Tú también habrías apuntado a las llamas? 🔥 ¿De qué comunidad opositas? Comenta LANZA y te mando las 15 preguntas de examen con soluciones.",
+      "privado": {
+        "titulo": "¡Aquí tienes tu PDF! 🔥 15 preguntas de examen",
+        "subtitulo": "Ataque directo e indirecto: 0-15° y 15-30°, lo que más cae.",
+        "boton": "Descargar el PDF",
+        "url": "https://raw.githubusercontent.com/angelfernandezmartinez9-glitch/bomberoflash-publicador/main/regalos/lanza-ataque-directo-indirecto.pdf",
+        "texto": "¡Gracias por comentar! 🔥 Aquí tienes el PDF «Ataque directo e indirecto»: dónde apunta la lanza, los dos conos que caen (0-15° y 15-30°) y 15 preguntas de exámenes oficiales con soluciones: {url}\n\nSi quieres practicar con más de 500 exámenes de bombero, prueba Bombero Flash 7 días: bomberoflash.es/planes"
+      },
+      "texto": "🔥 Examen de bombero: fíjate dónde apunta la lanza. No es a las llamas.\n\n🎥 Cámara en el casco: un bombero ataca una construcción de madera ardiendo. Apunta a la madera que arde, a la base del fuego. Eso es un ATAQUE DIRECTO.\n\n🪵 ¿Por qué ahí? Las llamas solo son gases ardiendo. Lo que los fabrica es la madera caliente: la pirólisis. De repente todo se vuelve blanco (vapor)… y vuelve a arder, porque la madera seguía caliente.\n➡️ Directo: agua al combustible, cono de 0 a 15°, aplicaciones largas.\n\n⚠️ La trampa: el ataque INDIRECTO es otra cosa. Se llena de vapor un recinto cerrado, desde fuera, con el cono de 15 a 30°. Y nunca con nadie dentro.\n\n📝 Ha caído en Navarra 2021 y 2023, Diputación de Soria 2025, Consorcio de Córdoba 2026 y Diputación de Albacete 2026.\n\n👇 ¿Opositas a bombero en España? Comenta LANZA y te mando por privado un PDF con 15 preguntas reales de examen sobre el ataque directo e indirecto, con sus soluciones.\n📲 Mándaselo a quien oposite contigo.\n\nCon Bombero Flash practicas con más de 500 exámenes oficiales de bombero. Pruébala 7 días: enlace en la bio.\n\n#bomberos #oposicionesbombero #bombero #incendios #bomberoflash\n.\n.\n🎥 Vídeo: @miguellveramx (Instagram). Recortado, con rótulos y voz añadidos.\n📚 Fuentes: temario de bombero (incendios de interior: técnicas de aplicación del agua; ataque directo, indirecto de Lloyd Layman y combinado). Exámenes oficiales: Navarra 2021 y 2023 (cono 0-15° directo / 15-30° indirecto), Diputación de Soria 2025 y Diputación de Albacete 2026 (cono del indirecto), Consorcio de Córdoba 2026 (chorro pleno a la base del fuego).",
+      "nota": "Reel sobre el vídeo de la referencia DeDMKj9Bi3X (@miguellveramx, sin licencia declarada; se acredita). Pedido por el dueño 10-12: «hazme este vídeo… explicando qué sucede». Tema: ataque directo (al combustible, 0-15°) vs indirecto (vapor, 15-30°, nadie dentro). Archivos en project-files videos/reel-lanza-ataque-directo/. Programado al terminar por la regla del 05-12."
+    },
+    {
       "id": "carrusel_32-convocatorias",
-      "fecha": "2026-12-10 11:00",
+      "fecha": "2026-12-11 11:00",
       "tipo": "carrusel",
       "imagenes": [
         "media/carruseles-2026-12-05/A-convocatorias_01.jpg",
@@ -3655,7 +3679,7 @@
     },
     {
       "id": "carrusel_35-navarra",
-      "fecha": "2026-12-13 19:30",
+      "fecha": "2026-12-13 11:00",
       "tipo": "carrusel",
       "imagenes": [
         "media/carruseles-2026-12-05/D-navarra_01.jpg",
