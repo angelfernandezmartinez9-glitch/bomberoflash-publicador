@@ -20,7 +20,7 @@
   "hora": "14:00",
   "fecha_studio": "11 dic 2026",
   "hora_studio": "14:00",
-  "estado": "pendiente"
+  "estado": "programado"
  },
  {
   "id": "reel_66_humo_escalera",
@@ -31,7 +31,7 @@
   "hora": "20:00",
   "fecha_studio": "11 dic 2026",
   "hora_studio": "20:00",
-  "estado": "pendiente"
+  "estado": "programado"
  },
  {
   "id": "reel_65_puerta",
@@ -42,7 +42,7 @@
   "hora": "09:00",
   "fecha_studio": "12 dic 2026",
   "hora_studio": "9:00",
-  "estado": "pendiente"
+  "estado": "programado"
  },
  {
   "id": "reel_69_piscina",
@@ -53,7 +53,7 @@
   "hora": "14:00",
   "fecha_studio": "12 dic 2026",
   "hora_studio": "14:00",
-  "estado": "pendiente"
+  "estado": "programado"
  },
  {
   "id": "reel_67_bombona",
@@ -64,7 +64,7 @@
   "hora": "20:00",
   "fecha_studio": "12 dic 2026",
   "hora_studio": "20:00",
-  "estado": "pendiente"
+  "estado": "programado"
  },
  {
   "id": "reel_33_descarga",
@@ -75,7 +75,7 @@
   "hora": "09:00",
   "fecha_studio": "13 dic 2026",
   "hora_studio": "9:00",
-  "estado": "pendiente"
+  "estado": "programado"
  },
  {
   "id": "reel_68_enchufe",
@@ -86,7 +86,7 @@
   "hora": "14:00",
   "fecha_studio": "13 dic 2026",
   "hora_studio": "14:00",
-  "estado": "pendiente"
+  "estado": "programado"
  },
  {
   "id": "reel_59_rio",
@@ -97,7 +97,7 @@
   "hora": "20:00",
   "fecha_studio": "13 dic 2026",
   "hora_studio": "20:00",
-  "estado": "pendiente"
+  "estado": "programado"
  },
  {
   "id": "reel_68_gases_truco",
@@ -108,7 +108,7 @@
   "hora": "09:00",
   "fecha_studio": "14 dic 2026",
   "hora_studio": "9:00",
-  "estado": "pendiente"
+  "estado": "programado"
  },
  {
   "id": "reel_39_mapa",
