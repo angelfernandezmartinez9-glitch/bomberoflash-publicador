@@ -23,7 +23,7 @@ Para ponerlo en marcha, sigue [CONFIGURAR.md](CONFIGURAR.md) (una sola vez).
 
 Lo mismo que sale en Instagram (reels y carruseles, no historias) se sube a TikTok a la misma hora con `publicador/tiktok.py`, gratis y con la API oficial de TikTok. Para conectarlo, sigue [CONFIGURAR_TIKTOK.md](CONFIGURAR_TIKTOK.md).
 
-- Sube los posts de `cola.json` con fecha desde `tiktok_desde`. `"redes": ["tiktok"]` hace que un post salga solo en TikTok; `"texto_tiktok"` le pone otro texto.
+- Sube los posts de `cola.json` con fecha desde `tiktok_desde`. `"redes": ["tiktok"]` hace que un post salga solo en TikTok; `"texto_tiktok"` le pone otro texto y `"imagenes_tiktok"` otras fotos (1080x1920).
 - En TikTok se cambia «Comenta X y te mando…» por «enlace en mi perfil», porque el envío automático por privado solo funciona en Instagram.
 - Hasta que TikTok apruebe la app, los posts llegan a la bandeja de TikTok del móvil y se publican con un toque. Después, con la variable `TIKTOK_MODO` en `directo`, salen solos.
 
