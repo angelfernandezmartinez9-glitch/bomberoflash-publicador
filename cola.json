@@ -3292,9 +3292,11 @@
       "tipo": "reel",
       "imagenes": [],
       "ia": false,
-      "estado": "publicando",
+      "estado": "publicado",
       "nota": "Serie vídeos reales de fenómenos del fuego (el dueño tiene licencia de los 14 vídeos, 28-11). Programado al terminar por la regla del dueño del 05-12.",
-      "publicando_desde": "2026-12-10T13:01+01:00"
+      "instagram_id": "17984300750921018",
+      "enlace": "https://www.instagram.com/reel/DgxG1t0T8K8/",
+      "publicado_en": "2026-12-10T13:02+01:00"
     },
     {
       "id": "reel_75_arbol_navidad",
