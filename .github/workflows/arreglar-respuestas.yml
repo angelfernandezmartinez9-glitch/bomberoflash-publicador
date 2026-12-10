@@ -3,7 +3,7 @@ name: Arreglar respuestas sueltas
 on:
   push:
     branches: [claude/arreglar-respuestas-1796858620]
-    paths: [respuestas_arreglo/**]
+    paths: [respuestas_arreglo/**, privados_viejos/**]
 
 permissions:
   contents: read
@@ -14,6 +14,7 @@ concurrency:
 
 jobs:
   arreglar:
+    if: contains(github.event.head_commit.message, 'sueltas')
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -26,3 +27,18 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: python publicador/arreglar_respuestas.py respuestas_arreglo/2026-12-09.json
+
+  privado-post-viejo:
+    if: contains(github.event.head_commit.message, 'privado')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Privado a quien comentó
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python publicador/privado_post_viejo.py privados_viejos/ataque.json
