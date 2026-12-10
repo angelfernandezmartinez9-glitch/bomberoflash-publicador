@@ -3594,6 +3594,27 @@
       "nota": "Reel sobre el vídeo de la referencia DeDMKj9Bi3X (@miguellveramx, sin licencia declarada; se acredita). Pedido por el dueño 10-12: «hazme este vídeo… explicando qué sucede». Tema: ataque directo (al combustible, 0-15°) vs indirecto (vapor, 15-30°, nadie dentro). Archivos en project-files videos/reel-lanza-ataque-directo/. Programado al terminar por la regla del 05-12."
     },
     {
+      "id": "reel_87_sueldo",
+      "fecha": "2026-12-14 13:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-87-sueldo.mp4",
+      "imagenes": [],
+      "ia": false,
+      "estado": "pendiente",
+      "palabra_linkdm": "SUELDO",
+      "portada_ms": 4600,
+      "comentario": "¿Te esperabas tanto? 💶 ¿De qué comunidad opositas? Comenta SUELDO y te mando de dónde sale cada cifra.",
+      "privado": {
+        "titulo": "¡Aquí tienes tu PDF! 💶 Sueldo de bombero 2026",
+        "subtitulo": "De dónde sale cada cifra y cómo mirar el de tu convocatoria.",
+        "boton": "Descargar el PDF",
+        "url": "https://raw.githubusercontent.com/angelfernandezmartinez9-glitch/bomberoflash-publicador/main/regalos/sueldo-bombero-2026.pdf",
+        "texto": "¡Gracias por comentar! 💶 Aquí tienes el PDF «Sueldo de bombero 2026»: la fórmula (sueldo base + destino + específico), las cifras de Cataluña, Murcia y Córdoba con su boletín oficial y cómo calcular el sueldo de TU convocatoria en 3 pasos: {url}\n\nSi quieres practicar con más de 500 exámenes de bombero, prueba Bombero Flash 7 días: bomberoflash.es/planes"
+      },
+      "texto": "💶 ¿Cuánto cobra de verdad un bombero en España? 3 sitios donde se pasa de los 3.000 € al mes.\n\n1️⃣ Bombers de la Generalitat de Catalunya: bombero/a de primera (C1-14) → 3.459,54 €/mes · 48.189,14 €/año\n2️⃣ Consorcio de Extinción de Incendios y Salvamento de la Región de Murcia (C1, nivel 18) → 45.063,50 €/año · ≈ 3.219 €/mes en 14 pagas\n3️⃣ Consorcio Provincial de Prevención y Extinción de Incendios de Córdoba, bombero-conductor (C1, nivel 18) → 44.649,52 €/año · ≈ 3.189 €/mes en 14 pagas\n\n⚠️ Ojo: son sueldos fijos BRUTOS, sin trienios ni horas extra. Antes de cobrarlos hay que sacar la plaza.\n\n👇 Comenta SUELDO y te mando el PDF con de dónde sale cada cifra y cómo mirar el sueldo de TU convocatoria.\n📌 Guárdalo y mándaselo a quien oposite contigo.\n\nPrepara la oposición con exámenes oficiales en Bombero Flash: 7 días de prueba desde el enlace de la bio.\n\n#bombero #oposicionesbombero #bomberos #oposiciones #sueldobombero\n.\n.\n📚 Fuentes: tabla retributiva 2026 de Bombers de la Generalitat (gencat.cat) · BORM nº 75, 1-4-2026 (CEIS Región de Murcia) · BOP Córdoba 12-6-2026 (valoración puestos Consorcio, bombero-conductor nivel 18) · sueldo base C1 y complemento de destino 2026 (Secretaría de Estado de Presupuestos y Gastos).\n🎥 Primeros y últimos segundos: @miguellveramx (Instagram). Fotos: bomberos reales.",
+      "nota": "Serie «preguntas simples del nicho» (referencia DeuOmcQAjgR, pedido del dueño 10-12: «hazlos y pon vídeos y fotos reales»). Cifras de tablas oficiales 2026; Madrid excluido por no confirmarse. Archivos en project-files videos/reel-sueldo-bombero/. Programado al terminar por la regla del 05-12."
+    },
+    {
       "id": "carrusel_32-convocatorias",
       "fecha": "2026-12-11 11:00",
       "tipo": "carrusel",
