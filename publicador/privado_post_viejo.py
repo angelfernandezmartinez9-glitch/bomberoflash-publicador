@@ -8,6 +8,7 @@ Lista los comentarios del post; a los que llevan la palabra y tienen menos de 7 
 salvo que ya tengan respuesta nuestra. En los registros no salen nombres.
 """
 import datetime as dt
+import hashlib
 import json
 import os
 import sys
@@ -22,6 +23,7 @@ CUENTA = "bombero_flash"
 def main():
     cfg = json.load(open(sys.argv[1], encoding="utf-8"))
     mandar = cfg.get("modo") == "mandar"
+    solo = set(cfg.get("solo") or [])  # sha256(usuario)[:16]; vacío = todos
     uid = os.environ["IG_USER_ID"].strip()
     media = llamar("GET", cfg["comentario"], fields="media").get("media", {}).get("id")
     lista = comentarios(media)
@@ -41,6 +43,9 @@ def main():
             continue
         if ya:
             print(f"  {estado} -> ya atendido")
+            continue
+        if solo and hashlib.sha256(c.get("username", "").encode()).hexdigest()[:16] not in solo:
+            print(f"  {estado} -> fuera de la lista (ya tenía privado o no es de España)")
             continue
         if not mandar:
             print(f"  {estado} -> se le mandaría")

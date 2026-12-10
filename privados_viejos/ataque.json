@@ -1,2 +1,11 @@
-{"modo": "comprobar", "comentario": "17975960940190092", "palabra": "ataque",
- "respuesta": "¡Te lo hemos mandado por privado! Mucho ánimo con la oposición 📩"}
+{
+ "modo": "mandar",
+ "comentario": "17975960940190092",
+ "palabra": "ataque",
+ "respuesta": "¡Te lo hemos mandado por privado! Mucho ánimo con la oposición 📩",
+ "solo": [
+  "694a0cdaae85566d",
+  "fdba1265bbb03089",
+  "57f5546d9095d30c"
+ ]
+}
