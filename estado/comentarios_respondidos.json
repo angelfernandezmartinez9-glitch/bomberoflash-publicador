@@ -292,23 +292,6 @@
   "ffb51ca2969d2f955240": "2026-12-08"
  },
  "contador": {
-  "2026-12-07": {
-   "carrusel_24-excarcelacion": 1,
-   "carrusel_28-hidraulica": 1,
-   "carrusel_29-epi": 1,
-   "carrusel_30-formulas": 1,
-   "reel_37_agua": 1,
-   "reel_40_grupo": 1,
-   "reel_42_bot": 3,
-   "reel_58_ventilador": 1,
-   "reel_59_rio": 2,
-   "reel_60_harina": 2,
-   "reel_63_bateria": 1,
-   "reel_64_astana": 1,
-   "reel_68_gases_truco": 7,
-   "reel_69_piscina": 1,
-   "total": 24
-  },
   "2026-12-08": {
    "carrusel_30-formulas": 3,
    "reel_34_boilover": 1,
@@ -334,7 +317,8 @@
    "reel_81_flashover_backdraft": 9,
    "reel_88_bases_murcia": 1,
    "total": 17
-  }
+  },
+  "2026-12-11": {}
  },
  "personas": {
   "00ac78a31fc5aaa1014b": "2026-12-05",
