@@ -16,6 +16,7 @@ import hashlib
 import json
 import os
 import sys
+import time
 import urllib.parse
 import urllib.request
 
@@ -65,6 +66,7 @@ def main():
                 print(f"  #{i}: se respondería en el hilo")
                 continue
             res = llamar("POST", f"{cid}/replies", message=r["texto"])
+            time.sleep(6)
             print(f"  #{i}: respondida en el hilo ({'ok' if res.get('id') else 'sin id'})")
         sueltas = [c for c in lista if c.get("username") == CUENTA
                    and (c.get("text") or "").startswith("@") and (c.get("timestamp") or "") >= desde]
