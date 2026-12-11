@@ -45,7 +45,12 @@ def main():
     desde = cfg["desde"]
     fallos = 0
     for n, post in enumerate(cfg["posts"], 1):
-        lista = comentarios(post["media"])
+        try:
+            lista = comentarios(post["media"])
+        except Exception as e:  # noqa: BLE001
+            print(f"Post {n}: no se pudo leer ({str(e)[:80]})")
+            fallos += 1
+            continue
         print(f"Post {n}: {len(lista)} comentarios de primer nivel")
         for i, r in enumerate(post["respuestas"], 1):
             cand = [c for c in lista if huella(c.get("username")) == r["persona"]
