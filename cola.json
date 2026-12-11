@@ -3813,6 +3813,19 @@
       "comentario": "¿Cuál de las 7 confundías tú: columna seca, BIE o hidrante? 🤔 Practica con exámenes reales de bombero: prueba Bombero Flash 7 días, enlace en la bio 🚒",
       "texto": "🏢 Detector, pulsador, extintor, BIE, rociador, columna seca e hidrante: en el examen de bombero los mezcla casi todo el mundo. Parte 1 de 3.\n\nTodos hacen una de cuatro cosas:\n🔵 Detectar: el detector, sin que nadie haga nada.\n🟡 Avisar: el pulsador, lo aprieta una persona.\n🟠 Apagar: extintor y BIE (agua a presión, la usa cualquiera) y el rociador, que detecta y apaga con la misma pieza.\n🔴 Agua para el bombero: la columna seca va vacía (toma de 70 en la calle, salidas de 45 en planta) y el hidrante da mucho caudal y poca presión para llenar la autobomba, no para atacar el fuego.\n\n⚠️ La trampa: decir que el hidrante es para atacar el fuego. Sirve para abastecer.\n👉 Antes de preguntar qué es, pregunta quién la usa: el vecino o el bombero.\n\n¿Y cada cuánto se revisa cada una? En la parte 2: síguenos.\n📌 Guárdalo y mándaselo a quien oposite contigo.\n\n¿Opositas a bombero en España? Con Bombero Flash practicas con más de 500 exámenes oficiales de bombero. Pruébala 7 días: enlace en la bio.\n\n#bomberos #oposicionesbombero #bombero #oposiciones #proteccioncontraincendios\n.\n.\n📚 Fuentes: RD 513/2017 (RIPCI) y su reforma por el RD 164/2025; temario de bombero, tema de instalaciones de protección contra incendios. Ha caído en Almería Poniente (2023 y 2025), Córdoba (2019) y Cádiz (2019).",
       "nota": "Formato del reel de referencia DgS4b0mPcjY (enki.academy, válvulas, 141k): lista rápida → 4 funciones → cada pieza animada → lección → «parte 2». Pedido del dueño 11-12. CTA prueba 7 días, sin regalo."
+    },
+    {
+      "id": "reel_92_venturi",
+      "fecha": "2026-12-17 13:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-92-venturi.mp4",
+      "imagenes": [],
+      "ia": false,
+      "estado": "pendiente",
+      "portada_ms": 4600,
+      "comentario": "¿Tú qué habrías dicho: sube o baja? 👇 Si te ha pillado, imagina el examen: practica con exámenes reales de bombero y prueba Bombero Flash 7 días, enlace en la bio 🚒",
+      "texto": "💧 Estrechas la manguera… y justo en el estrechamiento, ¿la presión sube o baja?\n\nCasi todo el mundo dice que sube. En el examen de bombero, es al revés:\n➡️ El agua no se comprime: si el hueco es más pequeño, acelera para que pase el mismo caudal (continuidad).\n➡️ Bernoulli: presión + velocidad + altura = constante. Es un sueldo fijo: si gastas más en velocidad, te queda menos para presión.\n➡️ Manguera plana → en el estrecho, la presión BAJA. Es el efecto Venturi.\n\n🧯 Lo usas en cada incendio: el proporcionador de espuma. En su estrechamiento la presión cae tanto que aspira el espumógeno del bidón, sin bomba aparte.\n\n⚠️ La trampa: si el diámetro se reduce a la mitad, la velocidad no se duplica: se multiplica por 4 (la sección va al cuadrado).\n\n📌 Guárdalo y mándaselo a quien oposite contigo.\n\n¿Opositas a bombero en España? Con Bombero Flash practicas con más de 500 exámenes oficiales de bombero. Pruébala 7 días: enlace en la bio.\n\n#bomberos #oposicionesbombero #bombero #oposiciones #hidraulica\n.\n.\n📚 Fuentes: temario de bombero, hidráulica (continuidad, Bernoulli y efecto Venturi; proporcionadores de espuma). Ha caído en Almería Poniente y Almería Levante (2025), Córdoba (2023) y Marbella (2026).",
+      "nota": "Formato del reel de referencia Df29MetPXLu (engipedia.io, Bernoulli, 158k): pregunta contraintuitiva + fórmula por colores + «sueldo fijo» + prueba visual + error típico. Pedido del dueño 11-12. CTA prueba 7 días."
     }
   ]
 }
