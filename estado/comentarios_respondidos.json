@@ -68,6 +68,7 @@
   "36a0b6e03c33d53a70fc": "2026-12-05",
   "383713bb3092dc87d0f9": "2026-12-10",
   "385f4a7a04dfb20caa1a": "2026-12-07",
+  "399b5da6f72f14f2353d": "2026-12-11",
   "3c48872184bd47d6dfd8": "2026-12-06",
   "3c952d9953d49d728d0a": "2026-12-01",
   "3cf38e8368bf2ef9f256": "2026-12-04",
@@ -344,9 +345,10 @@
    "reel_74_boilover_real": 2,
    "reel_75_arbol_navidad": 3,
    "reel_81_flashover_backdraft": 1,
+   "reel_82_busqueda_humo": 1,
    "reel_88_bases_murcia": 1,
    "reel_89_donde_hay_plazas": 13,
-   "total": 21
+   "total": 22
   }
  },
  "personas": {
@@ -604,6 +606,7 @@
   "c85478a03fa106574707": "2026-12-05",
   "c86da2875c698927b8e5": "2026-12-09",
   "ca5871d4fead82b41946": "2026-12-07",
+  "cad604da1b5fb0024b86": "2026-12-11",
   "cb438c4dc3085e420e10": "2026-12-06",
   "cba219cb9b94aebd2f43": "2026-12-10",
   "cd1ddbca03778db88fc4": "2026-12-04",
