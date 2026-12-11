@@ -3800,6 +3800,27 @@
         "media/tiktok-carruseles/tiktok-D-navarra_05.jpg",
         "media/tiktok-carruseles/tiktok-D-navarra_06.jpg"
       ]
+    },
+    {
+      "id": "reel_90_presion_bomba",
+      "fecha": "2026-12-15 13:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-90-presion-bomba.mp4",
+      "imagenes": [],
+      "texto": "🔥 Examen de bombero: incendio en un garaje, tres plantas bajo tierra. ¿Le das MÁS presión a la bomba… o MENOS?\n\nCasi todo el mundo dice «más», porque está más lejos. Error.\n🚒 La bomba paga tres cosas: la presión que pide la lanza + las pérdidas de carga (lo que se come la manguera al rozar) + la altura.\n📏 Cada 10 metros de agua ≈ 1 bar. Si la lanza sube 10 m, la bomba paga 1 bar más. Si baja, la gravedad empuja a tu favor y ese bar SE RESTA.\n\n🧮 Ejemplo: lanza a 6 bar, 10 bar de pérdidas y la lanza 30 m por debajo → 6 + 10 − 3 = 13 bar en bomba.\n⚠️ La trampa: sumar la altura (19 bar). Y ojo: las pérdidas nunca se restan, ni bajando.\n\n📝 Ha caído en Almería Poniente 2026, Navarra 2024 y Ferrol 2023.\n\n👇 ¿De qué comunidad opositas? Comenta BOMBA y te mando un test con preguntas reales de examen.\n📲 Mándaselo a quien oposite contigo.\n\nCon Bombero Flash practicas con más de 500 exámenes oficiales de bombero. Pruébala 7 días: enlace en la bio.\n\n#bomberos #oposicionesbombero #bombero #hidraulica #bomberoflash\n.\n.\n📚 Fuentes: temario de bombero (hidráulica: ecuación de la línea, presión en bomba = presión en lanza + pérdidas de carga ± altura geométrica; 10 m.c.a. ≈ 1 bar). Exámenes oficiales: Almería Poniente 2026 (500 l/min a una cota inferior de 30 m, lanza a 6 bar, 100 m.c.a. de pérdidas → 13 bar), Navarra 2024 (PL 7 bar, altura −30 m, pérdidas 8 bar → 12 bar) y Ayto. de Ferrol 2023 (desnivel de 35 m por debajo de la bomba).\n",
+      "ia": false,
+      "estado": "pendiente",
+      "palabra_linkdm": "BOMBA",
+      "portada_ms": 6000,
+      "comentario": "¿Tú le habrías dado más presión o menos? 🚒💧 ¿De qué comunidad opositas? Comenta BOMBA y te mando un test de examen gratis.",
+      "privado": {
+        "titulo": "🚒 Tu test de examen de bombero",
+        "subtitulo": "Preguntas reales, gratis y sin registrarte.",
+        "boton": "Hacer el test",
+        "url": "https://bomberoflash.es/?visita",
+        "texto": "¡Gracias por comentar! 🚒 Aquí tienes un test con preguntas reales de examen de bombero, gratis y sin registrarte: {url}\n\nSi te gusta, prueba Bombero Flash 7 días con más de 500 exámenes: bomberoflash.es/planes"
+      },
+      "nota": "Reel estilo guía PRESIÓN EN BOMBA (sótano: la altura se resta; ejemplo 6+10−3=13; trampa 19) a partir de la referencia de @academiabomberosneo (DgQfRmXOmMx, 6,4k vistas) que mandó el dueño el 11-12. Programado al terminar por la regla del dueño del 05-12."
     }
   ]
 }
