@@ -2551,8 +2551,9 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
-      "nota": "Pregunta del día 13/20 (tetraedro del fuego), pregunta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55."
+      "estado": "publicando",
+      "nota": "Pregunta del día 13/20 (tetraedro del fuego), pregunta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55.",
+      "publicando_desde": "2026-12-11T15:02+01:00"
     },
     {
       "id": "historia_preg13_respuesta",
