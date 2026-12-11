@@ -207,11 +207,21 @@ def toca_responder(post, comentario):
     return bool(palabra) and palabra in normal(texto)
 
 
+RAW = "https://raw.githubusercontent.com/angelfernandezmartinez9-glitch/bomberoflash-publicador/main/"
+PAGES = "https://angelfernandezmartinez9-glitch.github.io/bomberoflash-publicador/"
+
+
+def enlace_que_abre(url):
+    """11-12-2026: raw.githubusercontent sirve los PDF como application/octet-stream con nosniff,
+    y en el navegador de Instagram del móvil no se abren. GitHub Pages los sirve como application/pdf."""
+    return PAGES + url[len(RAW):] if url.startswith(RAW) else url
+
+
 def mandar_privado(uid, comentario_id, url, propio=None):
     """Manda la tarjeta. «propio» (campo «privado» del post en cola.json) cambia título,
     subtítulo, botón, enlace, imagen o texto: p. ej. el reel del grupo manda el enlace de Telegram."""
     p = propio or {}
-    url = p.get("url") or url
+    url = enlace_que_abre(p.get("url") or url)
     destinatario = json.dumps({"comment_id": comentario_id})
     tarjeta = {"attachment": {"type": "template", "payload": {"template_type": "generic", "elements": [{
         "title": p.get("titulo", TITULO), "subtitle": p.get("subtitulo", SUBTITULO), "image_url": p.get("imagen", IMAGEN),
