@@ -3826,6 +3826,19 @@
       "comentario": "¿Tú qué habrías dicho: sube o baja? 👇 Si te ha pillado, imagina el examen: practica con exámenes reales de bombero y prueba Bombero Flash 7 días, enlace en la bio 🚒",
       "texto": "💧 Estrechas la manguera… y justo en el estrechamiento, ¿la presión sube o baja?\n\nCasi todo el mundo dice que sube. En el examen de bombero, es al revés:\n➡️ El agua no se comprime: si el hueco es más pequeño, acelera para que pase el mismo caudal (continuidad).\n➡️ Bernoulli: presión + velocidad + altura = constante. Es un sueldo fijo: si gastas más en velocidad, te queda menos para presión.\n➡️ Manguera plana → en el estrecho, la presión BAJA. Es el efecto Venturi.\n\n🧯 Lo usas en cada incendio: el proporcionador de espuma. En su estrechamiento la presión cae tanto que aspira el espumógeno del bidón, sin bomba aparte.\n\n⚠️ La trampa: si el diámetro se reduce a la mitad, la velocidad no se duplica: se multiplica por 4 (la sección va al cuadrado).\n\n📌 Guárdalo y mándaselo a quien oposite contigo.\n\n¿Opositas a bombero en España? Con Bombero Flash practicas con más de 500 exámenes oficiales de bombero. Pruébala 7 días: enlace en la bio.\n\n#bomberos #oposicionesbombero #bombero #oposiciones #hidraulica\n.\n.\n📚 Fuentes: temario de bombero, hidráulica (continuidad, Bernoulli y efecto Venturi; proporcionadores de espuma). Ha caído en Almería Poniente y Almería Levante (2025), Córdoba (2023) y Marbella (2026).",
       "nota": "Formato del reel de referencia Df29MetPXLu (engipedia.io, Bernoulli, 158k): pregunta contraintuitiva + fórmula por colores + «sueldo fijo» + prueba visual + error típico. Pedido del dueño 11-12. CTA prueba 7 días."
+    },
+    {
+      "id": "reel_93_cojin",
+      "fecha": "2026-12-18 20:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-93-cojin.mp4",
+      "imagenes": [],
+      "ia": false,
+      "estado": "pendiente",
+      "portada_ms": 4900,
+      "comentario": "¿Tú habrías dicho «al empezar» o «ya lleno»? 👇 Si te ha pillado, practica con exámenes reales de bombero: prueba Bombero Flash 7 días, enlace en la bio 🚒",
+      "texto": "🚒 Este cojín de goma no es más gordo que tu dedo… y levanta un camión de 16 toneladas. ¿Cómo?\n\n➡️ F = P × S: fuerza = presión × superficie.\n➡️ Como un tacón de aguja, pero al revés: poca presión repartida en mucha superficie.\n➡️ Cojín de alta de 45 × 45 cm = 2.025 cm². A 8 bar ≈ 8 kg por cm² → 16.200 kg.\n\n⚠️ La trampa: ¿cuándo empuja más, al empezar a hincharlo o ya lleno? Al EMPEZAR. Al hincharse se abomba, la superficie que toca la carga se encoge y la fuerza baja. Por eso se mete lo más pegado posible a la carga.\n⚠️ ¿Dos apilados (solo los de alta)? La altura se suma, la fuerza es la del pequeño. Los de baja presión no se apilan.\n\n📌 Guárdalo y mándaselo a quien oposite contigo.\n\n¿Opositas a bombero en España? Con Bombero Flash practicas con más de 500 exámenes oficiales de bombero. Pruébala 7 días: enlace en la bio.\n\n#bomberos #oposicionesbombero #bombero #oposiciones #rescate\n.\n.\n📚 Fuentes: temario de bombero, herramientas neumáticas (cojines de elevación, UNE-EN 13731) y presión (F = P × S). Preguntas oficiales: Cádiz 2019, Ayto. Murcia 2023, Diputación de Valladolid 2020.",
+      "nota": "Reel COJÍN (estilo manguera v2, fotos reales). Pedido por el dueño 11-12."
     }
   ]
 }
