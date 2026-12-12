@@ -2582,8 +2582,11 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
-      "nota": "Pregunta del día 14/20 (fuego de cocina F/K), pregunta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55."
+      "estado": "publicado",
+      "nota": "Pregunta del día 14/20 (fuego de cocina F/K), pregunta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55.",
+      "instagram_id": "18193435456411366",
+      "enlace": "https://www.instagram.com/stories/bombero_flash/4050557802170403955",
+      "publicado_en": "2026-12-12T15:02+01:00"
     },
     {
       "id": "historia_preg14_respuesta",
@@ -2594,9 +2597,12 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "nota": "Pregunta del día 14/20 (fuego de cocina F/K), respuesta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55. 01-12: sale 1 min después de su pregunta (pedido del dueño).",
-      "tras": "historia_preg14_pregunta"
+      "tras": "historia_preg14_pregunta",
+      "instagram_id": "17999580875843962",
+      "enlace": "https://www.instagram.com/stories/bombero_flash/4050558399858625705",
+      "publicado_en": "2026-12-12T15:03+01:00"
     },
     {
       "id": "historia_preg15_pregunta",
@@ -3377,8 +3383,11 @@
       "tipo": "reel",
       "imagenes": [],
       "ia": false,
-      "estado": "pendiente",
-      "nota": "Serie vídeos reales de fenómenos del fuego. Programado al terminar por la regla del dueño del 05-12. Vídeo de Centro Zaragoza/Bridgehill que mandó el dueño el 05-12."
+      "estado": "publicado",
+      "nota": "Serie vídeos reales de fenómenos del fuego. Programado al terminar por la regla del dueño del 05-12. Vídeo de Centro Zaragoza/Bridgehill que mandó el dueño el 05-12.",
+      "instagram_id": "18121215431611790",
+      "enlace": "https://www.instagram.com/reel/Dg2QX0ez9Id/",
+      "publicado_en": "2026-12-12T13:02+01:00"
     },
     {
       "id": "reel_79_app",
@@ -3898,7 +3907,7 @@
       "estado": "pendiente",
       "portada_ms": 2900,
       "comentario": "¿Qué prueba te da más miedo: la cuerda, el agua o la arena? 👇 Si te presentas en Asturias, practica con exámenes reales: prueba Bombero Flash 7 días, enlace en la bio 🚒",
-      "texto": "🚒 159 plazas de bombero en Asturias… y aquí te pueden echar antes de hacer el test.\n\nEs la convocatoria del SEPA (Servicio de Emergencias del Principado): 121 plazas de la oferta de 2024 y 38 de la de 2025, funcionario C1.\n\n✅ Requisitos: Bachiller o Técnico, carné C y 16 años cumplidos.\n\n⚠️ Lo físico va PRIMERO y todas las pruebas eliminan:\n1️⃣ Vértigo: autoescalera de 30 m en 2 min\n2️⃣ Cuerda lisa sin piernas: 6 m (5 m mujeres)\n3️⃣ Barra del suelo a brazos estirados: 60 kg (45 kg mujeres)\n4️⃣ 100 m nadando\n5️⃣ 3.000 m en pista\n6️⃣ 0,6 m³ de arena con pala\n\n📝 Si las pasas: test de 80 preguntas en 90 minutos. Cada fallo resta un tercio.\n⏳ Plazo: 20 días hábiles, hasta el 13 de enero. Solo por internet (IAAP), tasa 17,15 €.\n\n📌 Guárdalo y mándaselo a quien oposite contigo.\n\n¿Opositas a bombero en Asturias? Con Bombero Flash practicas con más de 500 exámenes oficiales de bombero, también los de Gijón y Oviedo. Pruébala 7 días: enlace en la bio.\n\n#bomberos #oposicionesbombero #asturias #oposiciones #bombero\n.\n.\n📚 Fuente: BOPA nº 238, 11-12-2026 (Resolución de 4-12-2026 del IAAP, 159 plazas del Cuerpo Operativo de Emergencias y Protección Civil, Escala Operativa, C1, del SEPA). Bases completas en iaap.asturias.es.\n📷 Fotos: SEPA (112asturias.es) y bomberos reales.",
+      "texto": "🚒 159 plazas de bombero en Asturias… y aquí te pueden echar antes de hacer el test.\n\nEs la convocatoria del SEPA (Servicio de Emergencias del Principado): 121 plazas de la oferta de 2024 y 38 de la de 2025, funcionario C1.\n\n✅ Requisitos: Bachiller o Técnico, carné C y 16 años cumplidos.\n\n⚠️ Lo físico va PRIMERO y todas las pruebas eliminan:\n1️⃣ Vértigo: autoescalera de 30 m en 2 min\n2️⃣ Cuerda lisa sin piernas: 6 m (5 m mujeres)\n3️⃣ Barra del suelo a brazos estirados: 60 kg (45 kg mujeres)\n4️⃣ 100 m nadando\n5️⃣ 3.000 m en pista\n6️⃣ 0,6 m³ de arena con pala\n\n📝 Si las pasas: test de 80 preguntas en 90 minutos. Cada fallo resta un tercio.\n⏳ Plazo: 20 días hábiles, hasta el 13 de enero. Solo por internet (IAAP), tasa 17,15 €.\n\n📌 Guárdalo y mándaselo a quien oposite contigo.\n\n¿Opositas a bombero en Asturias? Con Bombero Flash practicas con más de 500 exámenes oficiales de bombero, también los del SEPA de 2014 y 2021 y los de Gijón y Oviedo. Pruébala 7 días: enlace en la bio.\n\n#bomberos #oposicionesbombero #asturias #oposiciones #bombero\n.\n.\n📚 Fuente: BOPA nº 238, 11-12-2026 (Resolución de 4-12-2026 del IAAP, 159 plazas del Cuerpo Operativo de Emergencias y Protección Civil, Escala Operativa, C1, del SEPA). Bases completas en iaap.asturias.es.\n📷 Fotos: SEPA (112asturias.es) y bomberos reales.",
       "nota": "Reel ASTURIAS 159 plazas SEPA (BOPA 11-12-2026). Fotos reales del SEPA. Pedido por el dueño 11-12.",
       "titulo_youtube": "159 plazas de bombero en Asturias: lo físico va primero #shorts"
     },
@@ -3909,7 +3918,7 @@
       "imagenes": [
         "media/posts-encuesta/14-post.jpg"
       ],
-      "estado": "pendiente",
+      "estado": "publicado",
       "redes": [
         "instagram"
       ],
@@ -3918,7 +3927,10 @@
         "K",
         "F"
       ],
-      "nota": "Misma pregunta que historia_preg14_pregunta, con encuesta nativa (dueño 12-12)."
+      "nota": "Misma pregunta que historia_preg14_pregunta, con encuesta nativa (dueño 12-12).",
+      "instagram_id": "18109994078525887",
+      "enlace": "https://www.instagram.com/p/Dg2eY9wDGP_/",
+      "publicado_en": "2026-12-12T15:04+01:00"
     },
     {
       "id": "post_encuesta_preg15",
@@ -4081,6 +4093,20 @@
       "texto": "",
       "ia": false,
       "nota": "Serie Asturias 159 (fotos SEPA). En revisión: el dueño tiene que darle el visto bueno."
+    },
+    {
+      "id": "reel_96_serbia_baric",
+      "fecha": "2026-12-12 17:15",
+      "tipo": "reel",
+      "video": "media/reels/reel-96-serbia-baric.mp4",
+      "imagenes": [],
+      "ia": false,
+      "estado": "pendiente",
+      "portada_ms": 12600,
+      "comentario": "🕯️ Descanse en paz el compañero caído en Barič. Con explosivos, retirarse a tiempo salva vidas. Fuerza a los bomberos de Serbia.",
+      "texto": "💥 Esta madrugada ha explotado una fábrica de explosivos en Serbia.\n\n📍 Barič, a unos 30 km de Belgrado. Hacia las 3:30 de la madrugada del sábado 12 de diciembre, la fábrica Prva Iskra salta por los aires. No fue una explosión: el servicio sismológico registró más de diez detonaciones en un cuarto de hora.\n\n🏚️ La onda expansiva dañó casi todas las casas del pueblo y rompió cristales a kilómetros.\n\n🕯️ Las autoridades hablan de al menos 11 muertos, entre ellos un bombero, y más de 1.600 personas atendidas. La causa se investiga.\n\n🚒 Los equipos de emergencia llegaron en unos diez minutos, sabiendo que en otro bloque de la fábrica aún quedaban explosivos. Se evacuó el pueblo entero.\n\n⚠️ Con explosivos, la guía de respuesta en emergencias es clara: si el fuego llega a la carga, no se ataca. Se aleja a todo el mundo, al menos 1.600 metros en todas direcciones, y se deja arder.\n\n🫡 Retirarse no es rendirse: es lo que salva vidas.\n\nDescanse en paz el compañero caído. Fuerza a los bomberos de Serbia y a todas las familias.\n\n#bomberos #serbia #explosion #bombero #emergencias\n.\n.\n🎥 Vídeos: Telegraf.rs y vídeos difundidos en redes sociales desde Barič (Serbia). Recortados, con rótulos y voz añadidos.\n📚 Fuentes: N1 Serbia, B92, Euronews y CBS News (12-12-2026); Servicio Sismológico de Serbia vía Wikipedia; Guía de Respuesta en caso de Emergencia (GRE/ERG 2024), guía 112 (explosivos 1.1-1.3 y 1.5).",
+      "titulo_youtube": "Explota una fábrica de explosivos en Serbia: lo que debe saber un bombero #shorts",
+      "nota": "Reel de ACTUALIDAD (explosión fábrica Prva Iskra, Barič, Serbia, 12-12-2026), pedido por el dueño. Sin CTA de prueba, sin palabra_linkdm (nadie recibe privado). Vídeos que mandó el dueño (Telegraf.rs + redes). Archivos en project-files videos/reel-serbia-baric/."
     },
     {
       "id": "reel_90_presion_bomba",
