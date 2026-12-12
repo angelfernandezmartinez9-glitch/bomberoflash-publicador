@@ -106,6 +106,7 @@
   "551e906a5ba59ff2aaad": "2026-12-05",
   "55883cb441a61de3e30c": "2026-12-06",
   "55b807fff15959438828": "2026-12-06",
+  "5670427c954b15d9f075": "2026-12-12",
   "56c0eec83dd57fa3d00c": "2026-12-05",
   "56dd7338f088c16344f0": "2026-12-07",
   "56e9cc3ce4c3efcba550": "2026-12-05",
@@ -316,15 +317,6 @@
   "ffb51ca2969d2f955240": "2026-12-08"
  },
  "contador": {
-  "2026-12-08": {
-   "carrusel_30-formulas": 3,
-   "reel_34_boilover": 1,
-   "reel_36_chimenea": 1,
-   "reel_68_gases_truco": 3,
-   "reel_69_piscina": 4,
-   "reel_72_rollover_real": 5,
-   "total": 17
-  },
   "2026-12-09": {
    "reel_43_juego": 1,
    "reel_63_bateria": 1,
@@ -351,6 +343,10 @@
    "reel_88_bases_murcia": 1,
    "reel_89_donde_hay_plazas": 15,
    "total": 24
+  },
+  "2026-12-12": {
+   "reel_81_flashover_backdraft": 1,
+   "total": 1
   }
  },
  "personas": {
@@ -477,6 +473,7 @@
   "5f0885cbfcd9cbc04b9a": "2026-12-07",
   "5ff3a47944ba466a744a": "2026-12-05",
   "6050c92ca6623e97f703": "2026-12-06",
+  "62a2f2de944c0713fea1": "2026-12-12",
   "62af3b640bbe1d8e4bb4": "2026-12-11",
   "62c76b78f6c07dc00382": "2026-12-06",
   "62e438fc3021e4c7343e": "2026-12-05",
