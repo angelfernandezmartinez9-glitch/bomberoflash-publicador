@@ -4033,6 +4033,54 @@
         "Ninguna 😅"
       ],
       "nota": "Misma pregunta que historia_preg20_pregunta, con encuesta nativa (dueño 12-12)."
+    },
+    {
+      "id": "historia_asturias_a1-159-plazas",
+      "fecha": "2026-12-12 17:00",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-2026-12-12/a1-159-plazas.jpg"
+      ],
+      "estado": "en_revision",
+      "texto": "",
+      "ia": false,
+      "nota": "Serie Asturias 159 (fotos SEPA). En revisión: el dueño tiene que darle el visto bueno."
+    },
+    {
+      "id": "historia_asturias_a2-fisicas-primero",
+      "fecha": "2026-12-12 17:01",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-2026-12-12/a2-fisicas-primero.jpg"
+      ],
+      "estado": "en_revision",
+      "texto": "",
+      "ia": false,
+      "nota": "Serie Asturias 159 (fotos SEPA). En revisión: el dueño tiene que darle el visto bueno."
+    },
+    {
+      "id": "historia_asturias_a3-examenes-sepa",
+      "fecha": "2026-12-12 17:02",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-2026-12-12/a3-examenes-sepa.jpg"
+      ],
+      "estado": "en_revision",
+      "texto": "",
+      "ia": false,
+      "nota": "Serie Asturias 159 (fotos SEPA). En revisión: el dueño tiene que darle el visto bueno."
+    },
+    {
+      "id": "historia_asturias_a4-pruebalo",
+      "fecha": "2026-12-12 17:03",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-2026-12-12/a4-pruebalo.jpg"
+      ],
+      "estado": "en_revision",
+      "texto": "",
+      "ia": false,
+      "nota": "Serie Asturias 159 (fotos SEPA). En revisión: el dueño tiene que darle el visto bueno."
     }
   ]
 }
