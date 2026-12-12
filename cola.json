@@ -3346,7 +3346,11 @@
       "imagenes": [],
       "ia": false,
       "estado": "pendiente",
-      "nota": "Serie vídeos reales de fenómenos del fuego. Programado al terminar por la regla del dueño del 05-12. Vídeos FSRI (el dueño tiene licencia, 28-11)."
+      "nota": "Serie vídeos reales de fenómenos del fuego. Programado al terminar por la regla del dueño del 05-12. Vídeos FSRI (el dueño tiene licencia, 28-11).",
+      "encuesta": [
+        "Son lo mismo",
+        "Son distintos"
+      ]
     },
     {
       "id": "reel_77_manta_coche_real",
@@ -3549,7 +3553,11 @@
         "url": "https://bomberoflash.es/?visita",
         "texto": "¡Gracias por comentar! 🚒 Aquí tienes un test con preguntas reales de examen de bombero, gratis y sin registrarte: {url}\n\nSi te gusta, prueba Bombero Flash 7 días con más de 500 exámenes: bomberoflash.es/planes"
       },
-      "nota": "Reel 3D GOTA (chorro compacto vs agua pulverizada + trampa del ablandado) a partir de la referencia de @hen_nozzles (Dgs0FijvT-T) que mandó el dueño el 09-12. 17 planos Blender con personajes Quaternius CC0, pantalla partida. Va el 14-12 para no pisar reel_80_ablandado_real (13-12). Programado al terminar por la regla del dueño del 05-12."
+      "nota": "Reel 3D GOTA (chorro compacto vs agua pulverizada + trampa del ablandado) a partir de la referencia de @hen_nozzles (Dgs0FijvT-T) que mandó el dueño el 09-12. 17 planos Blender con personajes Quaternius CC0, pantalla partida. Va el 14-12 para no pisar reel_80_ablandado_real (13-12). Programado al terminar por la regla del dueño del 05-12.",
+      "encuesta": [
+        "Chorro compacto",
+        "Agua pulverizada"
+      ]
     },
     {
       "id": "reel_84_goch_humo",
@@ -3825,7 +3833,11 @@
       "portada_ms": 3200,
       "comentario": "¿Tú qué habrías dicho: sube o baja? 👇 Si te ha pillado, imagina el examen: practica con exámenes reales de bombero y prueba Bombero Flash 7 días, enlace en la bio 🚒",
       "texto": "💧 Estrechas la manguera… y justo en el estrechamiento, ¿la presión sube o baja?\n\nCasi todo el mundo dice que sube. En el examen de bombero, es al revés:\n➡️ El agua no se comprime: si el hueco es más pequeño, acelera para que pase el mismo caudal (continuidad).\n➡️ Bernoulli: presión + velocidad + altura = constante. Es un sueldo fijo: si gastas más en velocidad, te queda menos para presión.\n➡️ Manguera plana → en el estrecho, la presión BAJA. Es el efecto Venturi.\n\n🧯 Lo usas en cada incendio: el proporcionador de espuma. En su estrechamiento la presión cae tanto que aspira el espumógeno del bidón, sin bomba aparte.\n\n⚠️ La trampa: si el diámetro se reduce a la mitad, la velocidad no se duplica: se multiplica por 4 (la sección va al cuadrado).\n\n📌 Guárdalo y mándaselo a quien oposite contigo.\n\n¿Opositas a bombero en España? Con Bombero Flash practicas con más de 500 exámenes oficiales de bombero. Pruébala 7 días: enlace en la bio.\n\n#bomberos #oposicionesbombero #bombero #oposiciones #hidraulica\n.\n.\n📚 Fuentes: temario de bombero, hidráulica (continuidad, Bernoulli y efecto Venturi; proporcionadores de espuma). Ha caído en Almería Poniente y Almería Levante (2025), Córdoba (2023) y Marbella (2026).",
-      "nota": "Formato del reel de referencia Df29MetPXLu (engipedia.io, Bernoulli, 158k): pregunta contraintuitiva + fórmula por colores + «sueldo fijo» + prueba visual + error típico. Pedido del dueño 11-12. CTA prueba 7 días."
+      "nota": "Formato del reel de referencia Df29MetPXLu (engipedia.io, Bernoulli, 158k): pregunta contraintuitiva + fórmula por colores + «sueldo fijo» + prueba visual + error típico. Pedido del dueño 11-12. CTA prueba 7 días.",
+      "encuesta": [
+        "Sube",
+        "Baja"
+      ]
     },
     {
       "id": "reel_93_cojin",
@@ -3872,6 +3884,138 @@
       "texto": "🚒 159 plazas de bombero en Asturias… y aquí te pueden echar antes de hacer el test.\n\nEs la convocatoria del SEPA (Servicio de Emergencias del Principado): 121 plazas de la oferta de 2024 y 38 de la de 2025, funcionario C1.\n\n✅ Requisitos: Bachiller o Técnico, carné C y 16 años cumplidos.\n\n⚠️ Lo físico va PRIMERO y todas las pruebas eliminan:\n1️⃣ Vértigo: autoescalera de 30 m en 2 min\n2️⃣ Cuerda lisa sin piernas: 6 m (5 m mujeres)\n3️⃣ Barra del suelo a brazos estirados: 60 kg (45 kg mujeres)\n4️⃣ 100 m nadando\n5️⃣ 3.000 m en pista\n6️⃣ 0,6 m³ de arena con pala\n\n📝 Si las pasas: test de 80 preguntas en 90 minutos. Cada fallo resta un tercio.\n⏳ Plazo: 20 días hábiles, hasta el 13 de enero. Solo por internet (IAAP), tasa 17,15 €.\n\n📌 Guárdalo y mándaselo a quien oposite contigo.\n\n¿Opositas a bombero en Asturias? Con Bombero Flash practicas con más de 500 exámenes oficiales de bombero, también los de Gijón y Oviedo. Pruébala 7 días: enlace en la bio.\n\n#bomberos #oposicionesbombero #asturias #oposiciones #bombero\n.\n.\n📚 Fuente: BOPA nº 238, 11-12-2026 (Resolución de 4-12-2026 del IAAP, 159 plazas del Cuerpo Operativo de Emergencias y Protección Civil, Escala Operativa, C1, del SEPA). Bases completas en iaap.asturias.es.\n📷 Fotos: SEPA (112asturias.es) y bomberos reales.",
       "nota": "Reel ASTURIAS 159 plazas SEPA (BOPA 11-12-2026). Fotos reales del SEPA. Pedido por el dueño 11-12.",
       "titulo_youtube": "159 plazas de bombero en Asturias: lo físico va primero #shorts"
+    },
+    {
+      "id": "post_encuesta_preg14",
+      "fecha": "2026-12-12 15:00",
+      "tipo": "imagen",
+      "imagenes": [
+        "media/posts-encuesta/14-post.jpg"
+      ],
+      "estado": "pendiente",
+      "redes": [
+        "instagram"
+      ],
+      "texto": "¿En España, cuál es el tipo de fuego en cocina?\n\n🗳️ Vota en la encuesta de abajo 👇\n📍 Pregunta real de examen de bombero: Cádiz · 2017.\n✅ La solución, en nuestras historias de hoy.\n\nMás de 500 exámenes reales en bomberoflash.es",
+      "encuesta": [
+        "K",
+        "F"
+      ],
+      "nota": "Misma pregunta que historia_preg14_pregunta, con encuesta nativa (dueño 12-12)."
+    },
+    {
+      "id": "post_encuesta_preg15",
+      "fecha": "2026-12-13 15:00",
+      "tipo": "imagen",
+      "imagenes": [
+        "media/posts-encuesta/15-post.jpg"
+      ],
+      "estado": "pendiente",
+      "redes": [
+        "instagram"
+      ],
+      "texto": "El cristal del parabrisas de un vehículo será:\n\n🗳️ Vota en la encuesta de abajo 👇\n📍 Pregunta real de examen de bombero: Navarra · 2026.\n✅ La solución, en nuestras historias de hoy.\n\nMás de 500 exámenes reales en bomberoflash.es",
+      "encuesta": [
+        "Templado normal",
+        "Laminado"
+      ],
+      "nota": "Misma pregunta que historia_preg15_pregunta, con encuesta nativa (dueño 12-12)."
+    },
+    {
+      "id": "post_encuesta_preg16",
+      "fecha": "2026-12-14 15:00",
+      "tipo": "imagen",
+      "imagenes": [
+        "media/posts-encuesta/16-post.jpg"
+      ],
+      "estado": "pendiente",
+      "redes": [
+        "instagram"
+      ],
+      "texto": "Mecanismo secundario de extinción del anhídrido carbónico (CO₂):\n\n🗳️ Vota en la encuesta de abajo 👇\n📍 Pregunta real de examen de bombero: Diputación de Huesca · 2022.\n✅ La solución, en nuestras historias de hoy.\n\nMás de 500 exámenes reales en bomberoflash.es",
+      "encuesta": [
+        "Sofocación",
+        "Enfriamiento"
+      ],
+      "nota": "Misma pregunta que historia_preg16_pregunta, con encuesta nativa (dueño 12-12)."
+    },
+    {
+      "id": "post_encuesta_preg17",
+      "fecha": "2026-12-15 15:00",
+      "tipo": "imagen",
+      "imagenes": [
+        "media/posts-encuesta/17-post.jpg"
+      ],
+      "estado": "pendiente",
+      "redes": [
+        "instagram"
+      ],
+      "texto": "La masa del vehículo va conectada al polo:\n\n🗳️ Vota en la encuesta de abajo 👇\n📍 Pregunta real de examen de bombero: Los Palacios (Sevilla) · 2018.\n✅ La solución, en nuestras historias de hoy.\n\nMás de 500 exámenes reales en bomberoflash.es",
+      "encuesta": [
+        "Positivo",
+        "Negativo"
+      ],
+      "nota": "Misma pregunta que historia_preg17_pregunta, con encuesta nativa (dueño 12-12)."
+    },
+    {
+      "id": "post_encuesta_preg18",
+      "fecha": "2026-12-16 15:00",
+      "tipo": "imagen",
+      "imagenes": [
+        "media/posts-encuesta/18-post.jpg"
+      ],
+      "estado": "pendiente",
+      "redes": [
+        "instagram"
+      ],
+      "texto": "¿Cuántas aciertas de estas 3 preguntas de examen?\n\n🗳️ Vota en la encuesta de abajo 👇\n📍 Preguntas reales de examen de bombero: Córdoba · Huelva · Almuñécar.\n✅ Las soluciones, en nuestras historias de hoy.\n\nMás de 500 exámenes reales en bomberoflash.es",
+      "encuesta": [
+        "Las 3 😎",
+        "2",
+        "1",
+        "Ninguna 😅"
+      ],
+      "nota": "Misma pregunta que historia_preg18_pregunta, con encuesta nativa (dueño 12-12)."
+    },
+    {
+      "id": "post_encuesta_preg19",
+      "fecha": "2026-12-17 15:00",
+      "tipo": "imagen",
+      "imagenes": [
+        "media/posts-encuesta/19-post.jpg"
+      ],
+      "estado": "pendiente",
+      "redes": [
+        "instagram"
+      ],
+      "texto": "¿Cuántas aciertas de estas 3 preguntas de examen?\n\n🗳️ Vota en la encuesta de abajo 👇\n📍 Preguntas reales de examen de bombero: Sevilla · Málaga · Salamanca.\n✅ Las soluciones, en nuestras historias de hoy.\n\nMás de 500 exámenes reales en bomberoflash.es",
+      "encuesta": [
+        "Las 3 😎",
+        "2",
+        "1",
+        "Ninguna 😅"
+      ],
+      "nota": "Misma pregunta que historia_preg19_pregunta, con encuesta nativa (dueño 12-12)."
+    },
+    {
+      "id": "post_encuesta_preg20",
+      "fecha": "2026-12-18 15:00",
+      "tipo": "imagen",
+      "imagenes": [
+        "media/posts-encuesta/20-post.jpg"
+      ],
+      "estado": "pendiente",
+      "redes": [
+        "instagram"
+      ],
+      "texto": "¿Cuántas aciertas de estas 3 preguntas de examen?\n\n🗳️ Vota en la encuesta de abajo 👇\n📍 Preguntas reales de examen de bombero: Guadalajara · Vigo · Burgos.\n✅ Las soluciones, en nuestras historias de hoy.\n\nMás de 500 exámenes reales en bomberoflash.es",
+      "encuesta": [
+        "Las 3 😎",
+        "2",
+        "1",
+        "Ninguna 😅"
+      ],
+      "nota": "Misma pregunta que historia_preg20_pregunta, con encuesta nativa (dueño 12-12)."
     }
   ]
 }
