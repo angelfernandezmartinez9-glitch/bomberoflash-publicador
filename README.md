@@ -43,6 +43,17 @@ Del 18 de octubre al 13 de noviembre de 2026:
 
 Las ejecuciones automáticas ya están activas: mientras falte el token de Instagram terminan sin hacer nada. En cuanto se guarde el secreto `IG_ACCESS_TOKEN` (CONFIGURAR.md) empieza a publicar. Si el token llega tarde, los posts atrasados salen de uno en uno cada 20 h.
 
+## Encuesta A/B/C en reels y posts
+
+Instagram deja poner por la API su encuesta nativa debajo del texto de un reel o un post (no en historias: la encuesta o el quiz de las historias solo se pueden poner a mano desde el móvil). En la entrada de `cola.json`:
+
+```json
+"encuesta": ["A) Butano", "B) Metano", "C) Propano"],
+"encuesta_abierta": true
+```
+
+De 2 a 4 opciones de hasta 25 caracteres. El texto del post hace de pregunta. Dura 3 días, o siempre con `encuesta_abierta`. Si Instagram la rechaza, el post sale igual sin encuesta y se avisa en el resumen del workflow.
+
 ## YouTube Shorts
 
 Cada reel de la cola sale también como Short público en YouTube a su hora (`publicador/youtube.py`, desde `youtube_desde` en `cola.json`). No suben carruseles, historias ni reels de prueba. Campos opcionales por post: `titulo_youtube`, `texto_youtube` y `redes` (sin "youtube" no sale allí). Para conectarlo una vez: [CONFIGURAR_YOUTUBE.md](CONFIGURAR_YOUTUBE.md).
