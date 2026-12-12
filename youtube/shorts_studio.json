@@ -229,7 +229,7 @@
     "hora": "20:00",
     "fecha_studio": "17 dic 2026",
     "hora_studio": "20:00",
-    "estado": "borrador_pendiente_limite"
+    "estado": "programado"
   },
   {
     "id": "reel_40_grupo",
@@ -240,7 +240,7 @@
     "hora": "09:00",
     "fecha_studio": "18 dic 2026",
     "hora_studio": "9:00",
-    "estado": "pendiente"
+    "estado": "programado"
   },
   {
     "id": "reel_51_puerta",
@@ -251,7 +251,7 @@
     "hora": "14:00",
     "fecha_studio": "18 dic 2026",
     "hora_studio": "14:00",
-    "estado": "pendiente"
+    "estado": "programado"
   },
   {
     "id": "reel_34_boilover",
@@ -262,7 +262,7 @@
     "hora": "20:00",
     "fecha_studio": "18 dic 2026",
     "hora_studio": "20:00",
-    "estado": "pendiente"
+    "estado": "programado"
   },
   {
     "id": "reel_38_capo",
@@ -273,7 +273,7 @@
     "hora": "09:00",
     "fecha_studio": "19 dic 2026",
     "hora_studio": "9:00",
-    "estado": "pendiente"
+    "estado": "programado"
   },
   {
     "id": "reel_37_agua",
@@ -284,7 +284,7 @@
     "hora": "14:00",
     "fecha_studio": "19 dic 2026",
     "hora_studio": "14:00",
-    "estado": "pendiente"
+    "estado": "programado"
   },
   {
     "id": "reel_36_chimenea",
@@ -295,7 +295,7 @@
     "hora": "20:00",
     "fecha_studio": "19 dic 2026",
     "hora_studio": "20:00",
-    "estado": "pendiente"
+    "estado": "programado"
   },
   {
     "id": "reel_35_calor",
@@ -614,7 +614,7 @@
     "hora": "21:30",
     "fecha_studio": "14 dic 2026",
     "hora_studio": "21:30",
-    "estado": "pendiente",
+    "estado": "programado",
     "enlace": ""
   }
 ]
