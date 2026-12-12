@@ -136,6 +136,50 @@ def contenedor_simple(uid, url, **extra):
     return llamar("POST", f"{uid}/media", image_url=url, **extra)["id"]
 
 
+def extra_encuesta(post):
+    """Encuesta nativa de Instagram debajo del texto (A/B/C/D) en reels y posts.
+
+    En cola.json: "encuesta": ["Opción A", "Opción B", "Opción C"] (de 2 a 4, máximo 25
+    caracteres cada una). El texto del post hace de pregunta. Dura 3 días; con
+    "encuesta_abierta": true se queda abierta siempre. Solo funciona con el token de
+    Facebook (EAA...). Las historias no admiten encuestas por la API.
+    """
+    opciones = post.get("encuesta")
+    if not opciones:
+        return {}
+    if not isinstance(opciones, list) or not 2 <= len(opciones) <= 4:
+        raise ErrorInstagram("La encuesta necesita entre 2 y 4 opciones.")
+    opciones = [str(o).strip() for o in opciones]
+    for o in opciones:
+        if not 1 <= len(o) <= 25:
+            raise ErrorInstagram(f"Opción de encuesta de 1 a 25 caracteres: «{o}» tiene {len(o)}.")
+    if not (post.get("texto") or "").strip():
+        raise ErrorInstagram("Una encuesta necesita texto: el texto del post es la pregunta.")
+    valor = json.dumps(dict(zip(["option_a", "option_b", "option_c", "option_d"], opciones)),
+                       ensure_ascii=False, separators=(",", ":"))
+    if len(valor) > 200:
+        raise ErrorInstagram("Las opciones de la encuesta suman demasiado (máximo 200 caracteres).")
+    extra = {"poll_attachment": valor}
+    if post.get("encuesta_abierta"):
+        extra["is_poll_duration_extended"] = "true"
+    return extra
+
+
+def crear_con_encuesta(post, crear):
+    """Crea el contenedor con la encuesta; si Instagram la rechaza, lo crea sin ella.
+
+    Así una encuesta nunca deja la publicación sin salir: se avisa en el registro.
+    """
+    encuesta = extra_encuesta(post)
+    if not encuesta:
+        return crear({})
+    try:
+        return crear(encuesta)
+    except ErrorInstagram as e:
+        resumen(f"⚠️ Instagram no ha aceptado la encuesta de {post.get('id', '?')} ({e}); se publica sin ella.")
+        return crear({})
+
+
 def publicar_post(post, uid):
     tipo = post.get("tipo", "imagen")
     if tipo == "reel":
@@ -151,10 +195,11 @@ def publicar_post(post, uid):
             # (SS_PERFORMANCE). "manual": se queda de prueba hasta pasarlo a mano en la app.
             estrategia = "MANUAL" if str(post["prueba"]).lower() == "manual" else "SS_PERFORMANCE"
             extra["trial_params"] = json.dumps({"graduation_strategy": estrategia})
-        contenedor = llamar("POST", f"{uid}/media", media_type="REELS", video_url=video,
-                            caption=post.get("texto", ""),
-                            share_to_feed="false" if post.get("solo_reels") else "true",
-                            **extra)["id"]
+        contenedor = crear_con_encuesta(post, lambda enc: llamar(
+            "POST", f"{uid}/media", media_type="REELS", video_url=video,
+            caption=post.get("texto", ""),
+            share_to_feed="false" if post.get("solo_reels") else "true",
+            **extra, **enc)["id"])
         esperar_contenedor(contenedor, maximo=600)
     elif tipo == "historia":
         # Una historia no lleva texto: lo que se quiera decir va dentro de la imagen o el vídeo.
@@ -166,15 +211,17 @@ def publicar_post(post, uid):
         if not 1 <= len(imagenes) <= 10:
             raise ErrorInstagram("Un post necesita entre 1 y 10 imágenes.")
         if len(imagenes) == 1:
-            contenedor = llamar("POST", f"{uid}/media", image_url=imagenes[0], caption=post["texto"])["id"]
+            contenedor = crear_con_encuesta(post, lambda enc: llamar(
+                "POST", f"{uid}/media", image_url=imagenes[0], caption=post["texto"], **enc)["id"])
         else:
             hijos = []
             for url in imagenes:
                 hijo = llamar("POST", f"{uid}/media", image_url=url, is_carousel_item="true")["id"]
                 esperar_contenedor(hijo)
                 hijos.append(hijo)
-            contenedor = llamar("POST", f"{uid}/media", media_type="CAROUSEL",
-                                children=",".join(hijos), caption=post["texto"])["id"]
+            contenedor = crear_con_encuesta(post, lambda enc: llamar(
+                "POST", f"{uid}/media", media_type="CAROUSEL",
+                children=",".join(hijos), caption=post["texto"], **enc)["id"])
         esperar_contenedor(contenedor)
     esperar_contenedor(contenedor)
     media_id = llamar("POST", f"{uid}/media_publish", creation_id=contenedor)["id"]
