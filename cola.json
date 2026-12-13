@@ -3976,7 +3976,7 @@
       "imagenes": [
         "media/posts-encuesta/15-post.jpg"
       ],
-      "estado": "pendiente",
+      "estado": "publicando",
       "redes": [
         "instagram"
       ],
@@ -3985,7 +3985,8 @@
         "Templado normal",
         "Laminado"
       ],
-      "nota": "Misma pregunta que historia_preg15_pregunta, con encuesta nativa (dueño 12-12)."
+      "nota": "Misma pregunta que historia_preg15_pregunta, con encuesta nativa (dueño 12-12).",
+      "publicando_desde": "2026-12-13T15:03+01:00"
     },
     {
       "id": "post_encuesta_preg16",
