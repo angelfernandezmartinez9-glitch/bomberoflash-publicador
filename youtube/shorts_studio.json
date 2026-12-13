@@ -229,7 +229,7 @@
     "hora": "17:00",
     "fecha_studio": "17 dic 2026",
     "hora_studio": "17:00",
-    "estado": "programado_mover_hora"
+    "estado": "programado"
   },
   {
     "id": "reel_40_grupo",
@@ -262,7 +262,7 @@
     "hora": "17:00",
     "fecha_studio": "18 dic 2026",
     "hora_studio": "17:00",
-    "estado": "programado_mover_hora"
+    "estado": "programado"
   },
   {
     "id": "reel_38_capo",
@@ -306,7 +306,7 @@
     "hora": "09:00",
     "fecha_studio": "20 dic 2026",
     "hora_studio": "9:00",
-    "estado": "pendiente"
+    "estado": "programado"
   },
   {
     "id": "reel_51_backdraft_real",
@@ -317,7 +317,7 @@
     "hora": "14:00",
     "fecha_studio": "20 dic 2026",
     "hora_studio": "14:00",
-    "estado": "pendiente"
+    "estado": "programado"
   },
   {
     "id": "reel_47_carga",
@@ -328,7 +328,7 @@
     "hora": "20:00",
     "fecha_studio": "20 dic 2026",
     "hora_studio": "20:00",
-    "estado": "pendiente"
+    "estado": "programado"
   },
   {
     "id": "reel_50_techo",
@@ -339,7 +339,7 @@
     "hora": "09:00",
     "fecha_studio": "21 dic 2026",
     "hora_studio": "9:00",
-    "estado": "pendiente"
+    "estado": "programado"
   },
   {
     "id": "reel_49_co",
@@ -350,7 +350,7 @@
     "hora": "14:00",
     "fecha_studio": "21 dic 2026",
     "hora_studio": "14:00",
-    "estado": "pendiente"
+    "estado": "programado"
   },
   {
     "id": "reel_41_temas",
@@ -361,7 +361,7 @@
     "hora": "20:00",
     "fecha_studio": "21 dic 2026",
     "hora_studio": "20:00",
-    "estado": "pendiente"
+    "estado": "programado"
   },
   {
     "id": "reel_32_viento",
@@ -372,7 +372,7 @@
     "hora": "09:00",
     "fecha_studio": "22 dic 2026",
     "hora_studio": "9:00",
-    "estado": "pendiente"
+    "estado": "programado"
   },
   {
     "id": "reel_46_cerrado",
@@ -626,7 +626,7 @@
     "hora": "21:30",
     "fecha_studio": "16 dic 2026",
     "hora_studio": "21:30",
-    "estado": "pendiente",
+    "estado": "programado",
     "enlace": ""
   },
   {
@@ -638,7 +638,7 @@
     "hora": "20:00",
     "fecha_studio": "17 dic 2026",
     "hora_studio": "20:00",
-    "estado": "pendiente",
+    "estado": "programado",
     "enlace": ""
   },
   {
@@ -650,7 +650,7 @@
     "hora": "20:00",
     "fecha_studio": "18 dic 2026",
     "hora_studio": "20:00",
-    "estado": "pendiente",
+    "estado": "programado",
     "enlace": ""
   }
 ]
