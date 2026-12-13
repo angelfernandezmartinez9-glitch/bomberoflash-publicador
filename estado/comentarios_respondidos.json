@@ -326,14 +326,6 @@
   "ffb51ca2969d2f955240": "2026-12-08"
  },
  "contador": {
-  "2026-12-09": {
-   "reel_43_juego": 1,
-   "reel_63_bateria": 1,
-   "reel_70_manta": 1,
-   "reel_73_gases_real": 1,
-   "reel_81_flashover_backdraft": 3,
-   "total": 7
-  },
   "2026-12-10": {
    "reel_70_manta": 1,
    "reel_73_gases_real": 1,
@@ -360,7 +352,8 @@
    "reel_82_busqueda_humo": 1,
    "reel_89_donde_hay_plazas": 4,
    "total": 10
-  }
+  },
+  "2026-12-13": {}
  },
  "personas": {
   "00ac78a31fc5aaa1014b": "2026-12-05",
