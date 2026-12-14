@@ -348,15 +348,6 @@
   "ffb51ca2969d2f955240": "2026-12-08"
  },
  "contador": {
-  "2026-12-10": {
-   "reel_70_manta": 1,
-   "reel_73_gases_real": 1,
-   "reel_74_boilover_real": 3,
-   "reel_75_arbol_navidad": 2,
-   "reel_81_flashover_backdraft": 9,
-   "reel_88_bases_murcia": 1,
-   "total": 17
-  },
   "2026-12-11": {
    "carrusel_32-convocatorias": 1,
    "reel_74_boilover_real": 2,
@@ -383,7 +374,8 @@
    "reel_89_donde_hay_plazas": 2,
    "reel_94_asturias_159": 1,
    "total": 17
-  }
+  },
+  "2026-12-14": {}
  },
  "personas": {
   "00ac78a31fc5aaa1014b": "2026-12-05",
