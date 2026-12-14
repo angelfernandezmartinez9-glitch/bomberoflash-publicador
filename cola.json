@@ -4009,7 +4009,7 @@
       "imagenes": [
         "media/posts-encuesta/16-post.jpg"
       ],
-      "estado": "pendiente",
+      "estado": "publicando",
       "redes": [
         "instagram"
       ],
@@ -4018,7 +4018,8 @@
         "Sofocación",
         "Enfriamiento"
       ],
-      "nota": "Misma pregunta que historia_preg16_pregunta, con encuesta nativa (dueño 12-12)."
+      "nota": "Misma pregunta que historia_preg16_pregunta, con encuesta nativa (dueño 12-12).",
+      "publicando_desde": "2026-12-14T15:02+01:00"
     },
     {
       "id": "post_encuesta_preg17",
