@@ -48,7 +48,7 @@ MAX_INTENTOS = 3
 CATEGORIA_EDUCACION = "27"
 
 # En YouTube no hay privado automático: la llamada a comentar se cambia por el enlace.
-CTA_YOUTUBE = "🔗 Prueba Bombero Flash 7 días gratis: bomberoflash.es"
+CTA_YOUTUBE = "🔗 Prueba Bombero Flash 7 días gratis: https://bomberoflash.es/yt"  # /yt lleva la etiqueta utm_source=youtube (15-12)
 
 
 class ErrorYouTube(Exception):
