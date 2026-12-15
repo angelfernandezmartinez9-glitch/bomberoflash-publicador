@@ -357,16 +357,6 @@
   "ffb51ca2969d2f955240": "2026-12-08"
  },
  "contador": {
-  "2026-12-11": {
-   "carrusel_32-convocatorias": 1,
-   "reel_74_boilover_real": 2,
-   "reel_75_arbol_navidad": 3,
-   "reel_81_flashover_backdraft": 1,
-   "reel_82_busqueda_humo": 1,
-   "reel_88_bases_murcia": 1,
-   "reel_89_donde_hay_plazas": 15,
-   "total": 24
-  },
   "2026-12-12": {
    "reel_74_boilover_real": 1,
    "reel_75_arbol_navidad": 1,
@@ -390,7 +380,8 @@
    "reel_87_sueldo": 4,
    "reel_94_asturias_159": 1,
    "total": 9
-  }
+  },
+  "2026-12-15": {}
  },
  "personas": {
   "00ac78a31fc5aaa1014b": "2026-12-05",
