@@ -383,7 +383,7 @@
     "hora": "14:00",
     "fecha_studio": "22 dic 2026",
     "hora_studio": "14:00",
-    "estado": "pendiente"
+    "estado": "programado"
   },
   {
     "id": "reel_31_quemadura",
@@ -394,7 +394,7 @@
     "hora": "20:00",
     "fecha_studio": "22 dic 2026",
     "hora_studio": "20:00",
-    "estado": "pendiente"
+    "estado": "programado"
   },
   {
     "id": "reel_30_casco",
@@ -405,7 +405,7 @@
     "hora": "09:00",
     "fecha_studio": "23 dic 2026",
     "hora_studio": "9:00",
-    "estado": "pendiente"
+    "estado": "programado"
   },
   {
     "id": "reel_48_paralelo",
@@ -416,7 +416,7 @@
     "hora": "14:00",
     "fecha_studio": "23 dic 2026",
     "hora_studio": "14:00",
-    "estado": "pendiente"
+    "estado": "programado"
   },
   {
     "id": "reel_45_litros",
@@ -427,7 +427,7 @@
     "hora": "20:00",
     "fecha_studio": "23 dic 2026",
     "hora_studio": "20:00",
-    "estado": "pendiente"
+    "estado": "programado"
   },
   {
     "id": "reel_29_rueda",
@@ -438,7 +438,7 @@
     "hora": "09:00",
     "fecha_studio": "24 dic 2026",
     "hora_studio": "9:00",
-    "estado": "pendiente"
+    "estado": "programado"
   },
   {
     "id": "reel_28_humo",
@@ -449,7 +449,7 @@
     "hora": "14:00",
     "fecha_studio": "24 dic 2026",
     "hora_studio": "14:00",
-    "estado": "pendiente"
+    "estado": "programado"
   },
   {
     "id": "reel_44_epi",
@@ -460,7 +460,7 @@
     "hora": "20:00",
     "fecha_studio": "24 dic 2026",
     "hora_studio": "20:00",
-    "estado": "pendiente"
+    "estado": "programado"
   },
   {
     "id": "reel_27_tos",
@@ -471,7 +471,7 @@
     "hora": "09:00",
     "fecha_studio": "25 dic 2026",
     "hora_studio": "9:00",
-    "estado": "pendiente"
+    "estado": "programado"
   },
   {
     "id": "reel_42_bot",
@@ -482,7 +482,7 @@
     "hora": "14:00",
     "fecha_studio": "25 dic 2026",
     "hora_studio": "14:00",
-    "estado": "pendiente"
+    "estado": "programado"
   },
   {
     "id": "reel_26_sangre",
