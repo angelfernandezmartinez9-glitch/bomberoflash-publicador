@@ -4072,7 +4072,7 @@
       "imagenes": [
         "media/posts-encuesta/18-post.jpg"
       ],
-      "estado": "pendiente",
+      "estado": "publicando",
       "redes": [
         "instagram"
       ],
@@ -4083,7 +4083,8 @@
         "1",
         "Ninguna 😅"
       ],
-      "nota": "Misma pregunta que historia_preg18_pregunta, con encuesta nativa (dueño 12-12)."
+      "nota": "Misma pregunta que historia_preg18_pregunta, con encuesta nativa (dueño 12-12).",
+      "publicando_desde": "2026-12-16T15:02+01:00"
     },
     {
       "id": "post_encuesta_preg19",
