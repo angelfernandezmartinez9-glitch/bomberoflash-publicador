@@ -2613,8 +2613,11 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
-      "nota": "Pregunta del día 15/20 (parabrisas), pregunta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55."
+      "estado": "publicado",
+      "nota": "Pregunta del día 15/20 (parabrisas), pregunta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55.",
+      "instagram_id": "17918753727657940",
+      "enlace": "https://www.instagram.com/stories/bombero_flash/4051282227073283883",
+      "publicado_en": "2026-12-13T15:01+01:00"
     },
     {
       "id": "historia_preg15_respuesta",
@@ -2625,9 +2628,12 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "nota": "Pregunta del día 15/20 (parabrisas), respuesta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55. 01-12: sale 1 min después de su pregunta (pedido del dueño).",
-      "tras": "historia_preg15_pregunta"
+      "tras": "historia_preg15_pregunta",
+      "instagram_id": "18137005978767827",
+      "enlace": "https://www.instagram.com/stories/bombero_flash/4051282838745358028",
+      "publicado_en": "2026-12-13T15:03+01:00"
     },
     {
       "id": "historia_preg16_pregunta",
@@ -2638,8 +2644,11 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
-      "nota": "Pregunta del día 16/20 (CO2 secundario), pregunta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55."
+      "estado": "publicado",
+      "nota": "Pregunta del día 16/20 (CO2 secundario), pregunta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55.",
+      "instagram_id": "18659318488029675",
+      "enlace": "https://www.instagram.com/stories/bombero_flash/4052006616669033703",
+      "publicado_en": "2026-12-14T15:00+01:00"
     },
     {
       "id": "historia_preg16_respuesta",
@@ -2650,9 +2659,12 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "nota": "Pregunta del día 16/20 (CO2 secundario), respuesta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55. 01-12: sale 1 min después de su pregunta (pedido del dueño).",
-      "tras": "historia_preg16_pregunta"
+      "tras": "historia_preg16_pregunta",
+      "instagram_id": "18048514115840030",
+      "enlace": "https://www.instagram.com/stories/bombero_flash/4052007219063401699",
+      "publicado_en": "2026-12-14T15:02+01:00"
     },
     {
       "id": "reel_95_motivacional",
@@ -2661,12 +2673,15 @@
       "video": "media/reels/reel-95-motivacional.mp4",
       "imagenes": [],
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "portada_ms": 600,
       "comentario": "¿Cuántas horas le has metido hoy a la oposición? 👇 Si hoy no, empieza ya: bomberoflash.es (enlace en la bio) 🚒",
       "texto": "🔥 Nadie va a aprobar la oposición de bombero por ti.\n\nMientras otros duermen, tú sigues. Un test más.\nCada acierto de hoy es un punto el día del examen.\nY un día, ese casco va a ser tuyo. 🪖\n\nEmpieza hoy: más de 500 exámenes oficiales de bombero te esperan en bomberoflash.es (enlace en la bio). Pruébala 7 días.\n\n📌 Guárdalo para los días sin ganas y mándaselo a quien oposite contigo.\n\n#bomberos #oposicionesbombero #oposiciones #bombero #motivacion\n.\n.\n📷 Fotos: bomberos reales. Pantallas reales de la app.\n🎵 Música: propia.",
       "titulo_youtube": "Nadie va a aprobar la oposición de bombero por ti 🔥 #bomberos #oposiciones",
-      "nota": "Reel MOTIVACIONAL (formato Fire Académie, voz Manu Arias, cierre bomberoflash.es). Sustituye al de modo noche. Pedido por el dueño 12-12."
+      "nota": "Reel MOTIVACIONAL (formato Fire Académie, voz Manu Arias, cierre bomberoflash.es). Sustituye al de modo noche. Pedido por el dueño 12-12.",
+      "instagram_id": "18477861604137903",
+      "enlace": "https://www.instagram.com/reel/Dg8UaRog0bW/",
+      "publicado_en": "2026-12-14T21:32+01:00"
     },
     {
       "id": "historia_preg17_pregunta",
@@ -2677,8 +2692,11 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
-      "nota": "Pregunta del día 17/20 (masa del vehículo), pregunta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55."
+      "estado": "publicado",
+      "nota": "Pregunta del día 17/20 (masa del vehículo), pregunta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55.",
+      "instagram_id": "18120904805115376",
+      "enlace": "https://www.instagram.com/stories/bombero_flash/4052732235631529959",
+      "publicado_en": "2026-12-15T15:02+01:00"
     },
     {
       "id": "historia_preg17_respuesta",
@@ -2689,9 +2707,12 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "nota": "Pregunta del día 17/20 (masa del vehículo), respuesta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55. 01-12: sale 1 min después de su pregunta (pedido del dueño).",
-      "tras": "historia_preg17_pregunta"
+      "tras": "historia_preg17_pregunta",
+      "instagram_id": "18126485552050785",
+      "enlace": "https://www.instagram.com/stories/bombero_flash/4052732845457506497",
+      "publicado_en": "2026-12-15T15:03+01:00"
     },
     {
       "id": "historia_preg18_pregunta",
@@ -3421,7 +3442,7 @@
       "imagenes": [],
       "texto": "🚒 Si ves a un bombero echando agua al techo por una ventana… no está fallando. Es el ABLANDADO, y cae en el examen de bombero.\n\n1️⃣ Desde la calle, un chorro sólido a un punto fijo del techo.\n2️⃣ El agua rebota y cae como lluvia por toda la habitación: enfría los gases y las paredes y baja la potencia del incendio antes de que entren los compañeros.\n3️⃣ Y llega mucho más al fondo de lo que parece desde fuera.\n\nLas 3 reglas:\n✅ Chorro sólido, nunca cono abierto: si tapas la ventana, empujas humo y vapor hacia dentro (efecto pistón).\n✅ Lanza fija, sin barrer.\n✅ Aplicaciones de 5 a 30 s con pausas de 15 a 45 s. Caudal medio: 100-250 l/min.\n\n⚠️ La trampa: aunque se hace desde fuera, NO es defensivo. Es ataque exterior OFENSIVO.\n\n📝 Ha caído en Córdoba 2024, Granada 2018 y 2022, Zaragoza 2017 y 2022, Navarra 2023 y 2024, Madrid 2025 y muchos más.\n\n👇 Comenta TECHO y te mando gratis por privado el PDF con las 16 preguntas reales de examen sobre el ablandado, con soluciones y chuleta.\n\nBombero Flash: más de 500 exámenes reales de bombero de toda España. Pruébala 7 días gratis: enlace en la bio.\n\n#oposicionesbombero #bomberos #bombero #incendios #oposiciones\n.\n.\n.\n🎥 Vídeo: @mccormack_ray (práctica en torre de entrenamiento). Recortado, a cámara lenta, con rótulos y voz añadidos.\n📚 Fuentes: temario de bombero, incendios de interior (ataque exterior ofensivo o ablandado); exámenes oficiales de Córdoba, Granada, Zaragoza, Navarra y Ayuntamiento de Madrid.",
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "palabra_linkdm": "TECHO",
       "portada_ms": 4600,
       "comentario": "¿Sabías que el ablandado NO es defensivo? 👀🚒 Comenta TECHO y te mando por privado las 16 preguntas de examen que han caído del ablandado.",
@@ -3432,7 +3453,10 @@
         "url": "https://bomberoflash.es/planes?regalo=ablandado&utm_source=instagram&utm_medium=dm&utm_campaign=regalo_ablandado#empezar",
         "texto": "¡Gracias por comentar! 🚒 Tu PDF de regalo «El ablandado» te espera. Empieza tus 7 días gratis (hoy pagas 0 €) y es tuyo para siempre, aunque canceles: {url}\n\n¿Para qué convocatoria te preparas? Contéstame y te digo qué exámenes de tu zona tienes dentro."
       },
-      "nota": "Reel ABLANDADO sobre el vídeo de @mccormack_ray que mandó el dueño el 05-12 (autor del clip sin licencia declarada; crédito en vídeo y texto, como el de Astaná). Primer reel del estilo cinético sin cajas (GSAP, palabras al ritmo de la voz). Programado al terminar por la regla del dueño del 05-12. Archivos en project-files reels-diarios/videos-reales/motor-kinetico/."
+      "nota": "Reel ABLANDADO sobre el vídeo de @mccormack_ray que mandó el dueño el 05-12 (autor del clip sin licencia declarada; crédito en vídeo y texto, como el de Astaná). Primer reel del estilo cinético sin cajas (GSAP, palabras al ritmo de la voz). Programado al terminar por la regla del dueño del 05-12. Archivos en project-files reels-diarios/videos-reales/motor-kinetico/.",
+      "instagram_id": "17933166642429238",
+      "enlace": "https://www.instagram.com/reel/Dg41WXJpD_X/",
+      "publicado_en": "2026-12-13T13:03+01:00"
     },
     {
       "id": "historia_app_dentro_1",
@@ -3565,7 +3589,7 @@
       "imagenes": [],
       "texto": "🔥 Examen de bombero: mismo fuego, mismos litros de agua… ¿qué enfría más, el chorro compacto o el agua pulverizada?\n\nCasi todo el mundo elige el chorro: llega más lejos y pega más fuerte. Error.\n💧 Del chorro compacto solo trabaja alrededor del 20 % del agua. El resto resbala y acaba en el suelo.\n🌫️ La pulverizada (gotas de 0,3 a 1 mm) tiene muchísima más superficie para robar calor: se aprovecha del 70 al 90 %. Unas 4 veces más.\n\n⚠️ La trampa: el ablandado. Desde la ventana, a un punto fijo del techo, se hace con CHORRO SÓLIDO. Nunca con el cono abierto: tapa la salida de los gases y los empuja hacia dentro (efecto pistón).\n\n📝 Ha caído en Cádiz 2026, Almería Levante 2025 y Almería 2021.\n\n👇 ¿De qué comunidad opositas? Comenta GOTA y te mando un test con preguntas reales de examen.\n📲 Mándaselo a quien oposite contigo.\n\nCon Bombero Flash practicas con más de 500 exámenes oficiales de bombero. Pruébala 7 días: enlace en la bio.\n\n#bomberos #oposicionesbombero #bombero #incendios #bomberoflash\n.\n.\n📚 Fuentes: temario de bombero (agentes extintores: formas de aplicación del agua; incendios de interior: ablandado o ataque exterior ofensivo). Exámenes oficiales: Consorcio de Cádiz 2026 (rendimiento de la pulverizada frente al chorro: «4 veces más»), Almería Levante 2025 (la pulverización fina absorbe más calor) y Ayto. de Almería 2021 (qué es el ataque ablandado).\n",
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "palabra_linkdm": "GOTA",
       "portada_ms": 2600,
       "comentario": "¿Tú habrías elegido el chorro o la pulverizada? 💧🔥 ¿De qué comunidad opositas? Comenta GOTA y te mando un test de examen gratis.",
@@ -3580,7 +3604,10 @@
       "encuesta": [
         "Chorro compacto",
         "Agua pulverizada"
-      ]
+      ],
+      "instagram_id": "18043864064893094",
+      "enlace": "https://www.instagram.com/reel/Dg8GzEEzwln/",
+      "publicado_en": "2026-12-14T19:34+01:00"
     },
     {
       "id": "reel_84_goch_humo",
@@ -3589,7 +3616,7 @@
       "video": "media/reels/reel-84-goch-humo.mp4",
       "imagenes": [],
       "ia": false,
-      "estado": "publicando",
+      "estado": "publicado",
       "palabra_linkdm": "HUMO",
       "portada_ms": 5000,
       "comentario": "¿Sabías que el humo puede explotar? 💥 ¿De qué comunidad opositas? Comenta HUMO y te mando las 14 preguntas de examen con soluciones.",
@@ -3602,7 +3629,9 @@
       },
       "texto": "🔥 Examen de bombero: no mires las llamas. Mira el humo.\n\n📍 Goch (Alemania), 12 de agosto de 2022. Arde una nave llena de palés y abono. Los bomberos llevan pocos minutos allí cuando los gases del humo se encienden de golpe. La onda expansiva lanza a un bombero contra un vehículo; él y su compañero acaban en helicóptero, con quemaduras. A la autoescala se le derrite el plástico.\n\n💨 ¿Cómo puede explotar el humo? Porque el humo es combustible sin quemar. Cuando esos gases se mezclan con el aire y entran en su rango de inflamabilidad, solo falta una chispa.\n\n⚠️ La trampa del examen: tres fenómenos, tres detonantes.\n🟠 Flashover → la temperatura.\n🟡 Backdraft → la entrada de aire.\n🟣 Explosión de humo → una fuente de ignición, muchas veces en otro recinto.\n\n📝 La explosión de humo ha caído en Navarra 2023, Zaragoza 2022, Ferrol 2025 y Palencia 2026.\n\n🫡 Retirarse a tiempo no es huir: es volver a casa.\n\n👇 ¿Opositas a bombero en España? Comenta HUMO y te mando por privado un PDF con 14 preguntas reales de examen de estos fenómenos, con sus soluciones.\n📲 Mándaselo a quien oposite contigo.\n\nCon Bombero Flash practicas con más de 500 exámenes oficiales de bombero. Pruébala 7 días: enlace en la bio.\n\n#bomberos #oposicionesbombero #incendios #bombero #bomberoflash\n.\n.\n🎥 Vídeo: tv-niederrhein («Großbrand mit Explosionen in Goch»). Recortado, con rótulos y voz añadidos.\n📚 Fuentes: informe de la Freiwillige Feuerwehr Goch (12-8-2022) y Policía de Kleve (15-8-2022); temario de bombero, teoría del fuego (flashover, backdraft y explosión de humo; UNE-EN ISO 13943). Exámenes oficiales: Navarra 2023, Ayto. de Zaragoza 2022, Ayto. de Ferrol 2025 y Diputación de Palencia 2026.",
       "nota": "Reel sobre vídeo real (incendio de Goch 2022, tv-niederrhein vía @rez_hse, sin licencia declarada; se acredita). Pedido por el dueño 09-12 como embudo: historia + explicación + trampa + Comenta HUMO → PDF regalo + prueba 7 días. Motor cinético; archivos en project-files videos/reel-goch-humo/. Programado al terminar por la regla del 05-12.",
-      "publicando_desde": "2026-12-12T19:32+01:00"
+      "instagram_id": "18122065151092581",
+      "enlace": "https://www.instagram.com/reel/Dg29JrvK8ig/",
+      "publicado_en": "2026-12-12T19:33+01:00"
     },
     {
       "id": "reel_85_astana_vapor",
@@ -3611,7 +3640,7 @@
       "video": "media/reels/reel-85-astana-vapor.mp4",
       "imagenes": [],
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "palabra_linkdm": "VAPOR",
       "portada_ms": 1500,
       "comentario": "¿Sabías que esa nube blanca no es humo? 💧 ¿De qué comunidad opositas? Comenta VAPOR y te mando las 13 preguntas de examen con soluciones.",
@@ -3623,7 +3652,10 @@
         "texto": "¡Gracias por comentar! 💧 Tu PDF de regalo «1.700 y 540: los números del agua» te espera. Empieza tus 7 días gratis (hoy pagas 0 €) y es tuyo para siempre, aunque canceles: {url}\n\n¿Para qué convocatoria te preparas? Contéstame y te digo qué exámenes de tu zona tienes dentro."
       },
       "texto": "🔥 Examen de bombero: este bombero está envuelto en llamas… y sale vivo. Pero lo que te cae en el examen es lo que pasa después.\n\n📍 Astaná (Kazajistán), 4 de diciembre. Arde un tercer piso. Dauren, 28 años, aguanta con el fuego encima mientras sus compañeros evacúan a los vecinos. Sale con quemaduras en las manos y el hombro, y no muere nadie.\n\n💧 Entonces entra el agua y el humo negro se convierte en una nube blanca enorme. ¿Por qué? Porque eso ya no es humo: es vapor.\n➡️ 1 litro de agua da unos 1.700 litros de vapor.\n➡️ Para evaporarse, cada gramo le roba al fuego 540 calorías.\n\n⚠️ La trampa del examen: el agua apaga sobre todo ENFRIANDO. Que el vapor desplace el oxígeno (la sofocación) es solo el efecto secundario.\n\n📝 1.700 y 540 han caído en Zaragoza, Albacete, Guadalajara, Córdoba y Sevilla.\n\n👇 ¿Opositas a bombero en España? Comenta VAPOR y te mando por privado un PDF con 13 preguntas reales de examen sobre el agua, con sus soluciones.\n📲 Mándaselo a quien oposite contigo.\n\nCon Bombero Flash practicas con más de 500 exámenes oficiales de bombero. Pruébala 7 días: enlace en la bio.\n\n#bomberos #oposicionesbombero #bombero #incendios #bomberoflash\n.\n.\n🎥 Vídeo: incendio en Astaná (Kazajistán), 4-12-2026, difundido en redes (ViralHog). Recortado, con rótulos y voz añadidos.\n📚 Fuentes: Kursiv Media, Tengrinews y Qazinform (incendio de Astaná); temario de bombero, agentes extintores: el agua (calor latente de vaporización 540 cal/g, expansión ≈ 1.700 veces). Exámenes oficiales: Diputación de Zaragoza 2022, Ayto. de Zaragoza 2016, Diputación de Albacete 2023, Ayto. de Guadalajara 2023, Ayto. de Córdoba 2025 y Ayto. de Sevilla 2025.",
-      "nota": "Segundo reel con el vídeo de Astaná (referencia Dgg3chQMXt2 de @tonygoi, ViralHog pide licencia: licensing@ViralHog.com; se acredita). Pedido por el dueño 09-12: explicar qué pasó + embudo. Tema: humo negro → nube blanca = vapor (1.700 l, 540 cal, enfriamiento principal). Archivos en project-files videos/reel-astana-humo/. Programado al terminar por la regla del 05-12."
+      "nota": "Segundo reel con el vídeo de Astaná (referencia Dgg3chQMXt2 de @tonygoi, ViralHog pide licencia: licensing@ViralHog.com; se acredita). Pedido por el dueño 09-12: explicar qué pasó + embudo. Tema: humo negro → nube blanca = vapor (1.700 l, 540 cal, enfriamiento principal). Archivos en project-files videos/reel-astana-humo/. Programado al terminar por la regla del 05-12.",
+      "instagram_id": "18149400484719818",
+      "enlace": "https://www.instagram.com/reel/Dg-rXlfBVW3/",
+      "publicado_en": "2026-12-15T19:31+01:00"
     },
     {
       "id": "reel_86_lanza_directo",
@@ -3632,7 +3664,7 @@
       "video": "media/reels/reel-86-lanza.mp4",
       "imagenes": [],
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "palabra_linkdm": "LANZA",
       "portada_ms": 3200,
       "comentario": "¿Tú también habrías apuntado a las llamas? 🔥 ¿De qué comunidad opositas? Comenta LANZA y te mando las 15 preguntas de examen con soluciones.",
@@ -3644,7 +3676,10 @@
         "texto": "¡Gracias por comentar! 🔥 Tu PDF de regalo «Ataque directo e indirecto» te espera. Empieza tus 7 días gratis (hoy pagas 0 €) y es tuyo para siempre, aunque canceles: {url}\n\n¿Para qué convocatoria te preparas? Contéstame y te digo qué exámenes de tu zona tienes dentro."
       },
       "texto": "🔥 Examen de bombero: fíjate dónde apunta la lanza. No es a las llamas.\n\n🎥 Cámara en el casco: un bombero ataca una construcción de madera ardiendo. Apunta a la madera que arde, a la base del fuego. Eso es un ATAQUE DIRECTO.\n\n🪵 ¿Por qué ahí? Las llamas solo son gases ardiendo. Lo que los fabrica es la madera caliente: la pirólisis. De repente todo se vuelve blanco (vapor)… y vuelve a arder, porque la madera seguía caliente.\n➡️ Directo: agua al combustible, cono de 0 a 15°, aplicaciones largas.\n\n⚠️ La trampa: el ataque INDIRECTO es otra cosa. Se llena de vapor un recinto cerrado, desde fuera, con el cono de 15 a 30°. Y nunca con nadie dentro.\n\n📝 Ha caído en Navarra 2021 y 2023, Diputación de Soria 2025, Consorcio de Córdoba 2026 y Diputación de Albacete 2026.\n\n👇 ¿Opositas a bombero en España? Comenta LANZA y te mando por privado un PDF con 15 preguntas reales de examen sobre el ataque directo e indirecto, con sus soluciones.\n📲 Mándaselo a quien oposite contigo.\n\nCon Bombero Flash practicas con más de 500 exámenes oficiales de bombero. Pruébala 7 días: enlace en la bio.\n\n#bomberos #oposicionesbombero #bombero #incendios #bomberoflash\n.\n.\n🎥 Vídeo: @miguellveramx (Instagram). Recortado, con rótulos y voz añadidos.\n📚 Fuentes: temario de bombero (incendios de interior: técnicas de aplicación del agua; ataque directo, indirecto de Lloyd Layman y combinado). Exámenes oficiales: Navarra 2021 y 2023 (cono 0-15° directo / 15-30° indirecto), Diputación de Soria 2025 y Diputación de Albacete 2026 (cono del indirecto), Consorcio de Córdoba 2026 (chorro pleno a la base del fuego).",
-      "nota": "Reel sobre el vídeo de la referencia DeDMKj9Bi3X (@miguellveramx, sin licencia declarada; se acredita). Pedido por el dueño 10-12: «hazme este vídeo… explicando qué sucede». Tema: ataque directo (al combustible, 0-15°) vs indirecto (vapor, 15-30°, nadie dentro). Archivos en project-files videos/reel-lanza-ataque-directo/. Programado al terminar por la regla del 05-12."
+      "nota": "Reel sobre el vídeo de la referencia DeDMKj9Bi3X (@miguellveramx, sin licencia declarada; se acredita). Pedido por el dueño 10-12: «hazme este vídeo… explicando qué sucede». Tema: ataque directo (al combustible, 0-15°) vs indirecto (vapor, 15-30°, nadie dentro). Archivos en project-files videos/reel-lanza-ataque-directo/. Programado al terminar por la regla del 05-12.",
+      "instagram_id": "18145599301626143",
+      "enlace": "https://www.instagram.com/reel/Dg5h5cNg88W/",
+      "publicado_en": "2026-12-13T19:32+01:00"
     },
     {
       "id": "reel_87_sueldo",
@@ -3653,7 +3688,7 @@
       "video": "media/reels/reel-87-sueldo.mp4",
       "imagenes": [],
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "palabra_linkdm": "SUELDO",
       "portada_ms": 4600,
       "comentario": "¿Te esperabas tanto? 💶 ¿De qué comunidad opositas? Comenta SUELDO y te mando de dónde sale cada cifra.",
@@ -3665,7 +3700,10 @@
         "texto": "¡Gracias por comentar! 💶 Tu PDF de regalo «Sueldo de bombero 2026» te espera. Empieza tus 7 días gratis (hoy pagas 0 €) y es tuyo para siempre, aunque canceles: {url}\n\n¿Para qué convocatoria te preparas? Contéstame y te digo qué exámenes de tu zona tienes dentro."
       },
       "texto": "💶 ¿Cuánto cobra de verdad un bombero en España? 3 sitios donde se pasa de los 3.000 € al mes.\n\n1️⃣ Bombers de la Generalitat de Catalunya: bombero/a de primera (C1-14) → 3.459,54 €/mes · 48.189,14 €/año\n2️⃣ Consorcio de Extinción de Incendios y Salvamento de la Región de Murcia (C1, nivel 18) → 45.063,50 €/año · ≈ 3.219 €/mes en 14 pagas\n3️⃣ Consorcio Provincial de Prevención y Extinción de Incendios de Córdoba, bombero-conductor (C1, nivel 18) → 44.649,52 €/año · ≈ 3.189 €/mes en 14 pagas\n\n⚠️ Ojo: son sueldos fijos BRUTOS, sin trienios ni horas extra. Antes de cobrarlos hay que sacar la plaza.\n\n👇 Comenta SUELDO y te mando el PDF con de dónde sale cada cifra y cómo mirar el sueldo de TU convocatoria.\n📌 Guárdalo y mándaselo a quien oposite contigo.\n\nPrepara la oposición con exámenes oficiales en Bombero Flash: 7 días de prueba desde el enlace de la bio.\n\n#bombero #oposicionesbombero #bomberos #oposiciones #sueldobombero\n.\n.\n📚 Fuentes: tabla retributiva 2026 de Bombers de la Generalitat (gencat.cat) · BORM nº 75, 1-4-2026 (CEIS Región de Murcia) · BOP Córdoba 12-6-2026 (valoración puestos Consorcio, bombero-conductor nivel 18) · sueldo base C1 y complemento de destino 2026 (Secretaría de Estado de Presupuestos y Gastos).\n🎥 Primeros y últimos segundos: @miguellveramx (Instagram). Fotos: bomberos reales.",
-      "nota": "Serie «preguntas simples del nicho» (referencia DeuOmcQAjgR, pedido del dueño 10-12: «hazlos y pon vídeos y fotos reales»). Cifras de tablas oficiales 2026; Madrid excluido por no confirmarse. Archivos en project-files videos/reel-sueldo-bombero/. Programado al terminar por la regla del 05-12."
+      "nota": "Serie «preguntas simples del nicho» (referencia DeuOmcQAjgR, pedido del dueño 10-12: «hazlos y pon vídeos y fotos reales»). Cifras de tablas oficiales 2026; Madrid excluido por no confirmarse. Archivos en project-files videos/reel-sueldo-bombero/. Programado al terminar por la regla del 05-12.",
+      "instagram_id": "18124552981973863",
+      "enlace": "https://www.instagram.com/reel/Dg7Z-Brt5GR/",
+      "publicado_en": "2026-12-14T13:02+01:00"
     },
     {
       "id": "reel_88_bases_murcia",
@@ -3824,7 +3862,7 @@
       "comentario": "¿Qué bloque te da más miedo: Leyes, Territorio o Específico? 👀 Si opositas a Navarra, comenta FLASH y te mando el enlace para probar la app 7 días.",
       "palabra_linkdm": "FLASH",
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "nota": "Carrusel nuevo 09-12: análisis de los 6 exámenes de Bombero/a de Navarra (navarra.json queCae del repo BomberoFlash), foto real CC BY 2.0, captura real de la app (?visita, exámenes de Navarra).",
       "texto_tiktok": "Hemos analizado los 6 últimos exámenes de Bombero/a del Gobierno de Navarra 🏔️🚒\n\n875 preguntas de 2017 a 2026, tema a tema. Lo que más se pregunta:\n1️⃣ Teoría del fuego: 12,5 preguntas por examen\n2️⃣ Parques y mapas de riesgo (Territorio): 8,2\n3️⃣ Tráfico: 8,0\n4️⃣ Urgencias traumáticas: 7,3\n5️⃣ NRBQ: 7,2\n\n⚠️ La trampa: hay que sacar la mitad de cada bloque. En 2026, 60 personas se quedaron fuera por no llegar a 10 puntos en Territorio.\n\nY vienen 40 plazas más: la oferta ya está acordada (25-11-2026).\n\n¿Quieres los exámenes reales de Navarra, test de los 56 temas y un simulacro de 150 preguntas? Lo tienes en la app.\n📌 Guárdalo y mándaselo a quien oposita contigo.\nPruébala 7 días gratis: enlace en mi perfil.\n\n📷 Bomberos de Navarra, igargi (Flickr), CC BY 2.0 · Análisis propio: no estamos vinculados al Gobierno de Navarra.\n\n#oposicionesbombero #bomberosnavarra #navarra #opositores #bomberoflash",
       "imagenes_tiktok": [
@@ -3834,7 +3872,10 @@
         "media/tiktok-carruseles/tiktok-D-navarra_04.jpg",
         "media/tiktok-carruseles/tiktok-D-navarra_05.jpg",
         "media/tiktok-carruseles/tiktok-D-navarra_06.jpg"
-      ]
+      ],
+      "instagram_id": "18032118971876544",
+      "enlace": "https://www.instagram.com/p/Dg4njfDkqQ9/",
+      "publicado_en": "2026-12-13T11:02+01:00"
     },
     {
       "id": "reel_91_instalaciones",
@@ -3895,8 +3936,19 @@
       "texto_tiktok": "159 plazas de bombero en Asturias 🚒 y aquí lo físico va antes que el test.\n\nTe lo resumo con las bases oficiales (BOPA 11-12-2026):\n➡️ SEPA, funcionario C1: 121 plazas (2024) + 38 (2025)\n➡️ Bachiller o Técnico, carné C, 16 años\n➡️ 6 pruebas físicas eliminatorias: vértigo, cuerda, barra, 100 m nado, 3.000 m y arena con pala\n➡️ Test de 80 preguntas en 90 minutos, cada fallo resta 1/3\n➡️ Concurso: solo experiencia como bombero, 4 puntos por año\n➡️ 37 temas, muchos solo de Asturias (Ley 9/2001, SEPA, PLATERPA…)\n⏳ Inscripción hasta el 13 de enero, solo por internet.\n\n📌 Guárdalo: las marcas exactas están en la diapositiva 3.\n💬 ¿Te presentas? Comenta ASTURIAS. Con Bombero Flash practicas con más de 500 exámenes reales de bombero: pruébala 7 días, enlace en la bio.\n\n#oposicionesbombero #bomberos #asturias #opositores #bomberoflash\n.\n.\n📚 Fuente: BOPA nº 238, 11-12-2026 (Resolución de 4-12-2026 del IAAP, 159 plazas del Cuerpo Operativo de Emergencias y Protección Civil, Escala Operativa, C1, del SEPA). Bases completas en iaap.asturias.es.\n📷 Foto de portada: SEPA (112asturias.es).",
       "comentario": "¿Cuál te cuesta más: los 3.000 m o los 100 m nadando? 👀 Si te presentas en Asturias, comenta ASTURIAS y prueba la app 7 días: enlace en la bio.",
       "ia": false,
-      "estado": "pendiente",
-      "nota": "Carrusel 159 plazas SEPA Asturias (BOPA 11-12-2026), datos de las bases oficiales. Pedido por el dueño 11-12."
+      "estado": "publicado",
+      "nota": "Carrusel 159 plazas SEPA Asturias (BOPA 11-12-2026), datos de las bases oficiales. Pedido por el dueño 11-12.",
+      "instagram_id": "18070631972631930",
+      "enlace": "https://www.instagram.com/p/Dg3Hjy_iVLi/",
+      "publicado_en": "2026-12-12T21:03+01:00",
+      "palabra_linkdm": "ASTURIAS",
+      "privado": {
+        "titulo": "Bombero en Asturias: 159 plazas del SEPA 🚒",
+        "subtitulo": "Modo Asturias: 37 temas, exámenes del SEPA y simulacro de 80 preguntas. Pruébalo 7 días.",
+        "boton": "Ver Asturias",
+        "url": "https://bomberoflash.es/oposiciones-bombero/asturias/?utm_source=instagram&utm_medium=dm&utm_campaign=asturias",
+        "texto": "¡Gracias por comentar! 🚒 Te escribimos del equipo de Bombero Flash. Aquí tienes todo lo de las 159 plazas del SEPA: {url}\n\nEn la app ya está el Modo Asturias con los 37 temas de la convocatoria, los exámenes reales del SEPA (2014 y 2021) y un simulacro de 80 preguntas en 90 minutos. Puedes probarla 7 días. ¿Ya estás con las físicas?"
+      }
     },
     {
       "id": "reel_94_asturias_159",
@@ -3913,7 +3965,15 @@
       "titulo_youtube": "159 plazas de bombero en Asturias: lo físico va primero #shorts",
       "instagram_id": "18129097667488253",
       "enlace": "https://www.instagram.com/reel/Dg2yyausS80/",
-      "publicado_en": "2026-12-12T18:02+01:00"
+      "publicado_en": "2026-12-12T18:02+01:00",
+      "palabra_linkdm": "ASTURIAS",
+      "privado": {
+        "titulo": "Bombero en Asturias: 159 plazas del SEPA 🚒",
+        "subtitulo": "Modo Asturias: 37 temas, exámenes del SEPA y simulacro de 80 preguntas. Pruébalo 7 días.",
+        "boton": "Ver Asturias",
+        "url": "https://bomberoflash.es/oposiciones-bombero/asturias/?utm_source=instagram&utm_medium=dm&utm_campaign=asturias",
+        "texto": "¡Gracias por comentar! 🚒 Te escribimos del equipo de Bombero Flash. Aquí tienes todo lo de las 159 plazas del SEPA: {url}\n\nEn la app ya está el Modo Asturias con los 37 temas de la convocatoria, los exámenes reales del SEPA (2014 y 2021) y un simulacro de 80 preguntas en 90 minutos. Puedes probarla 7 días. ¿Ya estás con las físicas?"
+      }
     },
     {
       "id": "post_encuesta_preg14",
@@ -3943,7 +4003,7 @@
       "imagenes": [
         "media/posts-encuesta/15-post.jpg"
       ],
-      "estado": "pendiente",
+      "estado": "publicado",
       "redes": [
         "instagram"
       ],
@@ -3952,7 +4012,10 @@
         "Templado normal",
         "Laminado"
       ],
-      "nota": "Misma pregunta que historia_preg15_pregunta, con encuesta nativa (dueño 12-12)."
+      "nota": "Misma pregunta que historia_preg15_pregunta, con encuesta nativa (dueño 12-12).",
+      "instagram_id": "18361567216221806",
+      "enlace": "https://www.instagram.com/p/Dg5DGYKjacO/",
+      "publicado_en": "2026-12-13T15:03+01:00"
     },
     {
       "id": "post_encuesta_preg16",
@@ -3961,7 +4024,7 @@
       "imagenes": [
         "media/posts-encuesta/16-post.jpg"
       ],
-      "estado": "pendiente",
+      "estado": "publicado",
       "redes": [
         "instagram"
       ],
@@ -3970,7 +4033,10 @@
         "Sofocación",
         "Enfriamiento"
       ],
-      "nota": "Misma pregunta que historia_preg16_pregunta, con encuesta nativa (dueño 12-12)."
+      "nota": "Misma pregunta que historia_preg16_pregunta, con encuesta nativa (dueño 12-12).",
+      "instagram_id": "18103743428409654",
+      "enlace": "https://www.instagram.com/p/Dg7nzrOF-nk/",
+      "publicado_en": "2026-12-14T15:02+01:00"
     },
     {
       "id": "post_encuesta_preg17",
@@ -3979,7 +4045,7 @@
       "imagenes": [
         "media/posts-encuesta/17-post.jpg"
       ],
-      "estado": "pendiente",
+      "estado": "publicado",
       "redes": [
         "instagram"
       ],
@@ -3988,7 +4054,10 @@
         "Positivo",
         "Negativo"
       ],
-      "nota": "Misma pregunta que historia_preg17_pregunta, con encuesta nativa (dueño 12-12)."
+      "nota": "Misma pregunta que historia_preg17_pregunta, con encuesta nativa (dueño 12-12).",
+      "instagram_id": "18030709727930011",
+      "enlace": "https://www.instagram.com/p/Dg-MyjtITO2/",
+      "publicado_en": "2026-12-15T15:04+01:00"
     },
     {
       "id": "post_encuesta_preg18",
@@ -4116,8 +4185,80 @@
       "publicado_en": "2026-12-12T17:18+01:00"
     },
     {
+      "id": "historia_cuenta_atras_17",
+      "fecha": "2026-12-17 22:30",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-cuenta-atras/c17-cuenta-atras.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "pendiente",
+      "nota": "Cuenta atrás precio diciembre. OK del dueño 16-12 (6 días clave)."
+    },
+    {
+      "id": "historia_cuenta_atras_21",
+      "fecha": "2026-12-21 22:30",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-cuenta-atras/c21-cuenta-atras.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "pendiente",
+      "nota": "Cuenta atrás precio diciembre. OK del dueño 16-12 (6 días clave)."
+    },
+    {
+      "id": "historia_cuenta_atras_25",
+      "fecha": "2026-12-25 22:30",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-cuenta-atras/c25-cuenta-atras.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "pendiente",
+      "nota": "Cuenta atrás precio diciembre. OK del dueño 16-12 (6 días clave)."
+    },
+    {
+      "id": "historia_cuenta_atras_28",
+      "fecha": "2026-12-28 22:30",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-cuenta-atras/c28-cuenta-atras.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "pendiente",
+      "nota": "Cuenta atrás precio diciembre. OK del dueño 16-12 (6 días clave)."
+    },
+    {
+      "id": "historia_cuenta_atras_30",
+      "fecha": "2026-12-30 22:30",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-cuenta-atras/c30-cuenta-atras.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "pendiente",
+      "nota": "Cuenta atrás precio diciembre. OK del dueño 16-12 (6 días clave)."
+    },
+    {
+      "id": "historia_cuenta_atras_31",
+      "fecha": "2026-12-31 22:30",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-cuenta-atras/c31-cuenta-atras.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "pendiente",
+      "nota": "Cuenta atrás precio diciembre. OK del dueño 16-12 (6 días clave)."
+    },
+    {
       "id": "reel_90_presion_bomba",
-      "fecha": "2026-12-15 21:30",
+      "fecha": "2026-12-19 20:00",
       "tipo": "reel",
       "video": "media/reels/reel-90-presion-bomba.mp4",
       "imagenes": [],
