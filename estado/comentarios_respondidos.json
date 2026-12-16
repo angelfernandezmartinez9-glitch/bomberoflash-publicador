@@ -362,14 +362,6 @@
   "ffb51ca2969d2f955240": "2026-12-08"
  },
  "contador": {
-  "2026-12-12": {
-   "reel_74_boilover_real": 1,
-   "reel_75_arbol_navidad": 1,
-   "reel_81_flashover_backdraft": 3,
-   "reel_82_busqueda_humo": 1,
-   "reel_89_donde_hay_plazas": 4,
-   "total": 10
-  },
   "2026-12-13": {
    "carrusel_36-asturias-sepa": 5,
    "reel_77_manta_coche_real": 2,
@@ -390,7 +382,8 @@
    "reel_86_lanza_directo": 1,
    "reel_87_sueldo": 4,
    "total": 5
-  }
+  },
+  "2026-12-16": {}
  },
  "personas": {
   "00ac78a31fc5aaa1014b": "2026-12-05",
