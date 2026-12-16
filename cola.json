@@ -2692,8 +2692,11 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
-      "nota": "Pregunta del día 17/20 (masa del vehículo), pregunta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55."
+      "estado": "publicado",
+      "nota": "Pregunta del día 17/20 (masa del vehículo), pregunta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55.",
+      "instagram_id": "18120904805115376",
+      "enlace": "https://www.instagram.com/stories/bombero_flash/4052732235631529959",
+      "publicado_en": "2026-12-15T15:02+01:00"
     },
     {
       "id": "historia_preg17_respuesta",
@@ -2704,9 +2707,12 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "nota": "Pregunta del día 17/20 (masa del vehículo), respuesta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55. 01-12: sale 1 min después de su pregunta (pedido del dueño).",
-      "tras": "historia_preg17_pregunta"
+      "tras": "historia_preg17_pregunta",
+      "instagram_id": "18126485552050785",
+      "enlace": "https://www.instagram.com/stories/bombero_flash/4052732845457506497",
+      "publicado_en": "2026-12-15T15:03+01:00"
     },
     {
       "id": "historia_preg18_pregunta",
@@ -3634,7 +3640,7 @@
       "video": "media/reels/reel-85-astana-vapor.mp4",
       "imagenes": [],
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "palabra_linkdm": "VAPOR",
       "portada_ms": 1500,
       "comentario": "¿Sabías que esa nube blanca no es humo? 💧 ¿De qué comunidad opositas? Comenta VAPOR y te mando las 13 preguntas de examen con soluciones.",
@@ -3646,7 +3652,10 @@
         "texto": "¡Gracias por comentar! 💧 Tu PDF de regalo «1.700 y 540: los números del agua» te espera. Empieza tus 7 días gratis (hoy pagas 0 €) y es tuyo para siempre, aunque canceles: {url}\n\n¿Para qué convocatoria te preparas? Contéstame y te digo qué exámenes de tu zona tienes dentro."
       },
       "texto": "🔥 Examen de bombero: este bombero está envuelto en llamas… y sale vivo. Pero lo que te cae en el examen es lo que pasa después.\n\n📍 Astaná (Kazajistán), 4 de diciembre. Arde un tercer piso. Dauren, 28 años, aguanta con el fuego encima mientras sus compañeros evacúan a los vecinos. Sale con quemaduras en las manos y el hombro, y no muere nadie.\n\n💧 Entonces entra el agua y el humo negro se convierte en una nube blanca enorme. ¿Por qué? Porque eso ya no es humo: es vapor.\n➡️ 1 litro de agua da unos 1.700 litros de vapor.\n➡️ Para evaporarse, cada gramo le roba al fuego 540 calorías.\n\n⚠️ La trampa del examen: el agua apaga sobre todo ENFRIANDO. Que el vapor desplace el oxígeno (la sofocación) es solo el efecto secundario.\n\n📝 1.700 y 540 han caído en Zaragoza, Albacete, Guadalajara, Córdoba y Sevilla.\n\n👇 ¿Opositas a bombero en España? Comenta VAPOR y te mando por privado un PDF con 13 preguntas reales de examen sobre el agua, con sus soluciones.\n📲 Mándaselo a quien oposite contigo.\n\nCon Bombero Flash practicas con más de 500 exámenes oficiales de bombero. Pruébala 7 días: enlace en la bio.\n\n#bomberos #oposicionesbombero #bombero #incendios #bomberoflash\n.\n.\n🎥 Vídeo: incendio en Astaná (Kazajistán), 4-12-2026, difundido en redes (ViralHog). Recortado, con rótulos y voz añadidos.\n📚 Fuentes: Kursiv Media, Tengrinews y Qazinform (incendio de Astaná); temario de bombero, agentes extintores: el agua (calor latente de vaporización 540 cal/g, expansión ≈ 1.700 veces). Exámenes oficiales: Diputación de Zaragoza 2022, Ayto. de Zaragoza 2016, Diputación de Albacete 2023, Ayto. de Guadalajara 2023, Ayto. de Córdoba 2025 y Ayto. de Sevilla 2025.",
-      "nota": "Segundo reel con el vídeo de Astaná (referencia Dgg3chQMXt2 de @tonygoi, ViralHog pide licencia: licensing@ViralHog.com; se acredita). Pedido por el dueño 09-12: explicar qué pasó + embudo. Tema: humo negro → nube blanca = vapor (1.700 l, 540 cal, enfriamiento principal). Archivos en project-files videos/reel-astana-humo/. Programado al terminar por la regla del 05-12."
+      "nota": "Segundo reel con el vídeo de Astaná (referencia Dgg3chQMXt2 de @tonygoi, ViralHog pide licencia: licensing@ViralHog.com; se acredita). Pedido por el dueño 09-12: explicar qué pasó + embudo. Tema: humo negro → nube blanca = vapor (1.700 l, 540 cal, enfriamiento principal). Archivos en project-files videos/reel-astana-humo/. Programado al terminar por la regla del 05-12.",
+      "instagram_id": "18149400484719818",
+      "enlace": "https://www.instagram.com/reel/Dg-rXlfBVW3/",
+      "publicado_en": "2026-12-15T19:31+01:00"
     },
     {
       "id": "reel_86_lanza_directo",
@@ -4036,7 +4045,7 @@
       "imagenes": [
         "media/posts-encuesta/17-post.jpg"
       ],
-      "estado": "pendiente",
+      "estado": "publicado",
       "redes": [
         "instagram"
       ],
@@ -4045,7 +4054,10 @@
         "Positivo",
         "Negativo"
       ],
-      "nota": "Misma pregunta que historia_preg17_pregunta, con encuesta nativa (dueño 12-12)."
+      "nota": "Misma pregunta que historia_preg17_pregunta, con encuesta nativa (dueño 12-12).",
+      "instagram_id": "18030709727930011",
+      "enlace": "https://www.instagram.com/p/Dg-MyjtITO2/",
+      "publicado_en": "2026-12-15T15:04+01:00"
     },
     {
       "id": "post_encuesta_preg18",
