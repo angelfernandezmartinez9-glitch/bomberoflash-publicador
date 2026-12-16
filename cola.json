@@ -3392,12 +3392,13 @@
       "tipo": "reel",
       "imagenes": [],
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicando",
       "nota": "Serie vídeos reales de fenómenos del fuego. Programado al terminar por la regla del dueño del 05-12. Vídeos FSRI (el dueño tiene licencia, 28-11).",
       "encuesta": [
         "Son lo mismo",
         "Son distintos"
-      ]
+      ],
+      "publicando_desde": "2026-12-16T19:30+01:00"
     },
     {
       "id": "reel_77_manta_coche_real",
