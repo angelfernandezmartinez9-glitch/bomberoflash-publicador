@@ -2723,9 +2723,11 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "publicando",
+      "estado": "publicado",
       "nota": "Pregunta del día 18/20 (reto N2/EPI/espuma), pregunta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55.",
-      "publicando_desde": "2026-12-16T15:00+01:00"
+      "instagram_id": "17965145313272712",
+      "enlace": "https://www.instagram.com/stories/bombero_flash/4053456121213319797",
+      "publicado_en": "2026-12-16T15:00+01:00"
     },
     {
       "id": "historia_preg18_respuesta",
