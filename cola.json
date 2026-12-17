@@ -3392,12 +3392,15 @@
       "tipo": "reel",
       "imagenes": [],
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "nota": "Serie vídeos reales de fenómenos del fuego. Programado al terminar por la regla del dueño del 05-12. Vídeos FSRI (el dueño tiene licencia, 28-11).",
       "encuesta": [
         "Son lo mismo",
         "Son distintos"
-      ]
+      ],
+      "instagram_id": "18124889071760896",
+      "enlace": "https://www.instagram.com/reel/DhBQI1Jv3_4/",
+      "publicado_en": "2026-12-16T19:31+01:00"
     },
     {
       "id": "reel_77_manta_coche_real",
@@ -3890,11 +3893,14 @@
       "video": "media/reels/reel-90-instalaciones.mp4",
       "imagenes": [],
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "portada_ms": 6500,
       "comentario": "¿Cuál de las 7 confundías tú: columna seca, BIE o hidrante? 🤔 Practica con exámenes reales de bombero: prueba Bombero Flash 7 días, enlace en la bio 🚒",
       "texto": "🏢 Detector, pulsador, extintor, BIE, rociador, columna seca e hidrante: en el examen de bombero los mezcla casi todo el mundo. Parte 1 de 3.\n\nTodos hacen una de cuatro cosas:\n🔵 Detectar: el detector, sin que nadie haga nada.\n🟡 Avisar: el pulsador, lo aprieta una persona.\n🟠 Apagar: extintor y BIE (agua a presión, la usa cualquiera) y el rociador, que detecta y apaga con la misma pieza.\n🔴 Agua para el bombero: la columna seca va vacía (toma de 70 en la calle, salidas de 45 en planta) y el hidrante da mucho caudal y poca presión para llenar la autobomba, no para atacar el fuego.\n\n⚠️ La trampa: decir que el hidrante es para atacar el fuego. Sirve para abastecer.\n👉 Antes de preguntar qué es, pregunta quién la usa: el vecino o el bombero.\n\n¿Y cada cuánto se revisa cada una? En la parte 2: síguenos.\n📌 Guárdalo y mándaselo a quien oposite contigo.\n\n¿Opositas a bombero en España? Con Bombero Flash practicas con más de 500 exámenes oficiales de bombero. Pruébala 7 días: enlace en la bio.\n\n#bomberos #oposicionesbombero #bombero #oposiciones #proteccioncontraincendios\n.\n.\n📚 Fuentes: RD 513/2017 (RIPCI) y su reforma por el RD 164/2025; temario de bombero, tema de instalaciones de protección contra incendios. Ha caído en Almería Poniente (2023 y 2025), Córdoba (2019) y Cádiz (2019).",
-      "nota": "Formato del reel de referencia DgS4b0mPcjY (enki.academy, válvulas, 141k): lista rápida → 4 funciones → cada pieza animada → lección → «parte 2». Pedido del dueño 11-12. CTA prueba 7 días, sin regalo."
+      "nota": "Formato del reel de referencia DgS4b0mPcjY (enki.academy, válvulas, 141k): lista rápida → 4 funciones → cada pieza animada → lección → «parte 2». Pedido del dueño 11-12. CTA prueba 7 días, sin regalo.",
+      "instagram_id": "18115552601240302",
+      "enlace": "https://www.instagram.com/reel/DhBd9AXpj36/",
+      "publicado_en": "2026-12-16T21:32+01:00"
     },
     {
       "id": "reel_92_venturi",
@@ -4319,8 +4325,42 @@
       "nota": "Reel intriga oferta diciembre (pedido 16-12: «aún más llamativo, a rollo oferta, con intriga»). Sin voz (créditos ElevenLabs agotados): texto + ritmo."
     },
     {
+      "id": "carrusel_42-alicante-93-plazas",
+      "fecha": "2026-12-17 13:30",
+      "tipo": "carrusel",
+      "imagenes": [
+        "media/carruseles-2026-12-17/alicante-1.jpg",
+        "media/carruseles-2026-12-17/alicante-2.jpg",
+        "media/carruseles-2026-12-17/alicante-3.jpg",
+        "media/carruseles-2026-12-17/alicante-4.jpg",
+        "media/carruseles-2026-12-17/alicante-5.jpg",
+        "media/carruseles-2026-12-17/alicante-6.jpg",
+        "media/carruseles-2026-12-17/alicante-7.jpg"
+      ],
+      "texto": "93 plazas de bombero en Alicante y el plazo acaba el 4 de enero 🚒\n\nHa salido hoy en el BOE: el Consorcio Provincial de Bomberos de Alicante convoca 93 plazas de Bombero/a por turno libre (y 47 por movilidad).\n\n➡️ 10 días hábiles: Navidad y Año Nuevo no cuentan, así que el último día es el lunes 4 de enero\n➡️ Piden carné C + E, Bachiller o Técnico y la tasa de 50 €\n➡️ Test de 50 preguntas en 1 hora: el fallo resta 0,05 y el acierto suma 0,20\n➡️ Marcas mínimas de las 6 físicas en la foto 5\n\nEn la app tienes 8 exámenes reales de Alicante (3 de bombero del propio Consorcio) y 29 de la Comunitat Valenciana. Prueba Bombero Flash 7 días: enlace en la bio.\n\n📌 Guárdalo y pásaselo a quien se presente en Alicante.\n\n#oposicionesbombero #bomberos #alicante #opositores #bomberoflash\n.\n.\n📚 Fuente: BOE-A-2026-26436 (17-12-2026, extracto) y bases del Consorcio Provincial de Bomberos de Alicante (BOP Alicante nº 101, 28-5-2024, con rectificaciones). Plazo: 10 días hábiles desde el 18-12; manda siempre el boletín oficial.\n📷 Foto portada: Carlos Pérez Barbosa.",
+      "texto_tiktok": "93 plazas de bombero en Alicante y el plazo acaba el 4 de enero 🚒\n\nHa salido hoy en el BOE: el Consorcio Provincial de Bomberos de Alicante convoca 93 plazas de Bombero/a por turno libre (y 47 por movilidad).\n\n➡️ 10 días hábiles: Navidad y Año Nuevo no cuentan, así que el último día es el lunes 4 de enero\n➡️ Piden carné C + E, Bachiller o Técnico y la tasa de 50 €\n➡️ Test de 50 preguntas en 1 hora: el fallo resta 0,05 y el acierto suma 0,20\n➡️ Marcas mínimas de las 6 físicas en la foto 5\n\nEn la app tienes 8 exámenes reales de Alicante (3 de bombero del propio Consorcio) y 29 de la Comunitat Valenciana. Prueba Bombero Flash 7 días: enlace en la bio.\n\n📌 Guárdalo y pásaselo a quien se presente en Alicante.\n\n#oposicionesbombero #bomberos #alicante #opositores #bomberoflash\n.\n.\n📚 Fuente: BOE-A-2026-26436 (17-12-2026, extracto) y bases del Consorcio Provincial de Bomberos de Alicante (BOP Alicante nº 101, 28-5-2024, con rectificaciones). Plazo: 10 días hábiles desde el 18-12; manda siempre el boletín oficial.\n📷 Foto portada: Carlos Pérez Barbosa.",
+      "comentario": "¿Te presentas en Alicante? 🚒 Cuéntanos qué física te cuesta más. Los 8 exámenes de Alicante están en la app: pruébala 7 días, enlace en la bio.",
+      "ia": false,
+      "estado": "pendiente",
+      "nota": "Convocatoria Consorcio Alicante 93 plazas (BOE 17-12), datos comprobados en las bases BOP 101/2024."
+    },
+    {
+      "id": "reel_99_alicante_93",
+      "fecha": "2026-12-18 14:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-99-alicante-93.mp4",
+      "imagenes": [],
+      "ia": false,
+      "estado": "pendiente",
+      "portada_ms": 1000,
+      "comentario": "¿Te presentas en Alicante? 👇 Dinos de dónde eres. Los 8 exámenes de Alicante están en la app: pruébala 7 días, enlace en la bio 🚒",
+      "texto": "93 plazas de bombero en Alicante. Plazo: hasta el 4 de enero ⏳\n\nConsorcio Provincial de Bomberos de Alicante, turno libre (y 47 por movilidad). Son 10 días hábiles y las fiestas no cuentan.\n\nRequisitos, test, las 6 físicas con sus marcas y los 55 temas, en el vídeo.\n\n🚒 8 exámenes reales de Alicante en Bombero Flash. Pruébalo 7 días: enlace en la bio.\n\n#oposicionesbombero #bomberos #alicante #oposiciones #bombero\n.\n.\n📚 Fuente: BOE-A-2026-26436 (17-12-2026, extracto) y bases del Consorcio Provincial de Bomberos de Alicante (BOP Alicante nº 101, 28-5-2024, con rectificaciones). Plazo: 10 días hábiles desde el 18-12; manda siempre el boletín oficial.\n📷 Foto portada: Carlos Pérez Barbosa.",
+      "titulo_youtube": "93 plazas de bombero en Alicante: plazo hasta el 4 de enero #shorts",
+      "nota": "Vídeo con las 7 diapositivas del carrusel 42 (sin voz, música propia)."
+    },
+    {
       "id": "carrusel_38-quemaduras",
-      "fecha": "2026-12-17 13:00",
+      "fecha": "2026-12-20 13:00",
       "tipo": "carrusel",
       "imagenes": [
         "media/carruseles-2026-12-17/38-quemaduras_01.jpg",
