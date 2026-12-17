@@ -4475,6 +4475,32 @@
       "ia": false,
       "estado": "pendiente",
       "nota": "Tanda apuntes clave 16-12: formato ganador (foto real + pregunta práctica) con preguntas reales de examen."
+    },
+    {
+      "id": "reel_100_convocatorias_abiertas",
+      "fecha": "2026-12-19 20:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-100-convocatorias-abiertas.mp4",
+      "imagenes": [],
+      "ia": false,
+      "estado": "pendiente",
+      "portada_ms": 1000,
+      "comentario": "¿De qué comunidad opositas? 👇 Te decimos si tu convocatoria está abierta. Y prepara el test con exámenes reales: prueba Bombero Flash 7 días, enlace en la bio 🚒",
+      "texto": "Todas las convocatorias de bombero abiertas en España, en una sola página 🚒\n\nHoy hay 6 con el plazo abierto y 303 plazas: Asturias (159), Alicante (93), Murcia (35), Motril, La Rioja y La Oliva. Y más de 440 plazas que salen en 2027: Madrid, Valencia, Málaga, Navarra, Córdoba, A Coruña…\n\nDe cada una: plazo, requisitos, pruebas y boletín oficial. La revisamos cada semana.\n\n👉 Enlace en la bio: bomberoflash.es/oposiciones-bombero\n\n#oposicionesbombero #bomberos #oposiciones #bombero #convocatorias\n.\n.\n📚 Fuente: boletines oficiales de cada convocatoria (BOE, BOPA, BORM, BOR), enlazados en la página. Datos a 17-12-2026; manda siempre el boletín oficial.",
+      "titulo_youtube": "Todas las convocatorias de bombero abiertas en España (diciembre 2026) #shorts",
+      "nota": "Grabación de bomberoflash.es/oposiciones-bombero en móvil, sin voz, música propia."
+    },
+    {
+      "id": "historia_convocatorias_abiertas",
+      "fecha": "2026-12-17 19:00",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-2026-12-17/historia-convocatorias-abiertas.jpg"
+      ],
+      "texto": "",
+      "estado": "en_revision",
+      "nota": "Pendiente del OK del dueño. Poner a mano el sticker Enlace -> bomberoflash.es/oposiciones-bombero",
+      "ia": false
     }
   ]
 }
