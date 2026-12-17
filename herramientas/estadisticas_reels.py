@@ -21,10 +21,13 @@ def main(salida):
     medios, ruta, params = [], f"{usuario}/media", {
         "fields": "id,caption,media_type,media_product_type,permalink,timestamp,like_count,comments_count",
         "limit": 50}
-    while ruta and len(medios) < 400:
+    while len(medios) < 400:
         r = publicar.llamar("GET", ruta, **params)
         medios += r.get("data", [])
-        ruta, params = r.get("paging", {}).get("next"), {}
+        despues = r.get("paging", {}).get("cursors", {}).get("after")
+        if not despues or not r.get("paging", {}).get("next"):
+            break
+        params["after"] = despues
     filas = []
     for m in medios:
         fila = {k: m.get(k) for k in ("id", "permalink", "timestamp", "media_type", "media_product_type",
