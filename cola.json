@@ -3915,7 +3915,7 @@
       "video": "media/reels/reel-92-venturi.mp4",
       "imagenes": [],
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicando",
       "portada_ms": 3200,
       "comentario": "¿Tú qué habrías dicho: sube o baja? 👇 Si te ha pillado, imagina el examen: practica con exámenes reales de bombero y prueba Bombero Flash 7 días, enlace en la bio 🚒",
       "texto": "💧 Estrechas la manguera… y justo en el estrechamiento, ¿la presión sube o baja?\n\nCasi todo el mundo dice que sube. En el examen de bombero, es al revés:\n➡️ El agua no se comprime: si el hueco es más pequeño, acelera para que pase el mismo caudal (continuidad).\n➡️ Bernoulli: presión + velocidad + altura = constante. Es un sueldo fijo: si gastas más en velocidad, te queda menos para presión.\n➡️ Manguera plana → en el estrecho, la presión BAJA. Es el efecto Venturi.\n\n🧯 Lo usas en cada incendio: el proporcionador de espuma. En su estrechamiento la presión cae tanto que aspira el espumógeno del bidón, sin bomba aparte.\n\n⚠️ La trampa: si el diámetro se reduce a la mitad, la velocidad no se duplica: se multiplica por 4 (la sección va al cuadrado).\n\n📌 Guárdalo y mándaselo a quien oposite contigo.\n\n¿Opositas a bombero en España? Con Bombero Flash practicas con más de 500 exámenes oficiales de bombero. Pruébala 7 días: enlace en la bio.\n\n#bomberos #oposicionesbombero #bombero #oposiciones #hidraulica\n.\n.\n📚 Fuentes: temario de bombero, hidráulica (continuidad, Bernoulli y efecto Venturi; proporcionadores de espuma). Ha caído en Almería Poniente y Almería Levante (2025), Córdoba (2023) y Marbella (2026).",
@@ -3923,7 +3923,8 @@
       "encuesta": [
         "Sube",
         "Baja"
-      ]
+      ],
+      "publicando_desde": "2026-12-17T20:01+01:00"
     },
     {
       "id": "reel_93_cojin",
