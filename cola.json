@@ -2723,8 +2723,11 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
-      "nota": "Pregunta del día 18/20 (reto N2/EPI/espuma), pregunta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55."
+      "estado": "publicado",
+      "nota": "Pregunta del día 18/20 (reto N2/EPI/espuma), pregunta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55.",
+      "instagram_id": "17965145313272712",
+      "enlace": "https://www.instagram.com/stories/bombero_flash/4053456121213319797",
+      "publicado_en": "2026-12-16T15:00+01:00"
     },
     {
       "id": "historia_preg18_respuesta",
@@ -2735,9 +2738,12 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "nota": "Pregunta del día 18/20 (reto N2/EPI/espuma), respuesta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55. 01-12: sale 1 min después de su pregunta (pedido del dueño).",
-      "tras": "historia_preg18_pregunta"
+      "tras": "historia_preg18_pregunta",
+      "instagram_id": "18130273600925422",
+      "enlace": "https://www.instagram.com/stories/bombero_flash/4053456739689238087",
+      "publicado_en": "2026-12-16T15:02+01:00"
     },
     {
       "id": "historia_preg19_pregunta",
@@ -3382,16 +3388,19 @@
       "palabra_linkdm": "CHISPA",
       "portada_ms": 2800,
       "texto": "🔥 Examen de bombero: backdraft y explosión de humo… ¿son lo mismo? No. Y en el examen lo saben.\n\n1️⃣ Backdraft: un recinto cerrado sin oxígeno. Los gases son demasiado ricos para arder.\n2️⃣ Lo dispara la entrada de aire: abres la puerta y estalla.\n3️⃣ Explosión de humo: el humo viaja a otro sitio (falso techo, habitación de al lado) y ya está mezclado con aire, dentro de su rango de inflamabilidad.\n4️⃣ Lo dispara una fuente de ignición: basta una chispa para que deflagre.\n\n⚠️ Trampa de examen: backdraft → entra aire. Explosión de humo → chispa. Y puede pasar lejos del fuego, incluso después de ventilar.\n\n📝 Navarra 2023, Palencia 2026 y Castellón 2024: «Deflagración por una fuente de ignición en una mezcla de gases de incendio y aire dentro de su rango de inflamabilidad» → Explosión de humo.\n\n💬 Comenta CHISPA y te mando 7 días gratis de Bombero Flash, con más de 500 exámenes reales.\n\n#bomberos #backdraft #oposicionesbombero #bombero #incendios\n.\n.\n.\n🎥 Vídeos: «Understanding Backdraft and Smoke Explosion» y «Overpressure Fire Events», UL Research Institutes (FSRI). Recortados, con rótulos y voz añadidos.\n📚 Fuentes: Temario de Bombero Flash, tema 3 (backdraft y explosión de humo). Preguntas reales: Navarra 2023, Palencia 2026 y Castellón 2024.",
-      "comentario": "¿Te sabías la diferencia o te la iban a colar? 😏 ¿De qué comunidad opositas?\n⏳ Quedan 16 días: Bombero Flash a 22,95 €/mes. Entra en diciembre y en enero no te subimos (para los nuevos pasa a 29,95 €). Pruébala 7 días gratis, enlace en la bio 🚒",
+      "comentario": "¿Te sabías la diferencia o te la iban a colar? 😏 ¿De qué comunidad opositas?",
       "tipo": "reel",
       "imagenes": [],
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "nota": "Serie vídeos reales de fenómenos del fuego. Programado al terminar por la regla del dueño del 05-12. Vídeos FSRI (el dueño tiene licencia, 28-11).",
       "encuesta": [
         "Son lo mismo",
         "Son distintos"
-      ]
+      ],
+      "instagram_id": "18124889071760896",
+      "enlace": "https://www.instagram.com/reel/DhBQI1Jv3_4/",
+      "publicado_en": "2026-12-16T19:31+01:00"
     },
     {
       "id": "reel_77_manta_coche_real",
@@ -3884,11 +3893,14 @@
       "video": "media/reels/reel-90-instalaciones.mp4",
       "imagenes": [],
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "portada_ms": 6500,
-      "comentario": "¿Cuál de las 7 confundías tú: columna seca, BIE o hidrante? 🤔\n⏳ Quedan 16 días: Bombero Flash a 22,95 €/mes. Entra en diciembre y en enero no te subimos (para los nuevos pasa a 29,95 €). Pruébala 7 días gratis, enlace en la bio 🚒",
+      "comentario": "¿Cuál de las 7 confundías tú: columna seca, BIE o hidrante? 🤔 Practica con exámenes reales de bombero: prueba Bombero Flash 7 días, enlace en la bio 🚒",
       "texto": "🏢 Detector, pulsador, extintor, BIE, rociador, columna seca e hidrante: en el examen de bombero los mezcla casi todo el mundo. Parte 1 de 3.\n\nTodos hacen una de cuatro cosas:\n🔵 Detectar: el detector, sin que nadie haga nada.\n🟡 Avisar: el pulsador, lo aprieta una persona.\n🟠 Apagar: extintor y BIE (agua a presión, la usa cualquiera) y el rociador, que detecta y apaga con la misma pieza.\n🔴 Agua para el bombero: la columna seca va vacía (toma de 70 en la calle, salidas de 45 en planta) y el hidrante da mucho caudal y poca presión para llenar la autobomba, no para atacar el fuego.\n\n⚠️ La trampa: decir que el hidrante es para atacar el fuego. Sirve para abastecer.\n👉 Antes de preguntar qué es, pregunta quién la usa: el vecino o el bombero.\n\n¿Y cada cuánto se revisa cada una? En la parte 2: síguenos.\n📌 Guárdalo y mándaselo a quien oposite contigo.\n\n¿Opositas a bombero en España? Con Bombero Flash practicas con más de 500 exámenes oficiales de bombero. Pruébala 7 días: enlace en la bio.\n\n#bomberos #oposicionesbombero #bombero #oposiciones #proteccioncontraincendios\n.\n.\n📚 Fuentes: RD 513/2017 (RIPCI) y su reforma por el RD 164/2025; temario de bombero, tema de instalaciones de protección contra incendios. Ha caído en Almería Poniente (2023 y 2025), Córdoba (2019) y Cádiz (2019).",
-      "nota": "Formato del reel de referencia DgS4b0mPcjY (enki.academy, válvulas, 141k): lista rápida → 4 funciones → cada pieza animada → lección → «parte 2». Pedido del dueño 11-12. CTA prueba 7 días, sin regalo."
+      "nota": "Formato del reel de referencia DgS4b0mPcjY (enki.academy, válvulas, 141k): lista rápida → 4 funciones → cada pieza animada → lección → «parte 2». Pedido del dueño 11-12. CTA prueba 7 días, sin regalo.",
+      "instagram_id": "18115552601240302",
+      "enlace": "https://www.instagram.com/reel/DhBd9AXpj36/",
+      "publicado_en": "2026-12-16T21:32+01:00"
     },
     {
       "id": "reel_92_venturi",
@@ -4066,7 +4078,7 @@
       "imagenes": [
         "media/posts-encuesta/18-post.jpg"
       ],
-      "estado": "pendiente",
+      "estado": "publicado",
       "redes": [
         "instagram"
       ],
@@ -4077,7 +4089,10 @@
         "1",
         "Ninguna 😅"
       ],
-      "nota": "Misma pregunta que historia_preg18_pregunta, con encuesta nativa (dueño 12-12)."
+      "nota": "Misma pregunta que historia_preg18_pregunta, con encuesta nativa (dueño 12-12).",
+      "instagram_id": "18162676507512390",
+      "enlace": "https://www.instagram.com/p/DhAxY2sF2h7/",
+      "publicado_en": "2026-12-16T15:02+01:00"
     },
     {
       "id": "post_encuesta_preg19",
@@ -4272,8 +4287,11 @@
       "texto_tiktok": "1 de cada 4 preguntas del examen de bombero del SEPA fue solo de Asturias 🚒\n\nHemos repasado los dos últimos test (2014 y 2021): 43 de 184 preguntas eran de leyes, planes y geografía asturiana. Eso no viene en el temario de ninguna otra oposición.\n\n➡️ En un test de 80 preguntas, esa parte vale unos 10 puntos\n➡️ Pregunta real en la foto 3 (la solución, en la última)\n➡️ En el Modo Asturias de la app: 37 temas, 8 exámenes reales de Asturias, 275 preguntas de leyes asturianas y simulacro de 80 preguntas\n\n⏳ Precio de diciembre: 22,95 €/mes hasta el 31. El 1 de enero sube a 29,95 €. Prueba Bombero Flash 7 días: enlace en la bio.\n\n📌 Guárdalo y pásaselo a quien se presente en Asturias.\n\n#oposicionesbombero #bomberos #asturias #opositores #bomberoflash\n.\n.\n📚 Fuente: exámenes de Bombero/a Conductor/a del SEPA de 2014 (OEP 2008) y 2021 (OEP 2018-2019), 184 preguntas válidas, clasificadas por Bombero Flash. Bases: BOPA nº 238, 11-12-2026.\n📷 Fotos: SEPA (112asturias.es).",
       "comentario": "¿La sabías sin mirar? 🏔️ Dinos qué sierra pusiste. Si te presentas en Asturias, el Modo Asturias está en la app: pruébala 7 días, enlace en la bio.",
       "ia": false,
-      "estado": "pendiente",
-      "nota": "Empuje Asturias 16-12 (meta 50 alumnos): qué cae en el SEPA + precio de diciembre."
+      "estado": "publicado",
+      "nota": "Empuje Asturias 16-12 (meta 50 alumnos): qué cae en el SEPA + precio de diciembre.",
+      "instagram_id": "18139368326491362",
+      "enlace": "https://www.instagram.com/p/DhAjy0ilwfk/",
+      "publicado_en": "2026-12-16T13:03+01:00"
     },
     {
       "id": "reel_97_asturias_1_de_cada_4",
@@ -4282,12 +4300,15 @@
       "video": "media/reels/reel-97-asturias-cae.mp4",
       "imagenes": [],
       "ia": false,
-      "estado": "pendiente",
+      "estado": "publicado",
       "portada_ms": 2600,
       "comentario": "¿Acertaste la sierra antes de que lo dijera? 👇 Si opositas en Asturias, prueba el Modo Asturias 7 días: enlace en la bio 🚒",
       "texto": "🚒 Examen de bombero en Asturias: 1 de cada 4 preguntas fue solo de Asturias.\n\nEn los dos últimos test del SEPA (2014 y 2021) cayeron 43 preguntas de leyes, planes y geografía asturiana de 184. Por ejemplo: ¿qué sierra está más al este, el Sueve, el Acebo, la Bobia o el Cuera? (El Cuera.)\n\nEn un test de 80 preguntas, esa parte vale unos 10 puntos. Por eso tenemos el Modo Asturias: los 37 temas de tus bases, exámenes reales del SEPA, Gijón y Oviedo, y las leyes asturianas.\n\n⏳ Hasta el 31 de diciembre, 22,95 €/mes. En enero sube a 29,95 €. Pruébalo 7 días: enlace en la bio.\n\n#bomberos #oposicionesbombero #asturias #oposiciones #bombero\n.\n.\n📚 Fuente: exámenes de Bombero/a Conductor/a del SEPA de 2014 (OEP 2008) y 2021 (OEP 2018-2019), 184 preguntas válidas, clasificadas por Bombero Flash. Bases: BOPA nº 238, 11-12-2026.\n📷 Fotos: SEPA (112asturias.es).",
       "titulo_youtube": "Examen de bombero en Asturias: 1 de cada 4 preguntas es solo de Asturias #shorts",
-      "nota": "Reel empuje Asturias 16-12 (meta 50): análisis exámenes SEPA + precio diciembre. Voz Manu Arias."
+      "nota": "Reel empuje Asturias 16-12 (meta 50): análisis exámenes SEPA + precio diciembre. Voz Manu Arias.",
+      "instagram_id": "18120428180608609",
+      "enlace": "https://www.instagram.com/reel/DhBF0R0uwKU/",
+      "publicado_en": "2026-12-16T18:01+01:00"
     },
     {
       "id": "reel_98_oferta_31dic",
@@ -4302,6 +4323,40 @@
       "texto": "⏳ Esto desaparece el 31 de diciembre a las 23:59.\n\nNo es un sorteo. Es el precio de diciembre de Bombero Flash: 22,95 €/mes (menos de 0,80 € al día) por más de 500 exámenes reales de bombero y un modo para tu oposición: Asturias, Madrid y Navarra.\n\nEl 1 de enero sube a 29,95 €. Si empiezas en diciembre, en enero no te subimos.\n\n🚒 Pruébalo 7 días: enlace en la bio.\n\n#bomberos #oposicionesbombero #oposiciones #bombero #asturias",
       "titulo_youtube": "Esto desaparece el 31 de diciembre (oposiciones de bombero) #shorts",
       "nota": "Reel intriga oferta diciembre (pedido 16-12: «aún más llamativo, a rollo oferta, con intriga»). Sin voz (créditos ElevenLabs agotados): texto + ritmo."
+    },
+    {
+      "id": "carrusel_42-alicante-93-plazas",
+      "fecha": "2026-12-17 13:30",
+      "tipo": "carrusel",
+      "imagenes": [
+        "media/carruseles-2026-12-17/alicante-1.jpg",
+        "media/carruseles-2026-12-17/alicante-2.jpg",
+        "media/carruseles-2026-12-17/alicante-3.jpg",
+        "media/carruseles-2026-12-17/alicante-4.jpg",
+        "media/carruseles-2026-12-17/alicante-5.jpg",
+        "media/carruseles-2026-12-17/alicante-6.jpg",
+        "media/carruseles-2026-12-17/alicante-7.jpg"
+      ],
+      "texto": "93 plazas de bombero en Alicante y el plazo acaba el 4 de enero 🚒\n\nHa salido hoy en el BOE: el Consorcio Provincial de Bomberos de Alicante convoca 93 plazas de Bombero/a por turno libre (y 47 por movilidad).\n\n➡️ 10 días hábiles: Navidad y Año Nuevo no cuentan, así que el último día es el lunes 4 de enero\n➡️ Piden carné C + E, Bachiller o Técnico y la tasa de 50 €\n➡️ Test de 50 preguntas en 1 hora: el fallo resta 0,05 y el acierto suma 0,20\n➡️ Marcas mínimas de las 6 físicas en la foto 5\n\nEn la app tienes 8 exámenes reales de Alicante (3 de bombero del propio Consorcio) y 29 de la Comunitat Valenciana. Prueba Bombero Flash 7 días: enlace en la bio.\n\n📌 Guárdalo y pásaselo a quien se presente en Alicante.\n\n#oposicionesbombero #bomberos #alicante #opositores #bomberoflash\n.\n.\n📚 Fuente: BOE-A-2026-26436 (17-12-2026, extracto) y bases del Consorcio Provincial de Bomberos de Alicante (BOP Alicante nº 101, 28-5-2024, con rectificaciones). Plazo: 10 días hábiles desde el 18-12; manda siempre el boletín oficial.\n📷 Foto portada: Carlos Pérez Barbosa.",
+      "texto_tiktok": "93 plazas de bombero en Alicante y el plazo acaba el 4 de enero 🚒\n\nHa salido hoy en el BOE: el Consorcio Provincial de Bomberos de Alicante convoca 93 plazas de Bombero/a por turno libre (y 47 por movilidad).\n\n➡️ 10 días hábiles: Navidad y Año Nuevo no cuentan, así que el último día es el lunes 4 de enero\n➡️ Piden carné C + E, Bachiller o Técnico y la tasa de 50 €\n➡️ Test de 50 preguntas en 1 hora: el fallo resta 0,05 y el acierto suma 0,20\n➡️ Marcas mínimas de las 6 físicas en la foto 5\n\nEn la app tienes 8 exámenes reales de Alicante (3 de bombero del propio Consorcio) y 29 de la Comunitat Valenciana. Prueba Bombero Flash 7 días: enlace en la bio.\n\n📌 Guárdalo y pásaselo a quien se presente en Alicante.\n\n#oposicionesbombero #bomberos #alicante #opositores #bomberoflash\n.\n.\n📚 Fuente: BOE-A-2026-26436 (17-12-2026, extracto) y bases del Consorcio Provincial de Bomberos de Alicante (BOP Alicante nº 101, 28-5-2024, con rectificaciones). Plazo: 10 días hábiles desde el 18-12; manda siempre el boletín oficial.\n📷 Foto portada: Carlos Pérez Barbosa.",
+      "comentario": "¿Te presentas en Alicante? 🚒 Cuéntanos qué física te cuesta más. Los 8 exámenes de Alicante están en la app: pruébala 7 días, enlace en la bio.",
+      "ia": false,
+      "estado": "pendiente",
+      "nota": "Convocatoria Consorcio Alicante 93 plazas (BOE 17-12), datos comprobados en las bases BOP 101/2024."
+    },
+    {
+      "id": "reel_99_alicante_93",
+      "fecha": "2026-12-18 14:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-99-alicante-93.mp4",
+      "imagenes": [],
+      "ia": false,
+      "estado": "pendiente",
+      "portada_ms": 1000,
+      "comentario": "¿Te presentas en Alicante? 👇 Dinos de dónde eres. Los 8 exámenes de Alicante están en la app: pruébala 7 días, enlace en la bio 🚒",
+      "texto": "93 plazas de bombero en Alicante. Plazo: hasta el 4 de enero ⏳\n\nConsorcio Provincial de Bomberos de Alicante, turno libre (y 47 por movilidad). Son 10 días hábiles y las fiestas no cuentan.\n\nRequisitos, test, las 6 físicas con sus marcas y los 55 temas, en el vídeo.\n\n🚒 8 exámenes reales de Alicante en Bombero Flash. Pruébalo 7 días: enlace en la bio.\n\n#oposicionesbombero #bomberos #alicante #oposiciones #bombero\n.\n.\n📚 Fuente: BOE-A-2026-26436 (17-12-2026, extracto) y bases del Consorcio Provincial de Bomberos de Alicante (BOP Alicante nº 101, 28-5-2024, con rectificaciones). Plazo: 10 días hábiles desde el 18-12; manda siempre el boletín oficial.\n📷 Foto portada: Carlos Pérez Barbosa.",
+      "titulo_youtube": "93 plazas de bombero en Alicante: plazo hasta el 4 de enero #shorts",
+      "nota": "Vídeo con las 7 diapositivas del carrusel 42 (sin voz, música propia)."
     },
     {
       "id": "reel_97_cerilla",
