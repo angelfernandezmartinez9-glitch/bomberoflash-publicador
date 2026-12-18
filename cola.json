@@ -2785,9 +2785,11 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "publicando",
+      "estado": "publicado",
       "nota": "Pregunta del día 20/20 (reto taquipnea/Kemler/trunking), pregunta. Pregunta real del banco de la app, respuesta revisada. Estilo letra C v3. Aprobada por el usuario 28-11 12:55.",
-      "publicando_desde": "2026-12-18T15:03+01:00"
+      "instagram_id": "18062636870567379",
+      "enlace": "https://www.instagram.com/stories/bombero_flash/4054906932158236338",
+      "publicado_en": "2026-12-18T15:03+01:00"
     },
     {
       "id": "historia_preg20_respuesta",
