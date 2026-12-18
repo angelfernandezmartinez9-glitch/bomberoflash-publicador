@@ -369,13 +369,6 @@
   "ffb51ca2969d2f955240": "2026-12-08"
  },
  "contador": {
-  "2026-12-14": {
-   "reel_80_ablandado_real": 1,
-   "reel_86_lanza_directo": 3,
-   "reel_87_sueldo": 4,
-   "reel_94_asturias_159": 1,
-   "total": 9
-  },
   "2026-12-15": {
    "reel_86_lanza_directo": 1,
    "reel_87_sueldo": 4,
@@ -391,7 +384,8 @@
    "reel_85_astana_vapor": 1,
    "reel_87_sueldo": 2,
    "total": 3
-  }
+  },
+  "2026-12-18": {}
  },
  "personas": {
   "00ac78a31fc5aaa1014b": "2026-12-05",
