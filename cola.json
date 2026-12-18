@@ -4139,7 +4139,7 @@
       "imagenes": [
         "media/posts-encuesta/20-post.jpg"
       ],
-      "estado": "pendiente",
+      "estado": "publicando",
       "redes": [
         "instagram"
       ],
@@ -4150,7 +4150,8 @@
         "1",
         "Ninguna 😅"
       ],
-      "nota": "Misma pregunta que historia_preg20_pregunta, con encuesta nativa (dueño 12-12)."
+      "nota": "Misma pregunta que historia_preg20_pregunta, con encuesta nativa (dueño 12-12).",
+      "publicando_desde": "2026-12-18T15:04+01:00"
     },
     {
       "id": "historia_asturias_a1-159-plazas",
