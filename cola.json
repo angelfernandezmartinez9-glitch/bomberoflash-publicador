@@ -4540,6 +4540,20 @@
       "estado": "en_revision",
       "nota": "Pendiente del OK del dueño. Poner a mano el sticker Enlace -> bomberoflash.es/oposiciones-bombero",
       "ia": false
+    },
+    {
+      "id": "reel_101_notebooklm_agua_techo",
+      "fecha": "2026-12-19 17:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-101-notebooklm-agua-techo.mp4",
+      "imagenes": [],
+      "ia": true,
+      "estado": "pendiente",
+      "portada_ms": 1000,
+      "comentario": "¿Sabías por qué se apunta al techo y no a las llamas? 👇 Cuéntanos si te lo han preguntado en el examen. Practica con exámenes reales: prueba Bombero Flash 7 días gratis, enlace en la bio 🚒",
+      "texto": "¿Por qué los bomberos echan agua al techo si el fuego está abajo? 🔥💧\n\nPorque arriba se acumulan los gases calientes. Si no se enfrían, la habitación entera puede arder de golpe: el flashover. Y esto cae en el examen de bombero.\n\n📲 Practica con exámenes reales en Bombero Flash: pruébala 7 días gratis, enlace en la bio.\n\n#oposicionesbombero #bomberos #oposiciones #bombero #flashover",
+      "titulo_youtube": "¿Por qué los bomberos echan agua al techo? 🔥 #shorts",
+      "nota": "PRUEBA 19-12: vídeo hecho con NotebookLM (vídeo resumen), con logo y final Bombero Flash añadidos. Comparar vistas, comentarios y pruebas frente a nuestros reels propios."
     }
   ]
 }
