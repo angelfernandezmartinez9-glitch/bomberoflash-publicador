@@ -3923,7 +3923,7 @@
       "ia": false,
       "estado": "publicado",
       "portada_ms": 3200,
-      "comentario": "¿Tú qué habrías dicho: sube o baja? 👇 Si te ha pillado, imagina el examen: practica con exámenes reales de bombero y prueba Bombero Flash 7 días, enlace en la bio 🚒",
+      "comentario": "¿Tú qué habrías dicho: sube o baja? 👇\n⏳ Quedan 15 días: Bombero Flash a 22,95 €/mes. Entra en diciembre y en enero no te subimos (para los nuevos pasa a 29,95 €). Pruébala 7 días gratis, enlace en la bio 🚒",
       "texto": "💧 Estrechas la manguera… y justo en el estrechamiento, ¿la presión sube o baja?\n\nCasi todo el mundo dice que sube. En el examen de bombero, es al revés:\n➡️ El agua no se comprime: si el hueco es más pequeño, acelera para que pase el mismo caudal (continuidad).\n➡️ Bernoulli: presión + velocidad + altura = constante. Es un sueldo fijo: si gastas más en velocidad, te queda menos para presión.\n➡️ Manguera plana → en el estrecho, la presión BAJA. Es el efecto Venturi.\n\n🧯 Lo usas en cada incendio: el proporcionador de espuma. En su estrechamiento la presión cae tanto que aspira el espumógeno del bidón, sin bomba aparte.\n\n⚠️ La trampa: si el diámetro se reduce a la mitad, la velocidad no se duplica: se multiplica por 4 (la sección va al cuadrado).\n\n📌 Guárdalo y mándaselo a quien oposite contigo.\n\n¿Opositas a bombero en España? Con Bombero Flash practicas con más de 500 exámenes oficiales de bombero. Pruébala 7 días: enlace en la bio.\n\n#bomberos #oposicionesbombero #bombero #oposiciones #hidraulica\n.\n.\n📚 Fuentes: temario de bombero, hidráulica (continuidad, Bernoulli y efecto Venturi; proporcionadores de espuma). Ha caído en Almería Poniente y Almería Levante (2025), Córdoba (2023) y Marbella (2026).",
       "nota": "Formato del reel de referencia Df29MetPXLu (engipedia.io, Bernoulli, 158k): pregunta contraintuitiva + fórmula por colores + «sueldo fijo» + prueba visual + error típico. Pedido del dueño 11-12. CTA prueba 7 días.",
       "encuesta": [
@@ -3943,7 +3943,7 @@
       "ia": false,
       "estado": "publicado",
       "portada_ms": 4900,
-      "comentario": "¿Tú habrías dicho «al empezar» o «ya lleno»? 👇 Si te ha pillado, practica con exámenes reales de bombero: prueba Bombero Flash 7 días, enlace en la bio 🚒",
+      "comentario": "¿Tú habrías dicho «al empezar» o «ya lleno»? 👇\n⏳ Quedan 14 días: Bombero Flash a 22,95 €/mes. Entra en diciembre y en enero no te subimos (para los nuevos pasa a 29,95 €). Pruébala 7 días gratis, enlace en la bio 🚒",
       "texto": "🚒 Este cojín de goma no es más gordo que tu dedo… y levanta un camión de 16 toneladas. ¿Cómo?\n\n➡️ F = P × S: fuerza = presión × superficie.\n➡️ Como un tacón de aguja, pero al revés: poca presión repartida en mucha superficie.\n➡️ Cojín de alta de 45 × 45 cm = 2.025 cm². A 8 bar ≈ 8 kg por cm² → 16.200 kg.\n\n⚠️ La trampa: ¿cuándo empuja más, al empezar a hincharlo o ya lleno? Al EMPEZAR. Al hincharse se abomba, la superficie que toca la carga se encoge y la fuerza baja. Por eso se mete lo más pegado posible a la carga.\n⚠️ ¿Dos apilados (solo los de alta)? La altura se suma, la fuerza es la del pequeño. Los de baja presión no se apilan.\n\n📌 Guárdalo y mándaselo a quien oposite contigo.\n\n¿Opositas a bombero en España? Con Bombero Flash practicas con más de 500 exámenes oficiales de bombero. Pruébala 7 días: enlace en la bio.\n\n#bomberos #oposicionesbombero #bombero #oposiciones #rescate\n.\n.\n📚 Fuentes: temario de bombero, herramientas neumáticas (cojines de elevación, UNE-EN 13731) y presión (F = P × S). Preguntas oficiales: Cádiz 2019, Ayto. Murcia 2023, Diputación de Valladolid 2020.\n📷 Fotos (Wikimedia Commons): Magnus Mertens (CC BY-SA 2.0 DE), ŠJů (CC BY-SA 3.0), Grummelbacke (CC BY-SA 4.0), XenonX3 (CC0), Reise Reise (CC BY-SA 4.0).",
       "nota": "Reel COJÍN (estilo manguera v2, fotos reales). Pedido por el dueño 11-12.",
       "instagram_id": "18128643778933959",
@@ -4540,6 +4540,171 @@
       "estado": "en_revision",
       "nota": "Pendiente del OK del dueño. Poner a mano el sticker Enlace -> bomberoflash.es/oposiciones-bombero",
       "ia": false
+    },
+    {
+      "id": "reel_97_cerilla",
+      "fecha": "2026-12-19 20:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-97-cerilla.mp4",
+      "imagenes": [],
+      "ia": false,
+      "estado": "pendiente",
+      "portada_ms": 4200,
+      "comentario": "¿Tú le habrías seguido o habrías corrido? 👇 Y sin mirar: ¿contrafuego o cortafuegos, cuál se hace durante el incendio?\n⏳ Quedan 13 días: Bombero Flash a 22,95 €/mes. Entra en diciembre y en enero no te subimos (para los nuevos pasa a 29,95 €). Pruébala 7 días gratis, enlace en la bio 🚒",
+      "texto": "🔥 Un incendio te persigue cuesta arriba… y tu jefe saca una cerilla. ¿Se ha vuelto loco?\n\n📍 Historia real: Mann Gulch, Montana (EE. UU.), 5 de agosto de 1949. 16 bomberos en una ladera de hierba seca. El fuego salta por delante, les corta el paso y, con viento y pendiente, sube más rápido que ellos.\n➡️ El jefe, Wagner Dodge, quema la hierba que tiene delante y se tumba boca abajo sobre la ceniza. El incendio pasa a su alrededor: ahí ya no queda nada que quemar.\n➡️ Nadie le siguió. De 16, sobrevivieron 3.\n\nHoy eso se llama FUEGO DE ESCAPE. No es un consejo: lo hizo un profesional, en hierba y sin otra salida.\n\n⚠️ La trampa del examen: el CONTRAFUEGO no es un CORTAFUEGOS.\n• Cortafuegos: franja sin vegetación hecha ANTES del incendio.\n• Contrafuego: fuego que se enciende DURANTE el incendio, con el viento en contra, para quemar lo que el frente tiene delante (ataque indirecto, con antorcha de goteo y autorizado por el director de extinción).\n\n📌 Guárdalo y mándaselo a quien oposite contigo: ¿lo habría sabido?\n\n¿Opositas a bombero en España? Con Bombero Flash practicas con más de 500 exámenes oficiales de bombero. Pruébala 7 días: enlace en la bio.\n\n#bomberos #oposicionesbombero #incendiosforestales #bombero #historiasreales\n.\n.\n📚 Fuentes: US Forest Service, incendio de Mann Gulch (1949); temario de bombero, incendios forestales (uso del fuego: quema de ensanche y contrafuego).\n📷 Fotos: US Forest Service (dominio público); Steepcone (CC BY-SA 3.0); David Crawshaw (GFDL); Scott Swanson, USFWS (dominio público); herval (CC BY 2.0), vía Wikimedia Commons.",
+      "titulo_youtube": "Un incendio le perseguía y sacó una cerilla 🔥 #bomberos #oposiciones",
+      "nota": "Reel CERILLA (Mann Gulch 1949, fuego de escape → contrafuego vs cortafuegos). Hecho a partir de la referencia Dg43iHhNk0J (creoque_siii, ~1 M visitas). Pedido por el dueño 14-12."
+    },
+    {
+      "id": "reel_98_fenomenos",
+      "fecha": "2026-12-20 20:00",
+      "video": "media/reels/reel-98-fenomenos.mp4",
+      "portada_ms": 13700,
+      "comentario": "¿Cuántas acertaste: 0/3, 1/3, 2/3 o 3/3? 👇 Sé sincero.\n⏳ Quedan 12 días: Bombero Flash a 22,95 €/mes. Entra en diciembre y en enero no te subimos (para los nuevos pasa a 29,95 €). Pruébala 7 días gratis, enlace en la bio 🚒",
+      "texto": "🔥 ¿Los reconoces en 3 segundos? Backdraft, rollover o flashover.\n\nCae en casi todos los exámenes de bombero y la mayoría los confunde:\n1️⃣ Casa cerrada, el humo «respira» por las rendijas, se abre la puerta → BACKDRAFT (entra aire y explota).\n2️⃣ Lenguas de fuego bajo el techo, solo arden los gases de arriba (≈600 °C) → ROLLOVER. Es el aviso.\n3️⃣ De golpe arde todo el recinto → FLASHOVER (incendio totalmente desarrollado).\n\n⚠️ La trampa: rollover ≠ flashover. En el rollover solo arden los gases del techo; en el flashover, TODO.\n\n👇 Comenta tu número: ¿0/3, 1/3, 2/3 o 3/3?\n📲 Envíaselo a ese compañero que todavía los confunde.\n\nBombero Flash: 501 exámenes oficiales y +34.000 preguntas de test en el móvil.\nPruébala 7 días gratis → enlace en la bio.\n\n#bomberos #oposicionesbombero #flashover #backdraft #rollover #bombero #oposiciones #incendios\n.\n.\n📚 Fuente: desarrollo del incendio en recinto (temario específico, comportamiento del fuego).",
+      "titulo_youtube": "¿Backdraft, rollover o flashover? Tienes 3 segundos 🔥 #bomberos #oposiciones",
+      "nota": "Quiz 3 s (ref @gloveerfire Dg5C0wJhqEf). Final nuevo con capturas reales.",
+      "tipo": "reel",
+      "imagenes": [],
+      "ia": false,
+      "estado": "pendiente"
+    },
+    {
+      "id": "reel_99_mochila",
+      "fecha": "2026-12-21 20:00",
+      "video": "media/reels/reel-99-mochila.mp4",
+      "portada_ms": 2900,
+      "comentario": "Y tú, ¿por qué quieres ser bombero? 👇 Te leemos a todos.\n⏳ Quedan 11 días: Bombero Flash a 22,95 €/mes. Entra en diciembre y en enero no te subimos (para los nuevos pasa a 29,95 €). Pruébala 7 días gratis, enlace en la bio 🚒",
+      "texto": "🎒 Opositor de bombero: esto no viene en el temario.\n\n¿Qué te llevas a casa después de cada servicio? No es el humo del traje. Es lo que viste: un accidente, un niño, alguien a quien no llegaste a tiempo. Cada servicio deja una piedra en una mochila que nadie ve. Y un día, pesa.\n\n📊 En una gran revisión de estudios de 2025, 1 de cada 7 profesionales de emergencias tenía probable estrés postraumático.\n\n💪 Pedir ayuda no es de débiles: es parte del equipo, como el casco.\n✅ Hablar con tu equipo después del servicio\n✅ Descansar\n✅ Pedir apoyo psicológico si lo necesitas\n\n📲 Mándaselo a ese compañero que siempre dice que está bien.\n👇 Y tú, ¿por qué quieres ser bombero? Te leo en los comentarios.\n\nBombero Flash: tu oposición en el móvil, 501 exámenes oficiales y +34.000 preguntas. Pruébala 7 días gratis, enlace en la bio.\n\n#bomberos #oposicionesbombero #saludmental #bombero #emergencias #oposiciones\n.\n.\n📚 Fuente: Arena et al. (2025), Clinical Psychology Review, doi 10.1016/j.cpr.2025.102622.",
+      "titulo_youtube": "Lo que no viene en el temario de bombero 🎒 #bomberos #oposiciones",
+      "nota": "Salud mental (ref @gloveerfire DgtQClKBVdQ). Dato: Arena et al. 2025.",
+      "tipo": "reel",
+      "imagenes": [],
+      "ia": false,
+      "estado": "pendiente"
+    },
+    {
+      "id": "reel_90_presion_bomba",
+      "fecha": "2026-12-17 21:30",
+      "tipo": "reel",
+      "video": "media/reels/reel-90-presion-bomba.mp4",
+      "imagenes": [],
+      "texto": "🔥 Examen de bombero: incendio en un garaje, tres plantas bajo tierra. ¿Le das MÁS presión a la bomba… o MENOS?\n\nCasi todo el mundo dice «más», porque está más lejos. Error.\n🚒 La bomba paga tres cosas: la presión que pide la lanza + las pérdidas de carga (lo que se come la manguera al rozar) + la altura.\n📏 Cada 10 metros de agua ≈ 1 bar. Si la lanza sube 10 m, la bomba paga 1 bar más. Si baja, la gravedad empuja a tu favor y ese bar SE RESTA.\n\n🧮 Ejemplo: lanza a 6 bar, 10 bar de pérdidas y la lanza 30 m por debajo → 6 + 10 − 3 = 13 bar en bomba.\n⚠️ La trampa: sumar la altura (19 bar). Y ojo: las pérdidas nunca se restan, ni bajando.\n\n📝 Ha caído en Almería Poniente 2026, Navarra 2024 y Ferrol 2023.\n\n👇 ¿De qué comunidad opositas? Comenta BOMBA y te mando un test con preguntas reales de examen.\n📲 Mándaselo a quien oposite contigo.\n\nCon Bombero Flash practicas con más de 500 exámenes oficiales de bombero. Pruébala 7 días: enlace en la bio.\n\n#bomberos #oposicionesbombero #bombero #hidraulica #bomberoflash\n.\n.\n📚 Fuentes: temario de bombero (hidráulica: ecuación de la línea, presión en bomba = presión en lanza + pérdidas de carga ± altura geométrica; 10 m.c.a. ≈ 1 bar). Exámenes oficiales: Almería Poniente 2026 (500 l/min a una cota inferior de 30 m, lanza a 6 bar, 100 m.c.a. de pérdidas → 13 bar), Navarra 2024 (PL 7 bar, altura −30 m, pérdidas 8 bar → 12 bar) y Ayto. de Ferrol 2023 (desnivel de 35 m por debajo de la bomba).\n",
+      "ia": false,
+      "estado": "pendiente",
+      "palabra_linkdm": "BOMBA",
+      "portada_ms": 6000,
+      "comentario": "¿Tú le habrías dado más presión o menos? 👇\n⏳ Quedan 15 días: Bombero Flash a 22,95 €/mes. Entra en diciembre y en enero no te subimos (para los nuevos pasa a 29,95 €). Pruébala 7 días gratis, enlace en la bio 🚒",
+      "privado": {
+        "titulo": "🚒 Tu test de examen de bombero",
+        "subtitulo": "Preguntas reales, gratis y sin registrarte.",
+        "boton": "Hacer el test",
+        "url": "https://bomberoflash.es/?visita",
+        "texto": "¡Gracias por comentar! 🚒 Aquí tienes un test con preguntas reales de examen de bombero, gratis y sin registrarte: {url}\n\nSi te gusta, prueba Bombero Flash 7 días con más de 500 exámenes: bomberoflash.es/planes"
+      },
+      "nota": "Reel estilo guía PRESIÓN EN BOMBA (sótano: la altura se resta; ejemplo 6+10−3=13; trampa 19) a partir de la referencia de @academiabomberosneo (DgQfRmXOmMx, 6,4k vistas) que mandó el dueño el 11-12. Programado al terminar por la regla del dueño del 05-12."
+    },
+    {
+      "id": "reel_prueba_techo_1612",
+      "fecha": "2026-12-16 20:30",
+      "tipo": "reel",
+      "video": "media/reels/reel-50-techo.mp4",
+      "imagenes": [],
+      "ia": false,
+      "estado": "pendiente",
+      "prueba": true,
+      "redes": [
+        "instagram"
+      ],
+      "portada_ms": 3200,
+      "comentario": "¿Tú lo sabías o pensabas que se había rendido? 👇\n⏳ Quedan 16 días: Bombero Flash a 22,95 €/mes. Entra en diciembre y en enero no te subimos (para los nuevos pasa a 29,95 €). Pruébala 7 días gratis, enlace en la bio 🚒",
+      "texto": "🚒 Si ves a un bombero que deja de echar agua en pleno incendio… no se ha rendido: está evitando que el techo se le caiga encima.\n\n💧 El agua pesa: 1 litro = 1 kilo. Una lanza a 200 l/min mete 200 kg por minuto en ese piso. En 10 minutos, 2 toneladas.\n🧱 Si no drena, se queda encima del forjado: 1 cm de agua en 1 m² son 10 kg.\n🔥 Mientras, la madera pierde sección y el acero cede entre 350 y 500 °C.\n\n⚠️ Antes de caer, el techo avisa: crujidos y chasquidos, grietas que crecen, yeso que se desprende, puertas que se atascan y agua que no se va. Con una sola señal: se sale, o no se entra.\n\n📝 La trampa del examen: en el incendio de una nave, la zona de colapso es 1,5 veces la altura del edificio (en general, de 1,5 a 2). Ha caído en Segovia 2024, Granada 2025, Cáceres 2025 y A Coruña 2026.\n\n👥 Mándaselo a quien oposite contigo.\n\n⏳ Quedan 16 días: Bombero Flash a 22,95 €/mes. Entra en diciembre y en enero no te subimos (para los nuevos pasa a 29,95 €). Pruébala 7 días gratis, enlace en la bio 🚒\n\n#bomberos #oposicionesbombero #bombero #oposicionesespaña #incendios\n.\n.\n.\n📚 Fuentes: temario de Bombero Flash, tema 20 (Edificación), apartado 7.7 «Señales de colapso» (1 cm de agua en 1 m² = 10 kg; no cargar el forjado de agua), 7.2 (acero: colapso entre unos 350 y 500 °C según la sección) y 7.5 (madera: pierde sección); tema 29 (zona de colapso de 1,5 a 2 veces la altura). Exámenes de Bombero de Diputación de Segovia 2024, Diputación de Granada 2025, Diputación de Cáceres 2025 y Consorcio de A Coruña 2026.",
+      "nota": "Repost de prueba (solo no seguidores) de reel_50_techo, top de visitas. Meta 50 alumnos."
+    },
+    {
+      "id": "reel_prueba_sangre_1612",
+      "fecha": "2026-12-17 22:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-26-sangre.mp4",
+      "imagenes": [],
+      "ia": false,
+      "estado": "pendiente",
+      "prueba": true,
+      "redes": [
+        "instagram"
+      ],
+      "portada_ms": 5000,
+      "comentario": "¿Tú le habrías levantado el brazo? 👇\n⏳ Quedan 15 días: Bombero Flash a 22,95 €/mes. Entra en diciembre y en enero no te subimos (para los nuevos pasa a 29,95 €). Pruébala 7 días gratis, enlace en la bio 🚒",
+      "texto": "🩸 Examen de bombero: a un herido le sale sangre a chorro del brazo. ¿Le levantas el brazo?\n\n⚠️ Ojo, que esta respuesta ha cambiado. Antes se enseñaba «aprieta y eleva el miembro» (así salió en un examen de Málaga). Las últimas guías del ERC, las de 2025, ya no incluyen elevar el miembro y desaconsejan los puntos de presión.\n\n✅ Así se hace:\n1️⃣ Guantes y presión directa, fuerte, con la mano sobre la herida.\n2️⃣ Mete una gasa o un apósito hemostático dentro de la herida y aprieta encima. Novedad 2025: el apósito hemostático ya se recomienda.\n3️⃣ ¿Sangra a chorro de un brazo o una pierna y la presión no basta? Torniquete, lo antes posible.\n📍 De 5 a 7 cm por encima de la herida, nunca sobre una articulación. Aprieta hasta que deje de sangrar (aunque duela) y apunta la hora en el torniquete. No lo sueltes: solo lo retira un sanitario. Si sigue sangrando, un segundo torniquete por encima del primero.\n\nHa caído en Granada, Málaga, Cantabria y Albacete.\n\n⏳ Quedan 15 días: Bombero Flash a 22,95 €/mes. Entra en diciembre y en enero no te subimos (para los nuevos pasa a 29,95 €). Pruébala 7 días gratis, enlace en la bio 🚒\n\n#bomberos #oposicionesbombero #primerosauxilios #oposicionesespaña #bombero\n.\n.\n.\n📚 Fuentes: guías del European Resuscitation Council (ERC) 2025, capítulo de Primeros Auxilios (control de hemorragias que amenazan la vida); exámenes de bombero de Granada (presión directa primero), Málaga, Cantabria (torniquete con hora) y Albacete (no puntos de presión). Temario de Bombero Flash, tema 13 (Primeros auxilios).",
+      "nota": "Repost de prueba (solo no seguidores) de reel_26_sangre, top de visitas. Meta 50 alumnos."
+    },
+    {
+      "id": "reel_prueba_5fuegos_v2_1612",
+      "fecha": "2026-12-18 21:30",
+      "tipo": "reel",
+      "video": "media/reels/reel-16-5fuegos-v2.mp4",
+      "imagenes": [],
+      "ia": false,
+      "estado": "pendiente",
+      "prueba": true,
+      "redes": [
+        "instagram"
+      ],
+      "portada_ms": 7900,
+      "comentario": "¿Cuántos de los 5 acertaste? 👇\n⏳ Quedan 14 días: Bombero Flash a 22,95 €/mes. Entra en diciembre y en enero no te subimos (para los nuevos pasa a 29,95 €). Pruébala 7 días gratis, enlace en la bio 🚒",
+      "texto": "🔥 ¡Examen de bombero! 5 fuegos. ¿Le echas agua o no? Hay trampa de examen.\n1️⃣ Papelera · 2️⃣ Sartén con aceite · 3️⃣ Regleta enchufada · 4️⃣ Virutas de magnesio · 5️⃣ Bidón de gasolina\n\n📍 ¿De qué comunidad opositas?\n\n⏳ Quedan 14 días: Bombero Flash a 22,95 €/mes. Entra en diciembre y en enero no te subimos (para los nuevos pasa a 29,95 €). Pruébala 7 días gratis, enlace en la bio 🚒\n\n#oposicionesbombero #bomberos #opositores #incendios #bomberoflash\n.\n.\n.\n✅ Respuestas:\n1. Papelera: SÍ. Clase A. El agua es el mejor agente, sobre todo pulverizada.\n2. Sartén con aceite: NO. Trampa: el aceite de cocina es clase F, no B. Ni agua, ni polvo, ni CO₂. Tapar o agente de acetato potásico.\n3. Regleta enchufada: a chorro NUNCA. Corta la corriente; CO₂, agentes limpios o polvo. Con tensión, el agua solo pulverizada, a impulsos y a distancia. La clase E no existe en la UNE-EN 2.\n4. Virutas de magnesio: NUNCA agua. Metal = clase D. El agua se descompone en hidrógeno y oxígeno: reacción violenta. Arena seca, grafito o polvo específico.\n5. Bidón de gasolina: NO. Clase B. Es más ligera que el agua, flota y el fuego se extiende. Espuma.\n📚 Fuente: norma UNE-EN 2:1994/A1:2005 (clases de fuego) y agentes extintores del temario de bombero.",
+      "nota": "Repost de prueba (solo no seguidores) de reel_16_5fuegos_v2, top de visitas. Meta 50 alumnos."
+    },
+    {
+      "id": "reel_prueba_electrico_1612",
+      "fecha": "2026-12-19 21:30",
+      "tipo": "reel",
+      "video": "media/reels/reel-23-electrico.mp4",
+      "imagenes": [],
+      "ia": false,
+      "estado": "pendiente",
+      "prueba": true,
+      "redes": [
+        "instagram"
+      ],
+      "portada_ms": 5400,
+      "comentario": "¿Tú los habrías cortado? 👇\n⏳ Quedan 13 días: Bombero Flash a 22,95 €/mes. Entra en diciembre y en enero no te subimos (para los nuevos pasa a 29,95 €). Pruébala 7 días gratis, enlace en la bio 🚒",
+      "texto": "⚡ Examen de bombero: accidente con un coche eléctrico. Ves los cables naranjas. ¿Los cortas?\n\n❌ Nunca. Los cables naranjas son de alta tensión (hasta 750 V). No se cortan ni se tocan.\n⚠️ La trampa: parado y en silencio… pero en el cuadro pone READY. Está en marcha: si se pisa el acelerador, se mueve.\n\n✅ Así se hace:\n1️⃣ Calzar, freno de mano, contacto apagado y la llave a varios metros.\n2️⃣ Desconectar la batería de 12 V y el interruptor de servicio.\n3️⃣ Esperar: los condensadores mantienen la tensión unos minutos (en algún modelo, 10).\n🔥 Si arde la batería: agua abundante y continua (miles de litros) y siempre con ERA por los gases tóxicos. Puede reavivarse horas después.\n\nHa caído en Almería, Córdoba, Huesca y Burgos.\n\n⏳ Quedan 13 días: Bombero Flash a 22,95 €/mes. Entra en diciembre y en enero no te subimos (para los nuevos pasa a 29,95 €). Pruébala 7 días gratis, enlace en la bio 🚒\n\n#bomberos #oposicionesbombero #cocheelectrico #oposicionesespaña #bombero\n.\n.\n.\n📚 Fuentes: exámenes de bombero de Almería (no cortar el cable naranja), Córdoba (cableado naranja), Huesca (indicador READY) y Burgos (batería auxiliar de 12 V). Temario de Bombero Flash, tema 16 (incendios de vehículos) y tema 22 (rescate en accidentes de tráfico).",
+      "nota": "Repost de prueba (solo no seguidores) de reel_23_electrico, top de visitas. Meta 50 alumnos."
+    },
+    {
+      "id": "reel_prueba_gas_1612",
+      "fecha": "2026-12-20 21:30",
+      "tipo": "reel",
+      "video": "media/reels/reel-22-gas.mp4",
+      "imagenes": [],
+      "ia": false,
+      "estado": "pendiente",
+      "prueba": true,
+      "redes": [
+        "instagram"
+      ],
+      "portada_ms": 4300,
+      "comentario": "¿Ventana de arriba o de abajo? 👇\n⏳ Quedan 12 días: Bombero Flash a 22,95 €/mes. Entra en diciembre y en enero no te subimos (para los nuevos pasa a 29,95 €). Pruébala 7 días gratis, enlace en la bio 🚒",
+      "texto": "💨 Examen de bombero: huele a gas en un piso. ¿Abres la ventana de arriba o la de abajo? Si fallas, la lías.\n\n👉 Depende del gas:\n🟢 Gas natural (metano): densidad 0,55. Pesa casi la mitad que el aire, sube al techo → ventilas por arriba.\n🟠 Butano: densidad 2. Pesa el doble, baja al suelo y se mete en sótanos y alcantarillas. El propano (1,52), igual.\n🧮 Truco: masa molecular ÷ 29. Si sale más de 1, baja.\n\n⚠️ La trampa (Sevilla): si al entrar las luces están encendidas, NO las apagues. Ni enciendas ninguna: un interruptor hace chispa.\n💥 Solo explota dentro de su rango: metano del 5 al 15 %, butano desde el 1,8 %.\n📟 El explosímetro no mide gas: mide el % del límite inferior (LII). 100 % = ya puede explotar. Zona segura: por debajo del 10 %.\n👃 El gas no huele: le añaden un odorizante (mercaptano).\n\nHa caído en Jaén, Sevilla, Granada y Burgos.\n\n⏳ Quedan 12 días: Bombero Flash a 22,95 €/mes. Entra en diciembre y en enero no te subimos (para los nuevos pasa a 29,95 €). Pruébala 7 días gratis, enlace en la bio 🚒\n\n#bomberos #oposicionesbombero #fugadegas #oposicionesespaña #bombero\n.\n.\n.\n📚 Fuentes: exámenes de bombero de Jaén (el gas natural va a zonas elevadas), Sevilla (no apagar las luces), Granada (rango de inflamabilidad), Burgos (odorizante) y León (metano 5-15 %). Temario de Bombero Flash, tema 2 (Química): densidades relativas, rangos de inflamabilidad y explosímetro.",
+      "nota": "Repost de prueba (solo no seguidores) de reel_22_gas, top de visitas. Meta 50 alumnos."
+    },
+    {
+      "id": "reel_prueba_chimenea_1612",
+      "fecha": "2026-12-21 21:30",
+      "tipo": "reel",
+      "video": "media/reels/reel-36-chimenea.mp4",
+      "imagenes": [],
+      "ia": false,
+      "estado": "pendiente",
+      "prueba": true,
+      "redes": [
+        "instagram"
+      ],
+      "portada_ms": 6500,
+      "comentario": "¿Agua desde el tejado o cortar el aire? 👇\n⏳ Quedan 11 días: Bombero Flash a 22,95 €/mes. Entra en diciembre y en enero no te subimos (para los nuevos pasa a 29,95 €). Pruébala 7 días gratis, enlace en la bio 🚒",
+      "texto": "🔥 Examen de bombero: arde el conducto de una chimenea y salen llamas por arriba. ¿Le echas agua desde el tejado o le cortas el aire?\n\n⚠️ Casi todo el mundo sube y echa agua a chorro por arriba. Error: lo que arde es el hollín y la creosota pegados al conducto, y mucha agua desde arriba provoca un choque térmico que puede agrietarlo y abrir paso al fuego hacia los forjados, las vigas y el tejado.\n\n✅ Así se hace:\n1️⃣ Corta el aire: cierra el hogar, las puertas de la estufa y el registro o tiro, para sofocarlo.\n2️⃣ Retira las brasas y echa poca agua pulverizada (o polvo) en la base, para que el vapor suba por el conducto.\n3️⃣ Revisa con cámara térmica los forjados, las vigas de madera y el bajo cubierta que atraviesa el conducto. Después, limpia el conducto.\n\n🧪 La creosota es un producto oscuro, pegajoso y alquitranado que se forma al condensarse en el conducto frío los gases de la leña. Es muy inflamable.\n\n⏳ Quedan 11 días: Bombero Flash a 22,95 €/mes. Entra en diciembre y en enero no te subimos (para los nuevos pasa a 29,95 €). Pruébala 7 días gratis, enlace en la bio 🚒\n\n#bomberos #oposicionesbombero #incendiodechimenea #oposicionesespaña #bombero\n.\n.\n.\n📚 Fuentes: Temario de Bombero Flash, tema 16 (Incendios de interior), apartado 8.5 «Chimeneas».",
+      "nota": "Repost de prueba (solo no seguidores) de reel_36_chimenea, top de visitas. Meta 50 alumnos."
     }
   ]
 }
