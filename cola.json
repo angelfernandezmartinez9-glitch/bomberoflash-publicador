@@ -4247,8 +4247,9 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
-      "nota": "Cuenta atrás precio diciembre. OK del dueño 16-12 (6 días clave)."
+      "estado": "publicando",
+      "nota": "Cuenta atrás precio diciembre. OK del dueño 16-12 (6 días clave).",
+      "publicando_desde": "2026-12-21T22:31+01:00"
     },
     {
       "id": "historia_cuenta_atras_25",
