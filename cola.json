@@ -4672,12 +4672,13 @@
       "video": "media/reels/reel-104-notebooklm-panel-naranja.mp4",
       "imagenes": [],
       "ia": true,
-      "estado": "pendiente",
+      "estado": "publicando",
       "portada_ms": 1500,
       "texto": "Un camión volcado con un panel naranja: 33 arriba, 1203 abajo. ¿Qué lleva? 🚛 En el examen de bombero tienes que saberlo en dos segundos.\n\nArriba, el número de peligro. Abajo, el número ONU. La X prohíbe el agua.\n\n📲 Practica con exámenes reales en Bombero Flash: pruébala 7 días gratis, enlace en la bio.\n\n#oposicionesbombero #bomberos #oposiciones #bombero #mercanciaspeligrosas",
       "comentario": "¿Lo has sacado antes del final? 👇 Practica con exámenes reales: prueba Bombero Flash 7 días gratis, enlace en la bio 🚒",
       "titulo_youtube": "Panel naranja ADR: 33 / 1203, ¿qué lleva? 🚛 Examen de bombero",
-      "nota": "Serie NotebookLM 21-12 (corto 9:16, subtítulos de NotebookLM, estilo pizarra). Comparar vistas por estilo."
+      "nota": "Serie NotebookLM 21-12 (corto 9:16, subtítulos de NotebookLM, estilo pizarra). Comparar vistas por estilo.",
+      "publicando_desde": "2026-12-21T19:03+01:00"
     },
     {
       "id": "reel_105_notebooklm_coche_electrico",
