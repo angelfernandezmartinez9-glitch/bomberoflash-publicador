@@ -4994,63 +4994,59 @@
       "comentario": "¿Cuál es tu nudo de confianza? 👇 Practica con exámenes reales: prueba Bombero Flash 7 días, enlace en la bio 🚒",
       "titulo_youtube": "¿Sabías que un nudo le quita media fuerza a la cuerda? 🪢",
       "nota": "22-12 gancho «¿Sabías que…?». Sin «Comenta».",
-<<<<<<< HEAD
-      "publicando_desde": "2026-12-22T20:16+01:00"
+      "instagram_id": "18662013913041866",
+      "enlace": "https://www.instagram.com/reel/DhQyKQzR8_G/",
+      "publicado_en": "2026-12-22T20:17+01:00"
     },
     {
       "id": "historia_muneco_temario_1",
-      "fecha": "2026-12-22 14:00",
+      "fecha": "2026-12-23 14:30",
       "tipo": "historia",
       "imagenes": [
         "media/historias-2026-12-22/temario-1.jpg"
       ],
       "texto": "",
-      "estado": "en_revision"
+      "estado": "pendiente"
     },
     {
       "id": "historia_muneco_temario_2",
-      "fecha": "2026-12-22 14:01",
+      "fecha": "2026-12-23 14:31",
       "tipo": "historia",
       "imagenes": [
         "media/historias-2026-12-22/temario-2.jpg"
       ],
       "texto": "",
-      "estado": "en_revision"
+      "estado": "pendiente"
     },
     {
       "id": "historia_muneco_temario_3",
-      "fecha": "2026-12-22 14:02",
+      "fecha": "2026-12-23 14:32",
       "tipo": "historia",
       "imagenes": [
         "media/historias-2026-12-22/temario-3.jpg"
       ],
       "texto": "",
-      "estado": "en_revision"
+      "estado": "pendiente"
     },
     {
       "id": "historia_muneco_temario_4",
-      "fecha": "2026-12-22 14:03",
+      "fecha": "2026-12-23 14:33",
       "tipo": "historia",
       "imagenes": [
         "media/historias-2026-12-22/temario-4.jpg"
       ],
       "texto": "",
-      "estado": "en_revision"
+      "estado": "pendiente"
     },
     {
       "id": "historia_muneco_temario_5",
-      "fecha": "2026-12-22 14:04",
+      "fecha": "2026-12-23 14:34",
       "tipo": "historia",
       "imagenes": [
         "media/historias-2026-12-22/temario-5.jpg"
       ],
       "texto": "",
-      "estado": "en_revision"
-=======
-      "instagram_id": "18662013913041866",
-      "enlace": "https://www.instagram.com/reel/DhQyKQzR8_G/",
-      "publicado_en": "2026-12-22T20:17+01:00"
->>>>>>> origin/main
+      "estado": "pendiente"
     }
   ]
 }
