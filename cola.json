@@ -5211,6 +5211,70 @@
       "comentario": "¿Agotamiento por calor, choque térmico o golpe de calor? 👇 Practica con exámenes reales: prueba Bombero Flash 7 días, enlace en la bio 🚒",
       "titulo_youtube": "Se desploma por el calor: ¿le tapas o le desnudas? 🥵",
       "nota": "23-12 receta auditoría (dilema + escena), tema 13 golpe de calor."
+    },
+    {
+      "id": "historia_temario_urbano_1",
+      "fecha": "2026-12-23 15:11",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-2026-12-23/temario-1-urbano.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "pendiente",
+      "nota": "23-12: se vuelven a subir las 5 historias del temario porque la 1/5 llevaba un bombero forestal (el dueño no quiere forestales). 1/5 con bombero urbano (Pexels 19487945); 2-5 iguales."
+    },
+    {
+      "id": "historia_temario_urbano_2",
+      "fecha": "2026-12-23 15:12",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-2026-12-22/temario-2.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "pendiente",
+      "nota": "23-12: se vuelven a subir las 5 historias del temario porque la 1/5 llevaba un bombero forestal (el dueño no quiere forestales). 1/5 con bombero urbano (Pexels 19487945); 2-5 iguales.",
+      "tras": "historia_temario_urbano_1"
+    },
+    {
+      "id": "historia_temario_urbano_3",
+      "fecha": "2026-12-23 15:13",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-2026-12-22/temario-3.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "pendiente",
+      "nota": "23-12: se vuelven a subir las 5 historias del temario porque la 1/5 llevaba un bombero forestal (el dueño no quiere forestales). 1/5 con bombero urbano (Pexels 19487945); 2-5 iguales.",
+      "tras": "historia_temario_urbano_2"
+    },
+    {
+      "id": "historia_temario_urbano_4",
+      "fecha": "2026-12-23 15:14",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-2026-12-22/temario-4.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "pendiente",
+      "nota": "23-12: se vuelven a subir las 5 historias del temario porque la 1/5 llevaba un bombero forestal (el dueño no quiere forestales). 1/5 con bombero urbano (Pexels 19487945); 2-5 iguales.",
+      "tras": "historia_temario_urbano_3"
+    },
+    {
+      "id": "historia_temario_urbano_5",
+      "fecha": "2026-12-23 15:15",
+      "tipo": "historia",
+      "imagenes": [
+        "media/historias-2026-12-22/temario-5.jpg"
+      ],
+      "texto": "",
+      "ia": false,
+      "estado": "pendiente",
+      "nota": "23-12: se vuelven a subir las 5 historias del temario porque la 1/5 llevaba un bombero forestal (el dueño no quiere forestales). 1/5 con bombero urbano (Pexels 19487945); 2-5 iguales.",
+      "tras": "historia_temario_urbano_4"
     }
   ]
 }
