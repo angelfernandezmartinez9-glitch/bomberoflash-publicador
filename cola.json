@@ -5221,8 +5221,9 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
-      "nota": "23-12: se vuelven a subir las 5 historias del temario porque la 1/5 llevaba un bombero forestal (el dueño no quiere forestales). 1/5 con bombero urbano (Pexels 19487945); 2-5 iguales."
+      "estado": "publicando",
+      "nota": "23-12: se vuelven a subir las 5 historias del temario porque la 1/5 llevaba un bombero forestal (el dueño no quiere forestales). 1/5 con bombero urbano (Pexels 19487945); 2-5 iguales.",
+      "publicando_desde": "2026-12-23T15:13+01:00"
     },
     {
       "id": "historia_temario_urbano_2",
