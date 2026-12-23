@@ -5075,12 +5075,18 @@
       "tipo": "reel",
       "video": "media/reels/reel-122-contrafuego.mp4",
       "imagenes": [],
-      "estado": "pendiente",
+      "estado": "en_revision",
       "portada_ms": 2500,
       "texto": "Si ves a un bombero prendiendo fuego al monte en pleno incendio… no está fallando. 🔥\n\nHay 3 formas de atacar un incendio forestal según lo cerca que estés: 1️⃣ directo (en el borde, solo si la llama mide menos de 2,5 m), 2️⃣ paralelo (franja limpia cerca del borde) y 3️⃣ indirecto, desde una línea de control. Ahí entra el contrafuego: el incendio aspira aire, se traga ese fuego y, cuando chocan, ya no queda nada que quemar.\n\n¿Qué letra pusiste? 👇 Pregunta real de Burgos 2017. También ha caído en Granada 2024, Salamanca 2025 y Badajoz 2017.\n\n📲 Practica con más de 500 exámenes reales en Bombero Flash: pruébala 7 días gratis, enlace en la bio.\n\n#oposicionesbombero #bomberos #bombero #incendioforestal #contrafuego",
       "comentario": "¿Qué letra pusiste: A, B, C o D? 👇 Practica con exámenes reales: prueba Bombero Flash 7 días, enlace en la bio 🚒",
       "titulo_youtube": "Si ves a un bombero quemando el monte… no está fallando 🔥 Examen de bombero",
-      "nota": "23-12 v3 estilo 5 ataques (círculos + pregunta con cuenta atrás), sustituye a la v1 de fotos que el dueño rechazó."
+      "nota": "23-12 v3 estilo 5 ataques (círculos + pregunta con cuenta atrás), sustituye a la v1 de fotos que el dueño rechazó. PAUSADO 23-12 15:15 por prudencia (el dueño no quiere forestales): no publicar hasta que lo aclare.",
+      "tiktok": {
+        "estado": "en_revision"
+      },
+      "youtube": {
+        "estado": "en_revision"
+      }
     },
     {
       "id": "reel_123_gas",
