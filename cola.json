@@ -5275,6 +5275,32 @@
       "estado": "pendiente",
       "nota": "23-12: se vuelven a subir las 5 historias del temario porque la 1/5 llevaba un bombero forestal (el dueño no quiere forestales). 1/5 con bombero urbano (Pexels 19487945); 2-5 iguales.",
       "tras": "historia_temario_urbano_4"
+    },
+    {
+      "id": "reel_133_dea",
+      "fecha": "2026-12-31 14:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-133-dea.mp4",
+      "imagenes": [],
+      "estado": "pendiente",
+      "portada_ms": 7400,
+      "texto": "Estás haciendo la RCP, llega el desfibrilador y dice «descarga administrada». ¿Paras a ver si respira… o sigues? ⚡\n\nSIGUES, sin mirar nada. Aunque la descarga funcione, el corazón tarda en volver a bombear bien y cada segundo sin compresiones cuenta.\n\n1️⃣ Antes de la descarga: ¡fuera todos!, que nadie le toque. 2️⃣ Pulsa el botón. 3️⃣ Vuelve a las compresiones al instante: 30:2 durante 2 minutos, hasta que el DEA vuelva a analizar.\n\nPregunta de examen: tras la descarga en un adulto, ¿30:2 un minuto, 15:2 dos minutos o 30:2 dos minutos? 👇 Ha caído en Cádiz 2022 y Santander 2026.\n\n📲 Practica con más de 500 exámenes reales en Bombero Flash: pruébala 7 días gratis, enlace en la bio.\n\n#oposicionesbombero #bomberos #primerosauxilios #rcp #oposiciones",
+      "comentario": "¿30:2 un minuto, 15:2 dos minutos o 30:2 dos minutos? 👇 Practica con exámenes reales: prueba Bombero Flash 7 días, enlace en la bio 🚒",
+      "titulo_youtube": "El DEA dice «descarga administrada»: ¿paras o sigues? ⚡",
+      "nota": "23-12 receta auditoría (dilema + escena), tema 13 RCP/DEA, ERC 2025."
+    },
+    {
+      "id": "reel_134_ictus",
+      "fecha": "2026-12-31 21:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-134-ictus.mp4",
+      "imagenes": [],
+      "estado": "pendiente",
+      "portada_ms": 8600,
+      "texto": "En plena comida, tu abuelo empieza a hablar raro y se le tuerce la boca. La abuela: «échate un rato, que se te pasa». ¿Le dejas descansar… o llamas al 112? 🧠\n\nAl 112, YA. Puede ser un ictus, y en el ictus el tiempo es cerebro.\n\nMétodo FAST: 😁 Cara, que sonría y mira si se tuerce. 🙌 Brazo, que levante los dos: si uno cae, mal. 🗣️ Habla, que repita una frase sencilla. ⏱️ Tiempo, apunta la hora y llama. Basta un solo signo. Y nada de comer ni de beber.\n\nPregunta de examen: según el ERC, ¿qué método sirve para reconocer pronto un ictus? ¿LAST, AVDN o FAST? 👇 Ha caído en A Coruña.\n\n📲 Practica con más de 500 exámenes reales en Bombero Flash: pruébala 7 días gratis, enlace en la bio.\n\n#oposicionesbombero #bomberos #primerosauxilios #ictus #oposiciones",
+      "comentario": "¿LAST, AVDN o FAST? 👇 Practica con exámenes reales: prueba Bombero Flash 7 días, enlace en la bio 🚒",
+      "titulo_youtube": "Tu abuelo habla raro y se le tuerce la boca: ¿descansar o 112? 🧠",
+      "nota": "23-12 receta auditoría (dilema + escena), tema 13 ictus FAST."
     }
   ]
 }
