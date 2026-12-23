@@ -5323,13 +5323,14 @@
       "tipo": "reel",
       "video": "media/reels/reel-135-mosqueton.mp4",
       "imagenes": [],
-      "estado": "publicando",
+      "estado": "pendiente",
       "portada_ms": 2600,
       "texto": "Este mosquetón se puede romper con un tercio de su fuerza. ¿Sabes por qué? 🔩\n\nLa carga tira de lado, contra el gatillo. Su parte fuerte es el eje mayor, el largo (unos 22 kN). De lado, por el eje menor, aguanta mucho menos. Y con el gatillo abierto, cae a un tercio.\n\n✅ Carga a lo largo del eje mayor. ✅ Gatillo cerrado y seguro enroscado. ✅ Seguro hacia abajo, para que el roce no lo abra.\n\nPregunta de examen (Cádiz 2017): la parte más resistente de un mosquetón es… el eje mayor.\n\n¿Y tú cómo lo pones: con el seguro arriba o abajo? 👇\n\n📲 Practica con más de 500 exámenes reales en Bombero Flash: pruébala 7 días gratis, enlace en la bio.\n\n📷 Foto: Vías Ferratas Andalucía\n\n#oposicionesbombero #bomberos #rescate #bombero #oposiciones",
       "comentario": "¿Seguro arriba o abajo? 👇 Y si opositas, prueba Bombero Flash 7 días gratis: enlace en la bio 🚒",
       "titulo_youtube": "Este mosquetón se puede romper: ¿seguro arriba o abajo? 🔩",
       "nota": "23-12 formato del reel del grillete de @prlenclaro que pasó el dueño (176k visitas): pieza que falla + cómo ponerla + pregunta A/B. Tema 9 rescate en altura.",
-      "publicando_desde": "2026-12-23T19:48+01:00"
+      "intentos": 1,
+      "error": "Instagram respondió 400: API access blocked."
     }
   ]
 }
