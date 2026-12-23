@@ -3,8 +3,8 @@ name: Estadísticas de reels (solo lectura)
 on:
   workflow_dispatch:
   push:
-    branches: [claude/project-thread-r6xzf9]
-    paths: [herramientas/estadisticas_reels.py, .github/workflows/estadisticas.yml]
+    branches: [claude/project-thread-r6xzf9, claude/project-thread-yogvfv]
+    paths: [herramientas/estadisticas_reels.py, herramientas/comentarios_reels.py, .github/workflows/estadisticas.yml]
 
 permissions:
   contents: read
@@ -22,8 +22,12 @@ jobs:
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
-        run: python herramientas/estadisticas_reels.py estadisticas.json
+        run: |
+          python herramientas/estadisticas_reels.py estadisticas.json
+          python herramientas/comentarios_reels.py comentarios.json
       - uses: actions/upload-artifact@v4
         with:
           name: estadisticas
-          path: estadisticas.json
+          path: |
+            estadisticas.json
+            comentarios.json
