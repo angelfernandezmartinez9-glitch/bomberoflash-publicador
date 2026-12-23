@@ -5051,7 +5051,8 @@
         "media/historias-2026-12-22/temario-4.jpg"
       ],
       "texto": "",
-      "estado": "pendiente"
+      "estado": "publicando",
+      "publicando_desde": "2026-12-23T14:34+01:00"
     },
     {
       "id": "historia_muneco_temario_5",
