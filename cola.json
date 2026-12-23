@@ -5053,6 +5053,58 @@
       ],
       "texto": "",
       "estado": "pendiente"
+    },
+    {
+      "id": "reel_122_contrafuego",
+      "fecha": "2026-12-23 15:30",
+      "tipo": "reel",
+      "video": "media/reels/reel-122-contrafuego.mp4",
+      "imagenes": [],
+      "estado": "pendiente",
+      "portada_ms": 2500,
+      "texto": "Si ves a un bombero prendiendo fuego al monte en pleno incendio… no está fallando. 🔥\n\nHay 3 formas de atacar un incendio forestal según lo cerca que estés: 1️⃣ directo (en el borde, solo si la llama mide menos de 2,5 m), 2️⃣ paralelo (franja limpia cerca del borde) y 3️⃣ indirecto, desde una línea de control. Ahí entra el contrafuego: el incendio aspira aire, se traga ese fuego y, cuando chocan, ya no queda nada que quemar.\n\n¿Qué letra pusiste? 👇 Pregunta real de Burgos 2017. También ha caído en Granada 2024, Salamanca 2025 y Badajoz 2017.\n\n📲 Practica con más de 500 exámenes reales en Bombero Flash: pruébala 7 días gratis, enlace en la bio.\n\n#oposicionesbombero #bomberos #bombero #incendioforestal #contrafuego",
+      "comentario": "¿Qué letra pusiste: A, B, C o D? 👇 Practica con exámenes reales: prueba Bombero Flash 7 días, enlace en la bio 🚒",
+      "titulo_youtube": "Si ves a un bombero quemando el monte… no está fallando 🔥 Examen de bombero",
+      "nota": "23-12 v3 estilo 5 ataques (círculos + pregunta con cuenta atrás), sustituye a la v1 de fotos que el dueño rechazó."
+    },
+    {
+      "id": "reel_123_gas",
+      "fecha": "2026-12-24 14:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-123-gas.mp4",
+      "imagenes": [],
+      "estado": "pendiente",
+      "portada_ms": 8500,
+      "texto": "Examen de bombero: entras en un piso que huele a gas y hay una bombona de butano. ¿Dónde mides, arriba o abajo? 🔥\n\nAbajo. El butano pesa el doble que el aire (densidad 2) y se acumula en el suelo, sótanos y alcantarillas; el propano también (1,5). El gas natural pesa casi la mitad (0,6) y sube al techo. Y huele porque le añaden mercaptanos o THT.\n\nHa caído en Huesca 2022, Salamanca 2025, Andújar 2026 y Linares 2023.\n\n📲 Practica con más de 500 exámenes reales en Bombero Flash: pruébala 7 días gratis, enlace en la bio.\n\n#oposicionesbombero #bomberos #bombero #gas #butano",
+      "comentario": "¿Tú habrías medido arriba o abajo? 👇 Practica con exámenes reales: prueba Bombero Flash 7 días, enlace en la bio 🚒",
+      "titulo_youtube": "Huele a gas: ¿mides arriba o abajo? 🔥 Examen de bombero",
+      "nota": "23-12 estilo flashover (escena + dilema con pausa), música v3."
+    },
+    {
+      "id": "reel_124_espuma",
+      "fecha": "2026-12-25 14:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-124-espuma.mp4",
+      "imagenes": [],
+      "estado": "pendiente",
+      "portada_ms": 2000,
+      "texto": "Si ves a un bombero echando la espuma contra una pared en vez de al fuego… no está fallando. 🧯\n\nLas 3 técnicas para echar espuma a un derrame que arde: 1️⃣ rebote (contra una pared o el borde; obligatoria con alcoholes), 2️⃣ rodadura (al suelo, delante del derrame) y 3️⃣ lluvia (hacia arriba; con viento no llega). Nunca chorro directo: salpica, extiende el fuego y hunde la espuma.\n\n¿Qué letra pusiste? 👇 Pregunta real de Úbeda 2017. También en Andújar 2026 y Logroño 2026.\n\n📲 Practica con más de 500 exámenes reales en Bombero Flash: pruébala 7 días gratis, enlace en la bio.\n\n#oposicionesbombero #bomberos #bombero #espuma #oposiciones",
+      "comentario": "¿Qué letra pusiste: A, B, C o D? 👇 Practica con exámenes reales: prueba Bombero Flash 7 días, enlace en la bio 🚒",
+      "titulo_youtube": "Si ves a un bombero echando espuma a la pared… no está fallando 🧯",
+      "nota": "23-12 estilo 5 ataques, música v3."
+    },
+    {
+      "id": "reel_125_era",
+      "fecha": "2026-12-28 14:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-125-era.mp4",
+      "imagenes": [],
+      "estado": "pendiente",
+      "portada_ms": 7200,
+      "texto": "Examen de bombero: estás dentro de un incendio buscando a una víctima… y tu equipo empieza a pitar. ¿Sigues buscando? 🚨\n\nEs la alarma de reserva: salta a 55 ± 5 bar y suena a 90 dB. Con una botella de 6,8 L te quedan 374 litros; a 90 L/min, 4 minutos y 9 segundos. Ese aire es para salir, no para trabajar. Y la trampa: el silbato va en la etapa de ALTA.\n\nHa caído en Toledo 2018, Cádiz 2022, Granada 2022 y Santiago 2024.\n\n📲 Practica con más de 500 exámenes reales en Bombero Flash: pruébala 7 días gratis, enlace en la bio.\n\n#oposicionesbombero #bomberos #bombero #ERA #oposiciones",
+      "comentario": "¿Sigues o sales? 👇 Practica con exámenes reales: prueba Bombero Flash 7 días, enlace en la bio 🚒",
+      "titulo_youtube": "Tu ERA empieza a pitar: ¿sigues buscando? 🚨 Examen de bombero",
+      "nota": "23-12 estilo flashover, música v3. Separado 4 días del reel_109 (ERA autonomía)."
     }
   ]
 }
