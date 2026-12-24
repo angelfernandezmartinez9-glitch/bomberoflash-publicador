@@ -28,6 +28,27 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: python publicador/arreglar_respuestas.py respuestas_arreglo/2026-12-20.json
 
+  leer:
+    if: contains(github.event.head_commit.message, 'leer comentarios')
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Leer y cifrar
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          python publicador/leer_comentarios.py 2026-12-16T00:00:00 /tmp/c.json
+          openssl rand -hex 32 > /tmp/k
+          openssl pkeyutl -encrypt -pubin -inkey respuestas_arreglo/clave_lectura.pem -in /tmp/k | base64 -w0 > /tmp/k.b64
+          gzip -c /tmp/c.json | openssl enc -aes-256-cbc -pbkdf2 -pass file:/tmp/k | base64 -w0 > /tmp/c.b64
+          echo "CLAVE:$(cat /tmp/k.b64)"
+          echo "DATOS:$(cat /tmp/c.b64)"
+
   privado-post-viejo:
     if: contains(github.event.head_commit.message, 'privado')
     runs-on: ubuntu-latest
