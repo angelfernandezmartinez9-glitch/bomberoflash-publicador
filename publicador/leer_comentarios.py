@@ -16,7 +16,9 @@ from responder_comentarios import comentarios  # noqa: E402
 
 def main():
     desde, salida = sys.argv[1], sys.argv[2]
-    cola = json.load(open("cola.json", encoding="utf-8"))
+    import urllib.request
+    url = "https://raw.githubusercontent.com/angelfernandezmartinez9-glitch/bomberoflash-publicador/main/cola.json"
+    cola = json.loads(urllib.request.urlopen(url, timeout=60).read().decode())
     cola = cola["posts"] if isinstance(cola, dict) and "posts" in cola else list(cola.values())[0]
     medios = []
     for p in cola:
