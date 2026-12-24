@@ -4822,7 +4822,7 @@
     },
     {
       "id": "reel_114_notebooklm_boilover",
-      "fecha": "2026-12-26 18:00",
+      "fecha": "2026-12-25 18:00",
       "tipo": "reel",
       "video": "media/reels/reel-114-notebooklm-boilover.mp4",
       "imagenes": [],
@@ -5093,18 +5093,16 @@
     },
     {
       "id": "reel_123_gas",
-      "fecha": "2026-12-23 21:00",
+      "fecha": "2026-12-25 21:00",
       "tipo": "reel",
       "video": "media/reels/reel-123-gas.mp4",
       "imagenes": [],
-      "estado": "error",
+      "estado": "pendiente",
       "portada_ms": 8500,
       "texto": "Examen de bombero: entras en un piso que huele a gas y hay una bombona de butano. ¿Dónde mides, arriba o abajo? 🔥\n\nAbajo. El butano pesa el doble que el aire (densidad 2) y se acumula en el suelo, sótanos y alcantarillas; el propano también (1,5). El gas natural pesa casi la mitad (0,6) y sube al techo. Y huele porque le añaden mercaptanos o THT.\n\nHa caído en Huesca 2022, Salamanca 2025, Andújar 2026 y Linares 2023.\n\n📲 Practica con más de 500 exámenes reales en Bombero Flash: pruébala 7 días gratis, enlace en la bio.\n\n#oposicionesbombero #bomberos #bombero #gas #butano",
       "comentario": "¿Tú habrías medido arriba o abajo? 👇 Practica con exámenes reales: prueba Bombero Flash 7 días, enlace en la bio 🚒",
       "titulo_youtube": "Huele a gas: ¿mides arriba o abajo? 🔥 Examen de bombero",
-      "nota": "23-12 estilo flashover (escena + dilema con pausa), música v3.",
-      "intentos": 3,
-      "error": "Instagram respondió 400: API access blocked."
+      "nota": "23-12 estilo flashover (escena + dilema con pausa), música v3."
     },
     {
       "id": "reel_124_espuma",
@@ -5321,18 +5319,16 @@
     },
     {
       "id": "reel_135_mosqueton",
-      "fecha": "2026-12-23 19:45",
+      "fecha": "2026-12-27 21:00",
       "tipo": "reel",
       "video": "media/reels/reel-135-mosqueton.mp4",
       "imagenes": [],
-      "estado": "error",
+      "estado": "pendiente",
       "portada_ms": 2600,
       "texto": "Este mosquetón se puede romper con un tercio de su fuerza. ¿Sabes por qué? 🔩\n\nLa carga tira de lado, contra el gatillo. Su parte fuerte es el eje mayor, el largo (unos 22 kN). De lado, por el eje menor, aguanta mucho menos. Y con el gatillo abierto, cae a un tercio.\n\n✅ Carga a lo largo del eje mayor. ✅ Gatillo cerrado y seguro enroscado. ✅ Seguro hacia abajo, para que el roce no lo abra.\n\nPregunta de examen (Cádiz 2017): la parte más resistente de un mosquetón es… el eje mayor.\n\n¿Y tú cómo lo pones: con el seguro arriba o abajo? 👇\n\n📲 Practica con más de 500 exámenes reales en Bombero Flash: pruébala 7 días gratis, enlace en la bio.\n\n📷 Foto: Vías Ferratas Andalucía\n\n#oposicionesbombero #bomberos #rescate #bombero #oposiciones",
       "comentario": "¿Seguro arriba o abajo? 👇 Y si opositas, prueba Bombero Flash 7 días gratis: enlace en la bio 🚒",
       "titulo_youtube": "Este mosquetón se puede romper: ¿seguro arriba o abajo? 🔩",
-      "nota": "23-12 formato del reel del grillete de @prlenclaro que pasó el dueño (176k visitas): pieza que falla + cómo ponerla + pregunta A/B. Tema 9 rescate en altura.",
-      "intentos": 3,
-      "error": "Instagram respondió 400: API access blocked."
+      "nota": "23-12 formato del reel del grillete de @prlenclaro que pasó el dueño (176k visitas): pieza que falla + cómo ponerla + pregunta A/B. Tema 9 rescate en altura."
     },
     {
       "id": "carrusel_46-clases-fuego",
@@ -6968,7 +6964,7 @@
     },
     {
       "id": "reel_164_mapas_mentales",
-      "fecha": "2026-12-26 21:30",
+      "fecha": "2026-12-28 21:00",
       "tipo": "reel",
       "video": "media/reels/reel-164-mapas-mentales.mp4",
       "imagenes": [],
@@ -7420,6 +7416,32 @@
       "comentario": "✅ Respuesta: B) Uno a cada lado de la manguera. La pareja no se separa y la manguera, en medio, es la guía para volver a la salida. ¿Qué letra habías puesto?",
       "titulo_youtube": "🔥 Incendio con alguien dentro: ¿entras solo o esperas a tu pareja? | Examen de bombero",
       "nota": "Hilo reels: enero, receta auditoría"
+    },
+    {
+      "id": "reel_199_mapas_grabacion",
+      "fecha": "2026-12-24 21:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-199-mapas-grabacion.mp4",
+      "imagenes": [],
+      "estado": "pendiente",
+      "portada_ms": 43500,
+      "texto": "🗺️ El tema de vehículos entero en una sola pantalla. Así se ve por dentro, grabado con el móvil.\n\n🧠 Oposición de bombero: ¿sabías que más horas no es recordar más? Uno relee el tema cinco veces; otro hace un mapa mental. Una semana después, ¿quién recuerda más?\n\nEL DEL MAPA. Y no lo decimos nosotros:\n1️⃣ Metaanálisis de 142 comparaciones con unos 11.800 estudiantes: aprender con mapas dio un efecto positivo moderado. Estudiar un mapa ya hecho ayuda; hacerlo tú, más.\n2️⃣ Revisión de 55 estudios (5.818 participantes, de primaria a la universidad): con mapas se recordaba más.\n3️⃣ 50 estudiantes de medicina: una semana después, el grupo del mapa mental era el que mejor mantenía lo aprendido.\n\n⚠️ Pero ojo: en un estudio publicado en Science, practicar recordando (preguntarte sin mirar) fijó más que solo hacer mapas. Mapa para entender, preguntas para fijar. Los dos juntos.\n\nEn el vídeo: abres el tema, tocas una rama y se abre. Lo que cae siempre va en amarillo y las trampas de examen en rojo. Con «Ver todo» sale el tema completo y al acabar juegas 10 preguntas. Si eres alumno, lo descargas en PDF. 👇\n\n📲 Practica con más de 500 exámenes reales en Bombero Flash: pruébala 7 días gratis, enlace en la bio.\n\n📚 Estudios:\n· Schroeder, Nesbit, Anguiano y Adesope (2018). Educational Psychology Review.\n· Nesbit y Adesope (2006). Review of Educational Research.\n· Farrand, Hussain y Hennessy (2002). Medical Education.\n· Karpicke y Blunt (2011). Science.\n\n#oposicionesbombero #bomberos #mapasmentales #tecnicasdeestudio #oposiciones",
+      "comentario": "🗺️ Lo que ves es la app grabada con el móvil, tema de vehículos. ¿Qué tema te cuesta más y querrías ver en mapa? Dínoslo 👇",
+      "titulo_youtube": "🧠 Así es un mapa mental de la oposición de bombero por dentro",
+      "nota": "24-12 el dueño pidió el mismo reel con SU grabación de la app dentro (0:37-0:58)."
+    },
+    {
+      "id": "reel_200_mapas_v1",
+      "fecha": "2026-12-26 21:30",
+      "tipo": "reel",
+      "video": "media/reels/reel-200-mapas-mentales-v1.mp4",
+      "imagenes": [],
+      "estado": "pendiente",
+      "portada_ms": 4800,
+      "texto": "🧠 Examen de bombero: ¿estudiar con mapas mentales funciona… o es perder el tiempo?\n\nFUNCIONA. Y no lo decimos nosotros:\n1️⃣ Metaanálisis de 142 comparaciones con unos 11.800 estudiantes: aprender con mapas dio un efecto positivo moderado. Estudiar un mapa ya hecho ayuda; hacerlo tú, más.\n2️⃣ Revisión de 55 estudios (5.818 participantes, de primaria a la universidad): con mapas se recordaba más.\n3️⃣ 50 estudiantes de medicina: una semana después, el grupo del mapa mental era el que mejor mantenía lo aprendido.\n\n⚠️ Pero ojo: en un estudio publicado en Science, practicar recordando (preguntarte sin mirar) fijó más que solo hacer mapas. Mapa para entender, preguntas para fijar. Los dos juntos.\n\nPor eso en Bombero Flash cada tema tiene su mapa mental: lo que cae siempre en amarillo, las trampas de examen en rojo y un juego de 10 preguntas al acabar. Y si eres alumno, lo descargas en PDF. 👇\n\n📲 Practica con más de 500 exámenes reales en Bombero Flash: pruébala 7 días gratis, enlace en la bio.\n\n📚 Estudios:\n· Schroeder, Nesbit, Anguiano y Adesope (2018). Educational Psychology Review.\n· Nesbit y Adesope (2006). Review of Educational Research.\n· Farrand, Hussain y Hennessy (2002). Medical Education.\n· Karpicke y Blunt (2011). Science.\n\n#oposicionesbombero #bomberos #mapasmentales #tecnicasdeestudio #oposiciones",
+      "comentario": "🧠 ¿Tú estudias con mapas, con preguntas o con las dos cosas? La ciencia dice: mapa para entender el tema y preguntas sin mirar para fijarlo. Cuéntanos cómo lo haces 👇",
+      "titulo_youtube": "🧠 ¿Estudiar con mapas mentales funciona? Lo que dicen 4 estudios | Oposiciones bombero",
+      "nota": "Versión original de mapas mentales (gancho «¿funciona o es perder el tiempo?»). El dueño la quiere programada también."
     }
   ]
 }
