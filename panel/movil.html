@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Subir desde el móvil · Bombero Flash</title>
+<!--
+  Para programar a mano desde la app de Instagram cuando la API está bloqueada.
+  Lee cola.json y enseña los reels, carruseles e historias «pendiente». No escribe nada:
+  la marca «Ya programado» se guarda solo en el teléfono. Lo programado a mano hay que
+  pasarlo a «programado_instagram» en cola.json para que el publicador no lo repita.
+-->
+<style>
+:root{--bg:#f5f3ee;--card:#fffefb;--ink:#1b1c1e;--muted:#6c6f73;--line:#e4e0d7;--chip:#ece9e1;--accent:#2e5b4e;--on:#fff;--ok:#2e6b45}
+@media (prefers-color-scheme:dark){:root{--bg:#151618;--card:#1d1f22;--ink:#ecebe7;--muted:#a2a3a5;--line:#2c2f33;--chip:#25282c;--accent:#7fb3a2;--on:#10201b;--ok:#7cc497}}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:640px;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;padding:calc(18px + env(safe-area-inset-top)) 16px calc(40px + env(safe-area-inset-bottom))}
+h1{font-size:24px;letter-spacing:-.02em;margin:0 0 8px}
+h2{font-size:19px;margin:30px 0 8px;text-transform:capitalize}
+details{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:12px 14px;margin:14px 0}
+summary{font-weight:650;cursor:pointer}
+ol{margin:10px 0 2px;padding-left:22px}li{margin:5px 0}
+.c{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;margin:10px 0}
+.h{display:flex;gap:12px}
+.m{flex:none;width:84px;height:120px;border-radius:10px;object-fit:cover;background:var(--chip)}
+.t{min-width:0;flex:1}
+.t b{display:block;font-size:20px;font-variant-numeric:tabular-nums}
+.t span{color:var(--muted);font-size:14px}
+.t p{margin:4px 0 0;font-size:14.5px;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.b{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+button{font:inherit;font-size:15px;font-weight:600;min-height:46px;border-radius:12px;border:1px solid var(--line);background:var(--chip);color:var(--ink);padding:8px;touch-action:manipulation}
+button.p{background:var(--accent);border-color:var(--accent);color:var(--on)}
+button.w{grid-column:1/-1;background:none}
+button:disabled{opacity:.6}
+.n{font-size:14px;color:var(--muted);margin:10px 0 0}
+.done .h,.done .g,.done .n{display:none}
+.done .r{display:block}.r{display:none;color:var(--ok);font-weight:600}
+.done .b{margin-top:8px}
+</style>
+</head>
+<body>
+<h1>Subir a Instagram desde el móvil</h1>
+<details>
+<summary>Cómo se programa en la app</summary>
+<ol>
+<li>Aquí: <b>Preparar</b> y luego <b>Guardar</b>. Elige guardar en Fotos.</li>
+<li>Aquí: <b>Copiar texto</b>.</li>
+<li>En Instagram: botón +, elige el vídeo o las fotos y pega el texto.</li>
+<li>Al final, en «Más opciones», activa <b>Programar</b> y pon el día y la hora que sale aquí.</li>
+<li>Vuelve y toca <b>Ya programado</b>.</li>
+</ol>
+</details>
+<main id="l">Cargando…</main>
+<script>
+const $=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const TIPO={reel:"Reel",carrusel:"Carrusel",imagen:"Foto",historia:"Historia"};
+const leer=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
+const poner=(k,v)=>{try{v?localStorage.setItem(k,"1"):localStorage.removeItem(k)}catch(e){}};
+const seg=ms=>(ms/1000).toLocaleString("es-ES",{maximumFractionDigits:1});
+async function copiar(b,t){
+  let ok=false;
+  try{await navigator.clipboard.writeText(t);ok=true}catch(e){
+    const a=$("textarea");a.value=t;document.body.append(a);a.select();ok=document.execCommand("copy");a.remove()}
+  const o=b.textContent;b.textContent=ok?"Copiado":"No se pudo copiar";setTimeout(()=>b.textContent=o,1600);
+}
+function tarjeta(p){
+  const k="bfm_"+p.id,urls=p.video?[p.video]:p.imagenes,c=$("section","c"),h=$("div","h");
+  if(leer(k))c.classList.add("done");
+  const m=$(p.video?"video":"img","m");
+  if(p.video){m.preload="metadata";m.muted=true;m.playsInline=true;m.src="../"+p.video+"#t="+Math.max(.1,(p.portada_ms||1000)/1000)}
+  else{m.loading="lazy";m.alt="";m.src="../"+urls[0]}
+  const t=$("div","t"),hora=p.fecha.slice(11,16);
+  t.append($("b","",hora),$("span","",TIPO[p.tipo]+(urls.length>1?" · "+urls.length+" fotos":"")),$("p","",p.texto||""));
+  h.append(m,t);c.append($("div","r",hora+" · "+TIPO[p.tipo]+" · ya programado"),h);
+  const nota=[];
+  if(p.portada_ms)nota.push("Portada: segundo "+seg(p.portada_ms)+" del vídeo.");
+  if(p.ia||/notebooklm/i.test(p.id))nota.push("Activa la etiqueta de IA al publicar.");
+  if(p.tipo==="historia")nota.push("Instagram puede no dejar programar historias: súbela a su hora.");
+  if(nota.length)c.append($("p","n",nota.join(" ")));
+  const b=$("div","b"),g=$("button","p g","Preparar");let files=null;
+  g.onclick=async()=>{
+    if(files){
+      try{await navigator.share({files})}catch(e){if(e.name!=="AbortError")g.textContent="No se pudo. Toca otra vez"}
+      return}
+    g.disabled=true;g.textContent="Descargando…";
+    try{
+      const f=await Promise.all(urls.map(async u=>{const r=await fetch("../"+u);if(!r.ok)throw 0;
+        const d=await r.blob(),n=u.split("/").pop();return new File([d],n,{type:/mp4$/.test(n)?"video/mp4":/png$/.test(n)?"image/png":"image/jpeg"})}));
+      if(navigator.canShare&&navigator.canShare({files:f})){files=f;g.textContent=urls.length>1?"Guardar "+urls.length+" fotos":p.video?"Guardar vídeo":"Guardar foto"}
+      else{f.forEach(x=>{const a=$("a");a.href=URL.createObjectURL(x);a.download=x.name;a.click()});g.textContent="Descargado"}
+    }catch(e){g.textContent="Falló. Toca otra vez"}
+    g.disabled=false};
+  b.append(g);
+  if(p.texto){const q=$("button","g","Copiar texto");q.onclick=()=>copiar(q,p.texto);b.append(q)}
+  const y=$("button","w",leer(k)?"Volver a mostrar":"Ya programado");
+  y.onclick=()=>{const v=!c.classList.contains("done");c.classList.toggle("done",v);poner(k,v);y.textContent=v?"Volver a mostrar":"Ya programado"};
+  b.append(y);c.append(b);return c;
+}
+(async()=>{
+  const l=document.getElementById("l");
+  try{
+    const r=await fetch("../cola.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;
+    const hoy=new Date().toLocaleDateString("sv-SE",{timeZone:"Europe/Madrid"});
+    const dias=Number(new URLSearchParams(location.search).get("dias"))||8;
+    const fin=new Date(Date.parse(hoy+"T12:00:00Z")+(dias-1)*864e5).toISOString().slice(0,10);
+    const ps=(await r.json()).posts.filter(p=>p.estado==="pendiente"&&TIPO[p.tipo]&&!(p.redes&&!p.redes.includes("instagram"))&&p.fecha.slice(0,10)>=hoy&&p.fecha.slice(0,10)<=fin)
+      .sort((a,b)=>a.fecha<b.fecha?-1:1);
+    l.textContent="";let d="";
+    for(const p of ps){const x=p.fecha.slice(0,10);
+      if(x!==d){d=x;l.append($("h2","",new Date(x+"T12:00:00Z").toLocaleDateString("es-ES",{weekday:"long",day:"numeric",month:"long",timeZone:"UTC"})))}
+      l.append(tarjeta(p))}
+    if(!ps.length)l.textContent="No queda nada pendiente estos días.";
+  }catch(e){l.textContent="No se ha podido cargar la lista. Recarga la página."}
+})();
+</script>
+</body>
+</html>
