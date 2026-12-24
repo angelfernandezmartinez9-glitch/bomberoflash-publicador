@@ -5199,7 +5199,7 @@
     },
     {
       "id": "reel_131_vibora",
-      "fecha": "2026-12-30 14:00",
+      "fecha": "2027-02-01 21:00",
       "tipo": "reel",
       "video": "media/reels/reel-131-vibora.mp4",
       "imagenes": [],
@@ -5556,7 +5556,7 @@
     },
     {
       "id": "reel_136_hielo",
-      "fecha": "2027-01-01 14:00",
+      "fecha": "2027-02-02 14:00",
       "tipo": "reel",
       "video": "media/reels/reel-136-hielo.mp4",
       "imagenes": [],
@@ -5582,7 +5582,7 @@
     },
     {
       "id": "reel_138_puerta_caliente",
-      "fecha": "2027-01-02 14:00",
+      "fecha": "2027-02-02 21:00",
       "tipo": "reel",
       "video": "media/reels/reel-138-puerta-caliente.mp4",
       "imagenes": [],
@@ -5608,7 +5608,7 @@
     },
     {
       "id": "reel_140_humo_escalera",
-      "fecha": "2027-01-03 14:00",
+      "fecha": "2027-02-03 14:00",
       "tipo": "reel",
       "video": "media/reels/reel-140-humo-escalera.mp4",
       "imagenes": [],
@@ -5634,7 +5634,7 @@
     },
     {
       "id": "reel_142_ascensor_incendio",
-      "fecha": "2027-01-04 14:00",
+      "fecha": "2027-02-03 21:00",
       "tipo": "reel",
       "video": "media/reels/reel-142-ascensor-incendio.mp4",
       "imagenes": [],
@@ -5660,7 +5660,7 @@
     },
     {
       "id": "reel_144_quemadura",
-      "fecha": "2027-01-05 14:00",
+      "fecha": "2027-02-04 14:00",
       "tipo": "reel",
       "video": "media/reels/reel-144-quemadura.mp4",
       "imagenes": [],
@@ -5712,7 +5712,7 @@
     },
     {
       "id": "reel_148_dea_nino",
-      "fecha": "2027-01-07 14:00",
+      "fecha": "2027-02-04 21:00",
       "tipo": "reel",
       "video": "media/reels/reel-148-dea-nino.mp4",
       "imagenes": [],
@@ -6814,7 +6814,7 @@
     },
     {
       "id": "reel_152_extintor_base",
-      "fecha": "2027-01-09 14:00",
+      "fecha": "2027-02-05 14:00",
       "tipo": "reel",
       "video": "media/reels/reel-152-extintor-base.mp4",
       "imagenes": [],
@@ -7601,6 +7601,110 @@
       "comentario": "¿Tú le habrías dado en la espalda? 👇 Y si opositas a bombero en España, comenta UVAS y te pasamos 12 preguntas reales de examen 🍇",
       "titulo_youtube": "🍇 Se atraganta con una uva en Nochevieja: ¿le das en la espalda?",
       "nota": "24-12 palabra UVAS (también en la voz). Respuesta A MANO: project-files videos/reel-uvas-nochevieja/ (4 imágenes + mensaje). NO publicar después del 31-12."
+    },
+    {
+      "id": "reel_211_ascensor_contrapeso",
+      "fecha": "2026-12-30 14:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-211-ascensor.mp4",
+      "imagenes": [],
+      "estado": "pendiente",
+      "portada_ms": 9600,
+      "texto": "🛗 Examen de bombero. Te quedas colgado tú solo en un ascensor y un bombero abre el freno a mano. ¿Subes o bajas?\n\n💬 Comenta ASCENSOR y te pasamos 8 preguntas reales de examen sobre ascensores, con su respuesta.\n\nLA RESPUESTA: subes.\n⚖️ El contrapeso pesa lo que la cabina vacía más la mitad de la carga máxima.\n🧮 Cabina 450 kg + tú 80 kg = 530 kg.\nContrapeso: 450 + la mitad de 450 = 675 kg.\n➡️ Gana él: baja, y tú subes.\n\nOTRA QUE CAE: ¿y si se parten los cables?\n🔩 Actúa el PARACAÍDAS: unas cuñas muerden las guías y la cabina se queda clavada.\n\n📍 El contrapeso ha caído en el Consorcio de Cádiz (2026), Sevilla (2025) y Huelva (2023).\n\n⚠️ La cuenta vale para el ascensor eléctrico de cables, el más común en viviendas. Si te quedas encerrado: pulsa la alarma, llama y espera. No intentes salir solo.\n\n📚 Preguntas de exámenes oficiales; norma UNE-EN 81.\n\n#oposicionesbombero #bomberos #opositores #bombero #ascensor",
+      "comentario": "Sé sincero: ¿habías dicho que subía o que bajaba? 👇 Y si opositas a bombero en España, comenta ASCENSOR y te pasamos 8 preguntas reales con su respuesta 🛗",
+      "titulo_youtube": "🛗 Colgado en un ascensor y abren el freno: ¿subes o bajas?",
+      "nota": "24-12 estilo ilustrado 3D (como UVAS), palabra ASCENSOR también en la voz. Respuesta A MANO: project-files videos/reel-ascensor-contrapeso/ (privado/ + mensaje-para-copiar.txt)."
+    },
+    {
+      "id": "reel_206_bomba",
+      "fecha": "2027-01-01 14:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-206-bomba.mp4",
+      "imagenes": [],
+      "estado": "pendiente",
+      "portada_ms": 7250,
+      "texto": "🔬 FÍSICA QUE CAE · Nº 2 · Examen de bombero\n\nUna autobomba aspirando de un pozo de 20 metros: ¿sube el agua o no sube? 🤔\n\n❌ No sube. Y no es cosa de potencia.\n👉 La bomba no «chupa» el agua: solo hace el vacío en el mangote. Lo que empuja el agua hacia arriba es el peso del aire (la presión atmosférica).\n👉 Una atmósfera aguanta, como mucho, 10,33 m de columna de agua: ese es el techo teórico de aspiración.\n👉 En la práctica, con pérdidas y rozamiento, 6-7 m.\n\n📝 PREGUNTA REAL DE EXAMEN\nAspiras a 7 m. ¿Qué marca el manovacuómetro?\nA) 0,3 bar absolutos\nB) 0,7 bar absolutos\nC) 7 bar\n✅ La A (1 bar − 0,7 bar de columna = 0,3 bar absolutos).\n📍 Ha caído en Almería Poniente (2026).\n\n¿Opositas a bombero en España? Comenta BOMBA y te paso las fórmulas que más caen 📄\n\n📷 Fotos: Manovacuómetro: K. Krallis (CC BY-SA 3.0, Wikimedia Commons)\n\n#oposicionesbombero #bomberos #hidraulica #temariobombero #oposiciones",
+      "comentario": "¿A cuántos metros has visto aspirar de verdad? 👇 Y si quieres las fórmulas de hidráulica que más caen, comenta BOMBA.",
+      "titulo_youtube": "Una autobomba aspirando de un pozo de 20 metros: ¿sube el agua o no sube? 🤔",
+      "nota": "24-12 serie «Física que cae», palabra BOMBA. Respuesta A MANO con el PDF de fórmulas: project-files videos/serie-fisica/reel-bomba/descripcion.txt."
+    },
+    {
+      "id": "reel_212_pozo_gases",
+      "fecha": "2027-01-02 14:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-212-pozo.mp4",
+      "imagenes": [],
+      "estado": "pendiente",
+      "portada_ms": 3600,
+      "texto": "🕳️ Examen de bombero. Bajas a un pozo, huele a huevos podridos… y de repente ya no huele a nada. ¿Se ha ido el gas?\n\n💬 Comenta GASES y te pasamos a qué huele cada gas, con 8 preguntas reales de examen.\n\nLA RESPUESTA: no. Lo que se ha apagado es tu nariz.\n🥚 Es sulfuro de hidrógeno (H₂S). Con muy poco, apesta.\n👃 A partir de unas 100 ppm te paraliza el olfato. Y esa cantidad ya es peligro inmediato para la vida.\n⬇️ Pesa más que el aire y se queda abajo.\n🧑‍🚒 Un bombero no huele, MIDE: primero el detector, luego entra con equipo de respiración.\n\n🚨 Si alguien cae en un pozo o en una fosa, NO bajes a por él. Llama al 112. En un estudio de NIOSH (EE. UU., 1986), más del 60 % de los muertos en espacios confinados eran personas que intentaban rescatar a otra.\n\n📍 Ha caído en Granada (2017), Córdoba (2025) y Valladolid (2020).\n\n📚 NIOSH 86-110; valores IDLH de NIOSH; ficha de OSHA sobre H₂S.\n\n#oposicionesbombero #bomberos #opositores #bombero #espaciosconfinados",
+      "comentario": "¿Tú habrías salido corriendo o habrías respirado tranquilo? 👇 Y si opositas a bombero en España, comenta GASES y te pasamos a qué huele cada uno 🥚",
+      "titulo_youtube": "🥚 Huele a huevos podridos… y de repente no huele a nada",
+      "nota": "24-12 estilo ilustrado 3D (como UVAS), palabra GASES también en la voz. Respuesta A MANO: project-files videos/reel-pozo-gases/ (privado/ + mensaje-para-copiar.txt)."
+    },
+    {
+      "id": "reel_207_mezcla",
+      "fecha": "2027-01-03 14:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-207-mezcla.mp4",
+      "imagenes": [],
+      "estado": "pendiente",
+      "portada_ms": 7810,
+      "texto": "🔬 FÍSICA QUE CAE · Nº 3 · Examen de bombero\n\nUna cocina con un 20 % de gas natural y alguien enciende la luz: ¿explota o no explota? 🤔\n\n❌ No explota. Todavía.\n👉 Un gas solo arde entre dos límites: por debajo del inferior la mezcla es pobre (falta gas) y por encima del superior es rica (falta oxígeno).\n👉 El metano arde entre el 5 y el 15 %. Al 20 % la mezcla es demasiado rica.\n⚠️ El peligro llega al ventilar: el gas se diluye, baja del 15 % y entra en el rango. Ahí sí explota.\n\n📝 PREGUNTA REAL DE EXAMEN\nEl rango de inflamabilidad del metano es:\nA) Del 5 al 15 %\nB) Del 3 al 12 %\nC) Del 3 al 19 %\n✅ La A.\n📍 Ha caído en Almería Poniente (2025) y Huesca (2020).\n\n¿Opositas a bombero en España? Comenta MEZCLA y te paso las fórmulas que más caen 📄\n\n📷 Fotos: Explosión de gas: Alexander Wagner (CC BY 3.0, Wikimedia Commons)\n\n#oposicionesbombero #bomberos #gas #temariobombero #oposiciones",
+      "comentario": "¿Te sabías los límites del butano y del propano? 👇 Comenta MEZCLA y te paso las fórmulas que más caen.",
+      "titulo_youtube": "Una cocina con un 20 % de gas natural y alguien enciende la luz: ¿explota o no explota? 🤔",
+      "nota": "24-12 serie «Física que cae», palabra MEZCLA. Respuesta A MANO con el PDF de fórmulas: project-files videos/serie-fisica/reel-mezcla/descripcion.txt."
+    },
+    {
+      "id": "reel_213_extintor_segundos",
+      "fecha": "2027-01-04 14:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-213-extintor.mp4",
+      "imagenes": [],
+      "estado": "pendiente",
+      "portada_ms": 6750,
+      "texto": "🧯 Examen de bombero. Se te prende el sofá, coges el extintor y aprietas. ¿Cuántos segundos te dura?\n\n💬 Comenta EXTINTOR y te pasamos la tabla de segundos según la etiqueta, con 7 preguntas reales de examen.\n\nLA RESPUESTA: el de polvo de 6 kg, entre 6 y 20 segundos. Y se acabó.\n\nCÓMO LO USA UN BOMBERO:\n1️⃣ Un disparo corto para probar.\n2️⃣ Se acerca con la salida a su espalda.\n3️⃣ A la base de las llamas y en zigzag.\n\nLA TRAMPA DEL EXAMEN (tiempo mínimo según la etiqueta):\n🔴 113B: 12 segundos\n🔴 55A: 15 segundos\n\n📍 Ha caído en Alcalá la Real (2025), Almería Levante (2025) y Aranda de Duero (2023).\n\n🚪 ¿Se vacía y sigue ardiendo? Sal, cierra la puerta y llama al 112.\n\n📚 Norma UNE-EN 3-7; exámenes oficiales de bombero.\n\n#oposicionesbombero #bomberos #opositores #bombero #extintor",
+      "comentario": "¿Cuánto habías dicho tú: 10 segundos, 1 minuto, 2? 👇 Y si opositas a bombero en España, comenta EXTINTOR y te pasamos la tabla del examen 🧯",
+      "titulo_youtube": "🧯 ¿Cuántos segundos dura un extintor?",
+      "nota": "24-12 estilo ilustrado 3D (como UVAS), palabra EXTINTOR también en la voz. Respuesta A MANO: project-files videos/reel-extintor-segundos/ (privado/ + mensaje-para-copiar.txt)."
+    },
+    {
+      "id": "reel_208_kelvin",
+      "fecha": "2027-01-05 14:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-208-kelvin.mp4",
+      "imagenes": [],
+      "estado": "pendiente",
+      "portada_ms": 9310,
+      "texto": "🔬 FÍSICA QUE CAE · Nº 4 · Examen de bombero\n\nBotella del ERA a 300 bar al sol: pasa de 20 a 40 °C. ¿Se duplica la presión? 🤔\n\n❌ Casi no cambia.\n👉 Ley de Gay-Lussac: P1/T1 = P2/T2, pero la temperatura SIEMPRE en kelvin (°C + 273).\n👉 20 °C = 293 K y 40 °C = 313 K: solo un 7 % más. La botella pasa de 300 a unos 320 bar.\n🔥 Para duplicar la presión haría falta pasar de 300 °C… la temperatura de un incendio.\n\n📝 PREGUNTA REAL DE EXAMEN\nEl cero absoluto está en:\nA) −273 K\nB) −273 °C\nC) −273 °F\n✅ La B (0 K = −273 °C).\n📍 Ha caído en Jaén (2023), Soria (2018) y Pontevedra (2023).\n\n¿Opositas a bombero en España? Comenta KELVIN y te paso las fórmulas que más caen 📄\n\n📷 Fotos: Botellas de ERA: U.S. Navy (dominio público, Wikimedia Commons)\n\n#oposicionesbombero #bomberos #fisica #temariobombero #oposiciones",
+      "comentario": "¿Cuántos han caído en sumar los grados en °C? 👇 Comenta KELVIN y te paso las fórmulas que más caen.",
+      "titulo_youtube": "Botella del ERA a 300 bar al sol: pasa de 20 a 40 °C. ¿Se duplica la presión? 🤔",
+      "nota": "24-12 serie «Física que cae», palabra KELVIN. Respuesta A MANO con el PDF de fórmulas: project-files videos/serie-fisica/reel-kelvin/descripcion.txt."
+    },
+    {
+      "id": "reel_209_acero",
+      "fecha": "2027-01-07 14:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-209-acero.mp4",
+      "imagenes": [],
+      "estado": "pendiente",
+      "portada_ms": 7270,
+      "texto": "🔬 FÍSICA QUE CAE · Nº 5 · Examen de bombero\n\nNave en llamas: ¿qué viga aguanta más, la de acero o la de madera gruesa? 🤔\n\n✅ La de madera.\n👉 El acero tiene buena reacción al fuego (no arde), pero mala resistencia al fuego.\n👉 Hacia los 500 °C pierde la mitad de su resistencia, se dilata y se dobla.\n👉 La madera maciza se carboniza a menos de 1 mm por minuto y esa capa de carbón la aísla.\n⚠️ En una nave metálica, vigila el techo desde el minuto uno.\n\n📝 PREGUNTA REAL DE EXAMEN\nEl acero pierde la mitad de su resistencia a:\nA) 250 °C\nB) 500 °C\nC) 1.000 °C\n✅ La B.\n📍 Ha caído en Consorcio de Cádiz (2026) y Sierra Mágina (2026).\n\n¿Opositas a bombero en España? Comenta ACERO y te paso las fórmulas que más caen 📄\n\n#oposicionesbombero #bomberos #construccion #temariobombero #oposiciones",
+      "comentario": "¿Lo habrías acertado sin el vídeo? 👇 Comenta ACERO y te paso las fórmulas que más caen.",
+      "titulo_youtube": "Nave en llamas: ¿qué viga aguanta más, la de acero o la de madera gruesa? 🤔",
+      "nota": "24-12 serie «Física que cae», palabra ACERO. Respuesta A MANO con el PDF de fórmulas: project-files videos/serie-fisica/reel-acero/descripcion.txt."
+    },
+    {
+      "id": "reel_210_rayos",
+      "fecha": "2027-01-09 14:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-210-rayos.mp4",
+      "imagenes": [],
+      "estado": "pendiente",
+      "portada_ms": 10250,
+      "texto": "🔬 FÍSICA QUE CAE · Nº 6 · Examen de bombero\n\nArde un coche en la calle y prende la cortina del piso de enfrente. Nadie la ha tocado. ¿Qué la ha prendido? 🤔\n\n✅ La radiación.\n👉 El calor no necesita aire para viajar: la radiación son ondas, como la luz del sol, y es la única forma de transmisión que pasa por el vacío.\n👉 La trampa de los números: si la temperatura absoluta se duplica, la radiación se multiplica por 16 (T⁴).\n🔥 Por eso, en un incendio de interior, el humo del techo radia hacia abajo hasta que todo prende a la vez: el flashover.\n\n📝 PREGUNTA REAL DE EXAMEN\nEn el vacío, el calor solo se transmite por:\nA) Conducción\nB) Convección\nC) Radiación\n✅ La C.\n📍 Ha caído en Córdoba (2024) y Málaga (2020).\n\n¿Opositas a bombero en España? Comenta RAYOS y te paso las fórmulas que más caen 📄\n\n📷 Fotos: Coche ardiendo: Stolbovsky (CC BY-SA 3.0, Wikimedia Commons)\n\n#oposicionesbombero #bomberos #flashover #temariobombero #oposiciones",
+      "comentario": "¿Conducción, convección o radiación: cuál te cuesta más? 👇 Comenta RAYOS y te paso las fórmulas que más caen.",
+      "titulo_youtube": "Arde un coche en la calle y prende la cortina del piso de enfrente. Nadie la ha tocado. ¿Qué la ha prendido? 🤔",
+      "nota": "24-12 serie «Física que cae», palabra RAYOS. Respuesta A MANO con el PDF de fórmulas: project-files videos/serie-fisica/reel-rayos/descripcion.txt."
     }
   ]
 }
