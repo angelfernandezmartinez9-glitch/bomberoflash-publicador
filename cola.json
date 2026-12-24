@@ -5461,11 +5461,10 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "publicando",
+      "estado": "error",
       "nota": "23-12 tanda diciembre 1/4 (CO2 más pesado que el aire), pregunta. Pregunta real de examen. Estilo letra C v3 aprobado.",
-      "intentos": 2,
-      "error": "Instagram respondió 400: API access blocked.",
-      "publicando_desde": "2026-12-24T15:56+01:00"
+      "intentos": 3,
+      "error": "Instagram respondió 400: API access blocked."
     },
     {
       "id": "historia_preg_dic01_respuesta",
