@@ -16,14 +16,24 @@ from responder_comentarios import comentarios  # noqa: E402
 
 def main():
     desde, salida = sys.argv[1], sys.argv[2]
-    uid = os.environ["IG_USER_ID"].strip()
-    medios = llamar("GET", f"{uid}/media", fields="id,permalink,timestamp,caption", limit=30).get("data", [])
+    cola = json.load(open("cola.json", encoding="utf-8"))
+    cola = cola["posts"] if isinstance(cola, dict) and "posts" in cola else list(cola.values())[0]
+    medios = []
+    for p in cola:
+        if p.get("instagram_id") and p.get("tipo") != "historia" and str(p.get("fecha", "")) >= desde[:10]:
+            medios.append({"id": p["instagram_id"], "permalink": p.get("id"), "timestamp": str(p.get("fecha")),
+                           "caption": p.get("texto")})
     res = []
     for m in medios:
         if (m.get("timestamp") or "") < desde[:10]:
             continue
         lista = []
-        for c in comentarios(m["id"]):
+        try:
+            todos = comentarios(m["id"])
+        except Exception as e:  # noqa: BLE001
+            print(f"{m['timestamp'][:16]}: no se pudo leer ({str(e)[:60]})")
+            continue
+        for c in todos:
             if (c.get("timestamp") or "") < desde:
                 continue
             rep = llamar("GET", f"{c['id']}/replies", fields="username,text,timestamp", limit=50).get("data", [])
