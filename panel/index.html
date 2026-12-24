@@ -184,7 +184,7 @@ header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92
   const TIPOS = {reel:"Reel", carrusel:"Carrusel", historia:"Historia", imagen:"Imagen"};
   const ESTADOS = {
     publicado:["Publicado","ok"], publicando:["Publicándose","warn"], pendiente:["Programado",""],
-    en_revision:["Pendiente de tu OK","warn"], error:["Error al publicar","bad"], solo_tiktok:["TikTok",""]
+    en_revision:["Pendiente de tu OK","warn"],programado_instagram:["Programado en Instagram","ok"], error:["Error al publicar","bad"], solo_tiktok:["TikTok",""]
   };
   const $ = s => document.querySelector(s);
   let posts = [], sel = null, loadedAt = null;
