@@ -4262,9 +4262,10 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "publicando",
+      "estado": "pendiente",
       "nota": "Cuenta atrás precio diciembre. OK del dueño 16-12 (6 días clave).",
-      "publicando_desde": "2026-12-25T22:33+01:00"
+      "intentos": 1,
+      "error": "Instagram respondió 400: API access blocked."
     },
     {
       "id": "historia_cuenta_atras_28",
