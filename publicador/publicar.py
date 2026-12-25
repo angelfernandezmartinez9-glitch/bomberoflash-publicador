@@ -189,6 +189,9 @@ def publicar_post(post, uid):
             # Fotograma de portada (milisegundos desde el inicio). Sin él, Instagram
             # elige uno al azar y a veces sale una palabra suelta de los subtítulos.
             extra["thumb_offset"] = int(post["portada_ms"])
+        if post.get("portada"):
+            # Portada propia (imagen 1080x1920 en media/portadas/). Manda sobre portada_ms.
+            extra["cover_url"] = url_publica(post["portada"])
         if post.get("prueba"):
             # Reel de prueba: Instagram lo enseña solo a quien NO nos sigue.
             # "auto" (o true): si funciona bien, Instagram lo pasa solo a los seguidores
