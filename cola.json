@@ -7742,7 +7742,7 @@
       "tipo": "reel",
       "video": "media/reels/reel-217-sal.mp4",
       "imagenes": [],
-      "estado": "pendiente",
+      "estado": "programado_instagram",
       "portada_ms": 800,
       "texto": "🧂 Si ves a un bombero echándole SAL a un fuego… no se ha vuelto loco. Está apagando metal.\n\n💬 Comenta SAL y te pasamos qué extintor va con cada fuego, con 6 preguntas reales de examen.\n\nFUEGO DE METALES (CLASE D):\n❌ Agua: el metal la rompe, suelta hidrógeno y puede explotar.\n❌ CO₂: le roba el oxígeno y sigue ardiendo.\n❌ El extintor de tu portal: no es para metales.\n✅ Polvo de cloruro de sodio: sal. Con el calor hace una costra y deja al fuego sin aire.\n\n⚠️ LA TRAMPA DEL EXAMEN: Córdoba 2019 puso arena seca y cloruro de sodio entre las opciones. La buena era la sal.\n\n📍 También ha caído en Alcalá la Real (2016), Melilla (2018) y la Diputación de Sevilla (2018).\n\n📚 Exámenes oficiales de bombero; clases de fuego, norma UNE-EN 2.\n\n📌 Guárdalo y mándaselo a quien oposite contigo.\n\n#oposicionesbombero #bomberos #opositores #bombero #extintores",
       "comentario": "¿Tú habrías dicho arena? 👇 Y si opositas a bombero en España, comenta SAL y te pasamos qué extintor va con cada fuego 🧂",
@@ -7755,12 +7755,25 @@
       "tipo": "reel",
       "video": "media/reels/reel-218-lanza.mp4",
       "imagenes": [],
-      "estado": "pendiente",
+      "estado": "programado_instagram",
       "portada_ms": 1000,
       "texto": "🚒 Si ves a tres bomberos agarrando una sola manguera… no es que estén flojos. Es que los empuja con 96 kilos.\n\n💬 Comenta LANZA y te pasamos la fórmula con 6 preguntas reales de examen resueltas.\n\nLA REACCIÓN EN LANZA, EN 5 SEGUNDOS:\nR = 2 × P × S\n➡️ P: presión en la lanza, en kg/cm²\n➡️ S: agujero de salida, en cm²\nCon 12 kg/cm² y 4 cm²: 2 × 12 × 4 = 96 kg hacia atrás.\n\n💡 ¿Cómo la haces casi desaparecer? Abriendo el cono. Con el chorro recto, empuje máximo. Con el cono a 180 grados, casi nada.\n\n⚠️ LA TRAMPA DEL EXAMEN: olvidarte del 2. En Valladolid pusieron el 48 entre las opciones.\n\n📍 Ha caído en Valladolid (2016), Almería (2018 y 2026) y Ferrol (2025).\n\n📚 Exámenes oficiales de bombero.\n\n📌 Guárdalo y mándaselo a quien oposite contigo.\n\n#oposicionesbombero #bomberos #opositores #bombero #hidraulica",
       "comentario": "¿Sabías que una manguera empuja 96 kilos hacia atrás? 👇 Y si opositas a bombero en España, comenta LANZA y te pasamos la fórmula con preguntas resueltas 🚒",
       "titulo_youtube": "🚒 ¿Por qué hacen falta 3 bomberos para una manguera?",
       "nota": "26-12 estilo ilustrado 3D, palabra LANZA en la voz. Se programa A MANO desde la web. Respuesta A MANO: project-files videos/reel-lanza-96-kilos/ (privado/ + mensaje-para-copiar.txt)."
+    },
+    {
+      "id": "reel_216_tejado",
+      "fecha": "2026-12-27 11:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-216-tejado.mp4",
+      "imagenes": [],
+      "estado": "pendiente",
+      "portada_ms": 2400,
+      "texto": "🏠 Si ves a un bombero haciendo un agujero en el tejado de una casa en llamas… no la está destrozando. Está desactivando una bomba.\n\n💬 Comenta TEJADO y te pasamos las señales de un backdraft con 6 preguntas reales de examen.\n\nQUÉ ES UN BACKDRAFT:\n1️⃣ El fuego se queda sin aire: casi no hay llamas.\n2️⃣ El humo quema y está lleno de gas sin arder.\n3️⃣ Abres la puerta, entra aire… y explota.\n\n✅ Por eso se abre primero arriba: el humo caliente sube y sale.\n\n⚠️ LA TRAMPA DEL EXAMEN: A Coruña 2024 preguntó qué NO se debe hacer. La respuesta: atacar directo con agua. Primero, los gases. Después, el fuego.\n\n📍 También ha caído en Salamanca (2022 y 2023), Ávila (2024) y Granada (2025).\n\n📚 Exámenes oficiales de bombero.\n\n📌 Guárdalo y mándaselo a quien oposite contigo.\n\n#oposicionesbombero #bomberos #opositores #bombero #backdraft",
+      "comentario": "¿Tú también habrías ido directo con el agua? 👇 Y si opositas a bombero en España, comenta TEJADO y te pasamos las señales de un backdraft 🏠",
+      "titulo_youtube": "🏠 ¿Por qué un bombero hace un agujero en el tejado?",
+      "nota": "26-12 estilo ilustrado 3D, palabra TEJADO en la voz. Se programa A MANO desde la web. Respuesta A MANO: project-files videos/reel-tejado-backdraft/ (privado/ + mensaje-para-copiar.txt)."
     }
   ]
 }
