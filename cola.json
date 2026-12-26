@@ -5517,8 +5517,9 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
-      "nota": "23-12 tanda diciembre 3/4 (cuerda semiestática tipo A), pregunta. Pregunta real de examen. Estilo letra C v3 aprobado."
+      "estado": "publicando",
+      "nota": "23-12 tanda diciembre 3/4 (cuerda semiestática tipo A), pregunta. Pregunta real de examen. Estilo letra C v3 aprobado.",
+      "publicando_desde": "2026-12-26T15:06+01:00"
     },
     {
       "id": "historia_preg_dic03_respuesta",
