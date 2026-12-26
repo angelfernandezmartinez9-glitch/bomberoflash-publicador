@@ -7764,7 +7764,7 @@
     },
     {
       "id": "reel_216_tejado",
-      "fecha": "2026-12-27 11:00",
+      "fecha": "2026-12-26 11:00",
       "tipo": "reel",
       "video": "media/reels/reel-216-tejado.mp4",
       "imagenes": [],
@@ -7774,6 +7774,32 @@
       "comentario": "¿Tú también habrías ido directo con el agua? 👇 Y si opositas a bombero en España, comenta TEJADO y te pasamos las señales de un backdraft 🏠",
       "titulo_youtube": "🏠 ¿Por qué un bombero hace un agujero en el tejado?",
       "nota": "26-12 estilo ilustrado 3D, palabra TEJADO en la voz. Se programa A MANO desde la web. Respuesta A MANO: project-files videos/reel-tejado-backdraft/ (privado/ + mensaje-para-copiar.txt)."
+    },
+    {
+      "id": "reel_219_leche",
+      "fecha": "2026-12-27 11:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-219-leche.mp4",
+      "imagenes": [],
+      "estado": "programado_instagram",
+      "portada_ms": 1200,
+      "texto": "🥛 Si ves a un bombero alejándose de una cisterna de leche en llamas… no está exagerando. Se está alejando de una bomba.\n\n💬 Comenta LECHE y te pasamos la chuleta de la BLEVE con 6 preguntas reales de examen.\n\nQUÉ ES UNA BLEVE:\n1️⃣ Un líquido encerrado se calienta y hierve.\n2️⃣ La presión sube hasta que la chapa se raja.\n3️⃣ El líquido se hace vapor de golpe… y explota.\n\n✅ Por eso se enfría la chapa con agua, y desde lejos.\n\n⚠️ LA TRAMPA DEL EXAMEN: en Cuenca 2021 preguntaron qué cisterna puede sufrir una BLEVE, si la de butano o la de leche. Las dos. No hace falta que el líquido arda.\n\n📍 También ha caído en Málaga (2015), Córdoba (2024), Almería (2025) y Cádiz (2026).\n\n📚 Exámenes oficiales de bombero.\n\n📌 Guárdalo y mándaselo a quien oposite contigo.\n\n#oposicionesbombero #bomberos #opositores #bombero #bleve",
+      "comentario": "¿Tú también habrías dicho solo butano? 👇 Y si opositas a bombero en España, comenta LECHE y te pasamos 6 preguntas reales de BLEVE 🥛",
+      "titulo_youtube": "🥛 ¿Puede explotar una cisterna de leche?",
+      "nota": "26-12 estilo ilustrado 3D, palabra LECHE en la voz. Se programa A MANO desde la web. Respuesta A MANO: project-files videos/reel-leche-bleve/ (privado/ + mensaje-para-copiar.txt)."
+    },
+    {
+      "id": "reel_222_propano",
+      "fecha": "2027-01-02 11:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-222-propano.mp4",
+      "imagenes": [],
+      "estado": "programado_instagram",
+      "portada_ms": 3400,
+      "texto": "🚒 Si ves a un bombero mojando un depósito de gas en llamas y no apaga el fuego… no se le ha olvidado. Esa llama te está salvando.\n\n💬 Comenta PROPANO y te pasamos la chuleta con 6 preguntas reales de examen.\n\nPOR QUÉ NO SE APAGA:\n1️⃣ Mientras arde, el gas que se escapa se va gastando.\n2️⃣ Si la apagas, el gas sigue saliendo… pero ya no lo ves.\n3️⃣ Se arrastra por el suelo hasta que encuentra una chispa.\n\n✅ Lo que se hace: enfriar el depósito y cortar el gas.\n\n⚠️ LA TRAMPA DEL EXAMEN: en Burgos 2017 te dejan «apagar el incendio para evitar una BLEVE». Suena bien, y es falsa. Se refrigera sin apagar.\n\n📍 El dardo de fuego y el GLP también han caído en Córdoba (2022), Fuengirola (2025) y Almería (2025).\n\n📚 Exámenes oficiales de bombero.\n\n📌 Guárdalo y mándaselo a quien oposite contigo.\n\n#oposicionesbombero #bomberos #opositores #bombero #propano",
+      "comentario": "¿Tú lo habrías apagado? 👇 Y si opositas a bombero en España, comenta PROPANO y te pasamos 6 preguntas reales de gases 🚒",
+      "titulo_youtube": "🚒 ¿Por qué el bombero NO apaga este fuego?",
+      "nota": "26-12 estilo ilustrado 3D, palabra PROPANO en la voz. Se programa A MANO desde la web. Respuesta A MANO: project-files videos/reel-propano-dardo/ (privado/ + mensaje-para-copiar.txt)."
     }
   ]
 }
