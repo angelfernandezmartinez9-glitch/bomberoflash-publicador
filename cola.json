@@ -7821,11 +7821,24 @@
       "video": "media/reels/reel-223-ventilador.mp4",
       "imagenes": [],
       "estado": "programado_instagram",
-      "portada_ms": 2600,
+      "portada_ms": 900,
       "texto": "💨 Si ves a un bombero poniendo un ventilador delante de una casa llena de humo… no quiere avivar el fuego. Quiere vaciar la casa.\n\n💬 Comenta VENTILADOR y te pasamos los pasos en orden con 6 preguntas reales de examen.\n\nEL ORDEN LO ES TODO:\n1️⃣ Primero, abrir la salida del humo.\n2️⃣ Después, arrancar el ventilador en la entrada.\n3️⃣ Esperar un minuto.\n4️⃣ Y entonces, entrar.\n\n❌ Sin salida, el humo da la vuelta y te viene a la cara.\n\n⚠️ LA TRAMPA DEL EXAMEN: en Almería 2023 preguntaron el primer paso. No es arrancar el ventilador. Es abrir la salida.\n\n📍 También ha caído en Granada (2017), Cádiz (2022, 2023 y 2026), Segovia (2023) y Navarra (2023).\n\n📚 Exámenes oficiales de bombero.\n\n📌 Guárdalo y mándaselo a quien oposite contigo.\n\n#oposicionesbombero #bomberos #opositores #bombero #ventilacion",
       "comentario": "¿Tú habrías arrancado primero el ventilador? 👇 Y si opositas a bombero en España, comenta VENTILADOR y te pasamos los pasos en orden 💨",
       "titulo_youtube": "💨 ¿Un ventilador contra un incendio?",
       "nota": "26-12 estilo ilustrado 3D, palabra VENTILADOR en la voz. Se programa A MANO desde la web. Respuesta A MANO: project-files videos/reel-ventilador-vpp/ (privado/ + mensaje-para-copiar.txt)."
+    },
+    {
+      "id": "reel_221_humo",
+      "fecha": "2027-01-01 11:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-221-humo.mp4",
+      "imagenes": [],
+      "estado": "programado_instagram",
+      "portada_ms": 800,
+      "texto": "🔥 Si ves a un bombero salir corriendo de una habitación donde solo arde un sofá… no tiene miedo. Ha visto bajar el humo.\n\n💬 Comenta HUMO y te pasamos las señales de un flashover con 6 preguntas reales de examen.\n\nQUÉ ES UN FLASHOVER:\n1️⃣ El humo del techo llega a unos 600 grados.\n2️⃣ Desde arriba calienta los muebles, que empiezan a echar gases.\n3️⃣ Y de repente arde todo a la vez.\n\n✅ Por eso se entra agachado y se echa agua al humo, no al sofá.\n\n⚠️ LA TRAMPA DEL EXAMEN: en Zaragoza 2022 preguntaron qué lo avisa. Que el plano neutro baja rápido. Es decir: que el humo baja.\n\n📍 También ha caído en Granada (2017), Córdoba (2019) y Huelva (2020).\n\n📚 Exámenes oficiales de bombero.\n\n📌 Guárdalo y mándaselo a quien oposite contigo.\n\n#oposicionesbombero #bomberos #opositores #bombero #flashover",
+      "comentario": "¿Sabías que el humo avisa antes de que arda todo? 👇 Y si opositas a bombero en España, comenta HUMO y te pasamos las señales de un flashover 🔥",
+      "titulo_youtube": "🔥 ¿Por qué un bombero huye de un sofá ardiendo?",
+      "nota": "26-12 estilo ilustrado 3D, palabra HUMO en la voz. Se programa A MANO desde la web. Respuesta A MANO: project-files videos/reel-humo-flashover/ (privado/ + mensaje-para-copiar.txt)."
     }
   ]
 }
