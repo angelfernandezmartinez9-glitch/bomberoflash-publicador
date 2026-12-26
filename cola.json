@@ -5517,11 +5517,10 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "publicando",
+      "estado": "pendiente",
       "nota": "23-12 tanda diciembre 3/4 (cuerda semiestática tipo A), pregunta. Pregunta real de examen. Estilo letra C v3 aprobado.",
-      "intentos": 1,
-      "error": "Instagram respondió 400: API access blocked.",
-      "publicando_desde": "2026-12-26T15:31+01:00"
+      "intentos": 2,
+      "error": "Instagram respondió 400: API access blocked."
     },
     {
       "id": "historia_preg_dic03_respuesta",
