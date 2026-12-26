@@ -16,18 +16,19 @@
 const API_KEY = 'AIzaSyB1jW0ecVICeNv7UnUNMvztJfWI1XbC4ug';
 const FN = 'https://europe-west1-imprimir-web.cloudfunctions.net/';
 const COLA = 'https://angelfernandezmartinez9-glitch.github.io/bomberoflash-publicador/cola.json';
+const CODIGO = 'https://angelfernandezmartinez9-glitch.github.io/bomberoflash-publicador/widget/hoy-bf.js';
 const URL_CIFRAS = 'https://bomberoflash.es/cifras';
 const URL_REELS = 'https://angelfernandezmartinez9-glitch.github.io/bomberoflash-publicador/panel/';
 const KEY = 'bf_cifras_refresh'; // la misma sesión que el widget «Cifras BF»
 const TZ = 'Europe/Madrid';
 const VALIDOS = new Set(['publicado', 'pendiente', 'programado_instagram']);
 
-const NAVY = new Color('#101d39');
-const CASCO = new Color('#f5b301');
+const NEGRO = new Color('#000000');
+const CARBON = new Color('#1c1c1e');
+const OSCURO = new Color('#55555a');
+const GRIS = new Color('#98989f');
 const WHITE = Color.white();
-const SOFT = new Color('#b9c4dc');
-const LINE = new Color('#ffffff', 0.16);
-const GREEN = new Color('#5fd394');
+const CASCO = new Color('#ffb300');
 
 const fm = FileManager.local();
 const cache = name => fm.joinPath(fm.documentsDirectory(), `bf_hoy_${name}.json`);
@@ -91,7 +92,7 @@ function madrid(ms) {
   }).formatToParts(new Date(ms)).map(x => [x.type, x.value]));
   return { dia: `${p.year}-${p.month}-${p.day}`, hora: `${p.hour}:${p.minute}` };
 }
-const euros = c => new Intl.NumberFormat('es-ES', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 }).format((Number(c) || 0) / 100);
+const euros = c => `${String(Math.round((Number(c) || 0) / 100)).replace(/\B(?=(\d{3})+$)/g, '.')} €`;
 const MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
 const nombreMes = key => MESES[Number(String(key).slice(5, 7)) - 1] || 'el mes';
 
@@ -154,124 +155,211 @@ async function getReels(now) {
 }
 
 // ---------- Dibujo ----------
-function txt(stack, value, size, color = WHITE, peso = 'medium') {
+// Negro, por bloques, números grandes en Helvetica Neue. Un solo color: el del casco.
+function txt(stack, value, size, color = WHITE, peso = '') {
   const t = stack.addText(String(value));
-  t.font = peso === 'bold' ? Font.boldRoundedSystemFont(size) : peso === 'heavy' ? Font.heavyRoundedSystemFont(size) : Font.mediumRoundedSystemFont(size);
+  t.font = new Font(`HelveticaNeue${peso ? `-${peso}` : ''}`, size);
   t.textColor = color;
   t.lineLimit = 1;
-  t.minimumScaleFactor = 0.6;
+  t.minimumScaleFactor = 0.5;
   return t;
 }
-const etiqueta = (s, v) => txt(s, v, 11, SOFT, 'bold');
 
-function bloqueDinero(col, d, family) {
-  etiqueta(col, 'ALUMNOS DE PAGO');
-  if (d.error) {
-    txt(col, '—', 34, CASCO, 'heavy');
-    txt(col, d.error === 'sin-sesion' ? 'Ábrelo en Scriptable' : 'Sin conexión', 12, SOFT);
-    return;
-  }
-  txt(col, d.pagan, family === 'small' ? 38 : 34, CASCO, 'heavy');
-  txt(col, `${euros(d.mesCents)} en ${nombreMes(d.mes)}`, 14, WHITE, 'bold');
-  if (family !== 'small') txt(col, `${d.prueba} en prueba`, 12, SOFT);
+// Medidas del widget según la pantalla: [alto de pantalla, ancho, alto pequeño, alto grande].
+function medidas() {
+  const s = Device.screenSize();
+  const alto = Math.max(s.width, s.height);
+  const tabla = [[926, 364, 170, 382], [896, 360, 169, 379], [844, 338, 158, 354], [812, 329, 155, 345], [0, 321, 148, 324]];
+  const [, ancho, bajo, grande] = tabla.find(f => alto >= f[0]);
+  return { ancho, bajo, grande };
 }
 
-function bloqueReels(col, r) {
-  etiqueta(col, 'REELS HOY');
-  if (r.error) { txt(col, '—', 34, CASCO, 'heavy'); txt(col, 'Sin conexión', 12, SOFT); return; }
-  const fila = col.addStack();
-  fila.bottomAlignContent();
-  txt(fila, r.quedan, 34, r.quedan ? CASCO : GREEN, 'heavy');
-  fila.addSpacer(5);
-  const q = fila.addStack(); q.layoutVertically();
-  txt(q, r.quedan === 1 ? 'queda' : 'quedan', 13, SOFT);
-  q.addSpacer(6);
-  if (r.siguiente) {
-    txt(col, r.siguiente.titulo, 14, WHITE, 'bold');
-    txt(col, `a las ${r.siguiente.hora}`, 12, SOFT);
-  } else if (r.manana) {
-    txt(col, r.hoy.length ? 'Hoy, todo hecho' : 'Hoy no hay reels', 14, WHITE, 'bold');
-    txt(col, `Mañana ${r.manana.hora} · ${r.manana.titulo}`, 12, SOFT);
+function bloque(padre, ancho, alto, fondo, radio = 18) {
+  const b = padre.addStack();
+  b.size = new Size(ancho, alto);
+  b.layoutVertically();
+  if (fondo) b.backgroundColor = fondo;
+  b.cornerRadius = radio;
+  return b;
+}
+// Una línea que ocupa todo el ancho, pegada a la izquierda o centrada.
+function linea(b, value, size, color, peso, centrada = false) {
+  const f = b.addStack();
+  if (centrada) f.addSpacer();
+  txt(f, value, size, color, peso);
+  f.addSpacer();
+}
+
+function notaDinero(d) {
+  if (d.error) return d.error === 'sin-sesion' ? 'Ábrelo en Scriptable' : 'Sin conexión';
+  return d.viejo ? `Dato de las ${madrid(d.at).hora}` : `${d.prueba} en prueba`;
+}
+
+function bloqueAlumnos(padre, d, lado) {
+  const b = bloque(padre, lado, lado, null, 0);
+  b.url = URL_CIFRAS;
+  b.setPadding(6, 6, 6, 0);
+  linea(b, 'Alumnos de pago', 13, WHITE, 'Medium');
+  b.addSpacer();
+  linea(b, d.error ? '–' : d.pagan, Math.round(lado * 0.58), WHITE, 'Medium');
+  b.addSpacer();
+  linea(b, notaDinero(d), 13, GRIS);
+}
+
+function bloqueMes(padre, d, ancho, alto) {
+  const b = bloque(padre, ancho, alto, CARBON);
+  b.url = URL_CIFRAS;
+  b.setPadding(9, 13, 7, 13);
+  const mes = nombreMes(d.mes || madrid(Date.now()).dia);
+  linea(b, mes.charAt(0).toUpperCase() + mes.slice(1), 12, GRIS);
+  b.addSpacer();
+  linea(b, d.error ? '–' : euros(d.mesCents), Math.round(alto * 0.5), WHITE);
+}
+
+// Círculo del casco: reels que quedan hoy. Con todo publicado, un visto.
+function circuloReels(padre, r, lado) {
+  const hecho = !r.error && !r.quedan;
+  const b = bloque(padre, lado, lado, hecho ? CARBON : CASCO, lado / 2);
+  b.url = URL_REELS;
+  b.addSpacer();
+  if (hecho) {
+    const f = b.addStack();
+    f.addSpacer();
+    const i = f.addImage(SFSymbol.named('checkmark').image);
+    i.imageSize = new Size(lado * 0.32, lado * 0.32);
+    i.tintColor = CASCO;
+    f.addSpacer();
   } else {
-    txt(col, 'Cola vacía', 14, WHITE, 'bold');
-    txt(col, 'No hay reels para mañana', 12, SOFT);
+    linea(b, r.error ? '–' : r.quedan, Math.round(lado * 0.46), NEGRO, '', true);
   }
+  linea(b, 'reels', 11, hecho ? GRIS : NEGRO, '', true);
+  b.addSpacer();
 }
 
-function separador(row, alto) {
-  row.addSpacer(12);
-  const l = row.addStack();
-  l.size = new Size(1, alto);
-  l.backgroundColor = LINE;
-  row.addSpacer(12);
+function bloqueSiguiente(padre, r, ancho, alto) {
+  const b = bloque(padre, ancho, alto, WHITE);
+  b.url = URL_REELS;
+  b.setPadding(8, 12, 8, 10);
+  const x = r.siguiente || r.manana;
+  linea(b, r.error ? 'Reels' : r.siguiente ? 'Hoy' : 'Mañana', 11, OSCURO);
+  b.addSpacer();
+  linea(b, r.error ? '–' : x ? x.hora : 'Nada', Math.round(alto * 0.37), NEGRO);
+  b.addSpacer();
+  linea(b, r.error ? 'Sin conexión' : x ? x.titulo : 'Cola vacía', 11, NEGRO, 'Medium');
+}
+
+function listaReels(padre, r, ancho, alto) {
+  const b = bloque(padre, ancho, alto, CARBON);
+  b.url = URL_REELS;
+  b.setPadding(13, 14, 13, 14);
+  const filas = (r.hoy || []).slice(-6);
+  linea(b, r.error ? 'Reels: sin conexión' : filas.length ? 'Reels de hoy' : 'Hoy no hay reels', 13, WHITE, 'Medium');
+  for (const x of filas) {
+    b.addSpacer(7);
+    const f = b.addStack();
+    f.centerAlignContent();
+    const h = f.addStack();
+    h.size = new Size(48, 17);
+    txt(h, x.hora, 14, x.hecho ? GRIS : CASCO);
+    h.addSpacer();
+    txt(f, x.titulo, 14, x.hecho ? GRIS : WHITE);
+    f.addSpacer();
+    if (x.hecho) {
+      const i = f.addImage(SFSymbol.named('checkmark').image);
+      i.imageSize = new Size(11, 11);
+      i.tintColor = GRIS;
+    }
+  }
+  b.addSpacer();
 }
 
 function build(family, d, r, now) {
   const w = new ListWidget();
   w.url = URL_CIFRAS;
-  const prox = r.siguiente ? new Date(`${madrid(now).dia}T${r.siguiente.hora}:00`) : null;
-  w.refreshAfterDate = new Date(Math.min(now + 15 * 60000, prox ? prox.getTime() + 60000 : Infinity));
+  w.refreshAfterDate = new Date(now + 15 * 60000);
 
   // Pantalla de bloqueo
-  const pagan = d.error ? '—' : d.pagan;
-  const sig = r.siguiente ? `${r.siguiente.hora} ${r.siguiente.titulo}` : 'reels hechos';
-  if (family === 'accessoryInline') { txt(w, `${pagan} de pago · ${r.quedan ?? '—'} reels`, 13); return w; }
+  const pagan = d.error ? '–' : d.pagan;
+  if (family === 'accessoryInline') { txt(w, `${pagan} de pago · ${r.quedan ?? '–'} reels`, 13); return w; }
   if (family === 'accessoryCircular') {
-    w.addSpacer(); txt(w, pagan, 20, WHITE, 'bold').centerAlignText(); txt(w, 'pago', 10).centerAlignText(); w.addSpacer();
+    w.addSpacer(); txt(w, pagan, 24, WHITE, 'Medium').centerAlignText(); txt(w, 'pago', 10).centerAlignText(); w.addSpacer();
     return w;
   }
   if (family === 'accessoryRectangular') {
-    txt(w, `${pagan} de pago`, 15, WHITE, 'bold');
-    txt(w, d.error ? 'Sin cifras' : `${euros(d.mesCents)} este mes`, 14);
-    txt(w, r.error ? 'Reels: sin conexión' : `Reel ${sig}`, 14);
+    txt(w, `${pagan} de pago`, 16, WHITE, 'Bold');
+    txt(w, d.error ? notaDinero(d) : `${euros(d.mesCents)} este mes`, 14);
+    txt(w, r.error ? 'Reels: sin conexión' : r.siguiente ? `Reel ${r.siguiente.hora} ${r.siguiente.titulo}` : 'Reels hechos', 14);
     return w;
   }
 
-  w.backgroundColor = NAVY;
-  w.setPadding(16, 18, 16, 18);
+  w.backgroundColor = NEGRO;
+  w.setPadding(0, 0, 0, 0);
+  const m = medidas();
+  const P = 10; // margen
+  const G = 8; // hueco entre bloques
+  const lado = m.bajo - 2 * P;
+  const medio = (lado - G) / 2;
 
   if (family === 'small') {
-    bloqueDinero(w, d, 'small');
-    w.addSpacer();
-    etiqueta(w, r.quedan ? `REELS HOY · QUEDAN ${r.quedan}` : 'REELS HOY');
-    txt(w, r.error ? 'Sin conexión' : r.siguiente ? `${r.siguiente.hora} ${r.siguiente.titulo}` : 'Todo hecho', 13, WHITE, 'bold');
+    const arriba = w.addStack();
+    arriba.size = new Size(lado, lado - 48 - G);
+    arriba.centerAlignContent();
+    const n = bloque(arriba, lado - 52 - 4, lado - 48 - G, null, 0);
+    n.url = URL_CIFRAS;
+    n.setPadding(0, 4, 0, 0);
+    linea(n, pagan, 50, WHITE, 'Medium');
+    linea(n, 'de pago', 12, GRIS);
+    n.addSpacer();
+    arriba.addSpacer();
+    circuloReels(arriba, r, 52);
+    w.addSpacer(G);
+    const b = bloque(w, lado, 48, CARBON, 16);
+    b.setPadding(0, 12, 0, 12);
+    b.addSpacer();
+    linea(b, d.error ? notaDinero(d) : euros(d.mesCents), d.error ? 13 : 26, WHITE);
+    b.addSpacer();
     return w;
   }
 
+  const dcha = m.ancho - 2 * P - lado - G;
   const fila = w.addStack();
-  fila.topAlignContent();
-  const izq = fila.addStack(); izq.layoutVertically(); izq.url = URL_CIFRAS;
-  bloqueDinero(izq, d, family);
-  separador(fila, 100);
-  const der = fila.addStack(); der.layoutVertically(); der.url = URL_REELS;
-  bloqueReels(der, r);
-  fila.addSpacer();
+  bloqueAlumnos(fila, d, lado);
+  fila.addSpacer(G);
+  const col = fila.addStack();
+  col.layoutVertically();
+  bloqueMes(col, d, dcha, medio);
+  col.addSpacer(G);
+  const abajo = col.addStack();
+  circuloReels(abajo, r, medio);
+  abajo.addSpacer(G);
+  bloqueSiguiente(abajo, r, dcha - medio - G, medio);
 
   if (family !== 'medium') {
-    w.addSpacer(14);
-    const l = w.addStack(); l.size = new Size(0, 1); l.backgroundColor = LINE;
-    w.addSpacer(12);
-    etiqueta(w, 'REELS DE HOY');
-    w.addSpacer(4);
-    const lista = (r.hoy || []).slice(0, 5);
-    if (!lista.length) txt(w, 'Hoy no hay reels en la cola', 13, SOFT);
-    for (const x of lista) {
-      w.addSpacer(5);
-      const f = w.addStack(); f.centerAlignContent();
-      const ico = f.addImage(SFSymbol.named(x.hecho ? 'checkmark.circle.fill' : 'circle').image);
-      ico.imageSize = new Size(15, 15);
-      ico.tintColor = x.hecho ? GREEN : SOFT;
-      f.addSpacer(8);
-      txt(f, x.hora, 14, x.hecho ? SOFT : WHITE, 'bold');
-      f.addSpacer(10);
-      txt(f, x.titulo, 14, x.hecho ? SOFT : WHITE);
-      f.addSpacer();
-    }
-    if (r.manana) { w.addSpacer(8); txt(w, `Mañana empieza ${r.manana.hora} · ${r.manana.titulo}`, 12, SOFT); }
-    if (!d.error) { w.addSpacer(6); txt(w, `Por cobrar en ${nombreMes(d.mes)}: ${euros(d.pendienteCents)}`, 12, SOFT); }
-    w.addSpacer();
+    w.addSpacer(G);
+    listaReels(w, r, m.ancho - 2 * P, m.grande - 2 * P - lado - G);
   }
   return w;
+}
+
+// ---------- Actualizar ----------
+// Solo cuando tú lo pulsas en el menú: nunca se cambia solo.
+async function actualizar() {
+  const a = new Alert();
+  a.addAction('Vale');
+  try {
+    const req = new Request(`${CODIGO}?t=${Date.now()}`);
+    const nuevo = await req.loadString();
+    if (req.response.statusCode !== 200 || !nuevo.startsWith('// Widget «Hoy en Bombero Flash»')) throw new Error('descarga rara');
+    const ruta = module.filename;
+    const f = ruta.includes('Mobile Documents') ? FileManager.iCloud() : FileManager.local();
+    f.writeString(ruta, nuevo);
+    a.title = 'Actualizado';
+    a.message = 'Cierra el script y vuelve a abrirlo.';
+  } catch (e) {
+    a.title = 'No se pudo actualizar';
+    a.message = 'Prueba otra vez con conexión.';
+  }
+  await a.presentAlert();
 }
 
 // ---------- Arranque ----------
@@ -285,6 +373,7 @@ if (config.runsInWidget) {
   a.title = 'Hoy en Bombero Flash';
   a.addAction('Ver widget');
   a.addAction('Abrir bomberoflash.es/cifras');
+  a.addAction('Actualizar el diseño');
   a.addDestructiveAction('Cerrar sesión');
   a.addCancelAction('Salir');
   const pick = await a.presentSheet();
@@ -293,6 +382,7 @@ if (config.runsInWidget) {
     await build('medium', d, r, now).presentMedium();
   }
   if (pick === 1) Safari.open(URL_CIFRAS);
-  if (pick === 2) { if (Keychain.contains(KEY)) Keychain.remove(KEY); for (const n of ['dinero', 'cola']) if (fm.fileExists(cache(n))) fm.remove(cache(n)); }
+  if (pick === 2) await actualizar();
+  if (pick === 3) { if (Keychain.contains(KEY)) Keychain.remove(KEY); for (const n of ['dinero', 'cola']) if (fm.fileExists(cache(n))) fm.remove(cache(n)); }
 }
 Script.complete();
