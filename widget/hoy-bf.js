@@ -104,14 +104,25 @@ function tituloReel(id) {
 }
 
 // ---------- Datos ----------
+// trialsLive contaba como pruebas las ya canceladas que siguen dentro de sus 7 días, y
+// «paying» incluye a quien le falló el cobro. Los cobros previstos y fallidos lo aclaran.
+function alumnos(cal, now) {
+  const ev = Array.isArray(cal?.events) ? cal.events : [];
+  const correos = lista => new Set(lista.map(e => e.email)).size;
+  const fallidos = Number.isFinite(cal?.pastDue) ? cal.pastDue : correos(ev.filter(e => e.type === 'failed' && e.retryAt));
+  return {
+    pagan: Math.max(0, (Number(cal?.paying) || 0) - fallidos),
+    prueba: correos(ev.filter(e => e.type === 'upcoming' && e.fromTrial && !e.pendingInvoice && e.at > now)),
+  };
+}
+
 async function getDinero() {
   try {
     const token = await idToken();
     const [month, cal] = await Promise.all([callable('adminRevenueMonth', token), callable('adminClientCalendar', token)]);
     const d = {
       at: Date.now(),
-      pagan: Number(cal?.paying) || 0,
-      prueba: Number(cal?.trialsLive) || 0,
+      ...alumnos(cal, Date.now()),
       mesCents: Number(month?.net) || 0,
       pendienteCents: Number(month?.pendingThisMonth) || 0,
       mes: String(month?.month || madrid(Date.now()).dia.slice(0, 7)),
