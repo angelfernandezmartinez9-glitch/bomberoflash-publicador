@@ -17,6 +17,7 @@ const API_KEY = 'AIzaSyB1jW0ecVICeNv7UnUNMvztJfWI1XbC4ug';
 const FN = 'https://europe-west1-imprimir-web.cloudfunctions.net/';
 const COLA = 'https://angelfernandezmartinez9-glitch.github.io/bomberoflash-publicador/cola.json';
 const CODIGO = 'https://angelfernandezmartinez9-glitch.github.io/bomberoflash-publicador/widget/hoy-bf.js';
+const BILLETES = 'billetes-2.jpg'; // detrás de la cifra del dinero
 const FONDO = 'montana-1'; // imagen de fondo: montana-mediano-1.jpg, -pequeno-, -grande-. Si cambia, cambia el número
 const URL_CIFRAS = 'https://bomberoflash.es/cifras';
 const URL_REELS = 'https://angelfernandezmartinez9-glitch.github.io/bomberoflash-publicador/panel/';
@@ -28,7 +29,8 @@ const NEGRO = new Color('#000000');
 const CRISTAL = new Color('#071a2c', 0.62);
 const GRIS = new Color('#d5e0ea');
 const WHITE = Color.white();
-const CASCO = new Color('#ffb300');
+const ROJO = new Color('#b5483a'); // el de las chaquetas de los alpinistas
+const CORAL = new Color('#ffab98'); // el mismo, claro, para letras y vistos
 
 const fm = FileManager.local();
 const cache = name => fm.joinPath(fm.documentsDirectory(), `bf_hoy_${name}.json`);
@@ -165,11 +167,8 @@ async function getReels(now) {
   };
 }
 
-// Foto de fondo: se baja una vez por tamaño y se guarda. Sin ella, el fondo queda negro.
-async function cargarFondo(family) {
-  const tamano = { small: 'pequeno', medium: 'mediano' }[family] || 'grande';
-  if (family.startsWith('accessory')) return null;
-  const nombre = `${FONDO.replace('-', `-${tamano}-`)}.jpg`;
+// Las fotos se bajan una vez y se guardan. Si falta alguna, ese fondo queda liso.
+async function cargarFoto(nombre) {
   const ruta = fm.joinPath(fm.documentsDirectory(), `bf_hoy_${nombre}`);
   try {
     if (!fm.fileExists(ruta)) {
@@ -181,6 +180,15 @@ async function cargarFondo(family) {
     }
     return fm.readImage(ruta);
   } catch (e) { return null; }
+}
+
+let billetes = null;
+async function cargarFondo(family) {
+  if (family.startsWith('accessory')) return null;
+  const tamano = { small: 'pequeno', medium: 'mediano' }[family] || 'grande';
+  const [fondo, dinero] = await Promise.all([cargarFoto(`${FONDO.replace('-', `-${tamano}-`)}.jpg`), cargarFoto(BILLETES)]);
+  billetes = dinero;
+  return fondo;
 }
 
 // ---------- Dibujo ----------
@@ -237,6 +245,7 @@ function bloqueAlumnos(padre, d, lado) {
 
 function bloqueMes(padre, d, ancho, alto) {
   const b = bloque(padre, ancho, alto, CRISTAL);
+  if (billetes) b.backgroundImage = billetes;
   b.url = URL_CIFRAS;
   b.setPadding(9, 13, 7, 13);
   const mes = nombreMes(d.mes || madrid(Date.now()).dia);
@@ -245,10 +254,10 @@ function bloqueMes(padre, d, ancho, alto) {
   linea(b, d.error ? '–' : euros(d.mesCents), Math.round(alto * 0.46), WHITE);
 }
 
-// Círculo del casco: reels que quedan hoy. Con todo publicado, un visto.
+// Círculo rojo: reels que quedan hoy. Con todo publicado, un visto.
 function circuloReels(padre, r, lado) {
   const hecho = !r.error && !r.quedan;
-  const b = bloque(padre, lado, lado, hecho ? CRISTAL : CASCO, lado / 2);
+  const b = bloque(padre, lado, lado, hecho ? CRISTAL : ROJO, lado / 2);
   b.url = URL_REELS;
   b.addSpacer();
   if (hecho) {
@@ -256,12 +265,12 @@ function circuloReels(padre, r, lado) {
     f.addSpacer();
     const i = f.addImage(SFSymbol.named('checkmark').image);
     i.imageSize = new Size(lado * 0.32, lado * 0.32);
-    i.tintColor = CASCO;
+    i.tintColor = CORAL;
     f.addSpacer();
   } else {
-    linea(b, r.error ? '–' : r.quedan, Math.round(lado * 0.46), NEGRO, '', true);
+    linea(b, r.error ? '–' : r.quedan, Math.round(lado * 0.46), WHITE, '', true);
   }
-  linea(b, 'reels', 11, hecho ? GRIS : NEGRO, '', true);
+  linea(b, 'reels', 11, hecho ? GRIS : WHITE, '', true);
   b.addSpacer();
 }
 
@@ -289,7 +298,7 @@ function listaReels(padre, r, ancho, alto) {
     f.centerAlignContent();
     const h = f.addStack();
     h.size = new Size(48, 17);
-    txt(h, x.hora, 14, x.hecho ? GRIS : CASCO);
+    txt(h, x.hora, 14, x.hecho ? GRIS : CORAL);
     h.addSpacer();
     txt(f, x.titulo, 14, x.hecho ? GRIS : WHITE);
     f.addSpacer();
@@ -344,6 +353,7 @@ function build(family, d, r, now, fondo) {
     circuloReels(arriba, r, 52);
     w.addSpacer(G);
     const b = bloque(w, lado, 48, CRISTAL, 16);
+    if (billetes) b.backgroundImage = billetes;
     b.setPadding(0, 12, 0, 12);
     b.addSpacer();
     linea(b, d.error ? notaDinero(d) : euros(d.mesCents), d.error ? 13 : 26, WHITE);
