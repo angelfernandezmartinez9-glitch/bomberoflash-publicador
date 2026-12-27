@@ -5544,11 +5544,10 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "publicando",
+      "estado": "error",
       "nota": "23-12 tanda diciembre 4/4 (reto 3 preguntas de nudos), pregunta. Pregunta real de examen. Estilo letra C v3 aprobado.",
-      "intentos": 2,
-      "error": "Instagram respondió 400: API access blocked.",
-      "publicando_desde": "2026-12-27T15:31+01:00"
+      "intentos": 3,
+      "error": "Instagram respondió 400: API access blocked."
     },
     {
       "id": "historia_preg_dic04_respuesta",
