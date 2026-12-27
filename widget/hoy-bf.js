@@ -30,8 +30,9 @@ const CRISTAL = new Color('#071a2c', 0.62);
 const GRIS = new Color('#d5e0ea');
 const WHITE = new Color('#f7efe6'); // blanco cálido, el de la nieve de la foto
 const NUMEROS = ['Futura-Medium', 1]; // letra de las cifras grandes y su escala
-const ROJO = new Color('#b5483a'); // el de las chaquetas de los alpinistas
-const CORAL = new Color('#ffab98'); // el mismo, claro, para letras y vistos
+const REELS = new Color('#b9def2'); // círculo de reels pendientes
+const TINTA = new Color('#12304a'); // letras sobre ese círculo
+const ACENTO = new Color('#b9def2'); // horas pendientes y visto
 const BILLETE = new Color('#d2dca6'); // el verde claro del papel de los billetes
 
 const fm = FileManager.local();
@@ -256,10 +257,10 @@ function bloqueMes(padre, d, ancho, alto) {
   linea(b, d.error ? '–' : euros(d.mesCents), Math.round(alto * 0.46), BILLETE, 'Cifra');
 }
 
-// Círculo rojo: reels que quedan hoy. Con todo publicado, un visto.
+// Círculo de color: reels que quedan hoy. Con todo publicado, un visto.
 function circuloReels(padre, r, lado) {
   const hecho = !r.error && !r.quedan;
-  const b = bloque(padre, lado, lado, hecho ? CRISTAL : ROJO, lado / 2);
+  const b = bloque(padre, lado, lado, hecho ? CRISTAL : REELS, lado / 2);
   b.url = URL_REELS;
   b.addSpacer();
   if (hecho) {
@@ -267,12 +268,12 @@ function circuloReels(padre, r, lado) {
     f.addSpacer();
     const i = f.addImage(SFSymbol.named('checkmark').image);
     i.imageSize = new Size(lado * 0.32, lado * 0.32);
-    i.tintColor = CORAL;
+    i.tintColor = ACENTO;
     f.addSpacer();
   } else {
-    linea(b, r.error ? '–' : r.quedan, Math.round(lado * 0.46), WHITE, 'Cifra', true);
+    linea(b, r.error ? '–' : r.quedan, Math.round(lado * 0.46), TINTA, 'Cifra', true);
   }
-  linea(b, 'reels', 11, hecho ? GRIS : WHITE, '', true);
+  linea(b, 'reels', 11, hecho ? GRIS : TINTA, '', true);
   b.addSpacer();
 }
 
@@ -300,7 +301,7 @@ function listaReels(padre, r, ancho, alto) {
     f.centerAlignContent();
     const h = f.addStack();
     h.size = new Size(48, 17);
-    txt(h, x.hora, 14, x.hecho ? GRIS : CORAL);
+    txt(h, x.hora, 14, x.hecho ? GRIS : ACENTO);
     h.addSpacer();
     txt(f, x.titulo, 14, x.hecho ? GRIS : WHITE);
     f.addSpacer();
