@@ -31,6 +31,7 @@ const GRIS = new Color('#d5e0ea');
 const WHITE = Color.white();
 const ROJO = new Color('#b5483a'); // el de las chaquetas de los alpinistas
 const CORAL = new Color('#ffab98'); // el mismo, claro, para letras y vistos
+const BILLETE = new Color('#d2dca6'); // el verde claro del papel de los billetes
 
 const fm = FileManager.local();
 const cache = name => fm.joinPath(fm.documentsDirectory(), `bf_hoy_${name}.json`);
@@ -251,7 +252,7 @@ function bloqueMes(padre, d, ancho, alto) {
   const mes = nombreMes(d.mes || madrid(Date.now()).dia);
   linea(b, mes.charAt(0).toUpperCase() + mes.slice(1), 12, GRIS);
   b.addSpacer();
-  linea(b, d.error ? '–' : euros(d.mesCents), Math.round(alto * 0.46), WHITE);
+  linea(b, d.error ? '–' : euros(d.mesCents), Math.round(alto * 0.46), BILLETE);
 }
 
 // Círculo rojo: reels que quedan hoy. Con todo publicado, un visto.
@@ -356,7 +357,7 @@ function build(family, d, r, now, fondo) {
     if (billetes) b.backgroundImage = billetes;
     b.setPadding(0, 12, 0, 12);
     b.addSpacer();
-    linea(b, d.error ? notaDinero(d) : euros(d.mesCents), d.error ? 13 : 26, WHITE);
+    linea(b, d.error ? notaDinero(d) : euros(d.mesCents), d.error ? 13 : 26, BILLETE);
     b.addSpacer();
     return w;
   }
