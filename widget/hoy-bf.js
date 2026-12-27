@@ -17,7 +17,7 @@ const API_KEY = 'AIzaSyB1jW0ecVICeNv7UnUNMvztJfWI1XbC4ug';
 const FN = 'https://europe-west1-imprimir-web.cloudfunctions.net/';
 const COLA = 'https://angelfernandezmartinez9-glitch.github.io/bomberoflash-publicador/cola.json';
 const CODIGO = 'https://angelfernandezmartinez9-glitch.github.io/bomberoflash-publicador/widget/hoy-bf.js';
-const FONDO = 'billetes-1.jpg'; // si cambia la imagen, cambia el número
+const FONDO = 'montana-1'; // imagen de fondo: montana-mediano-1.jpg, -pequeno-, -grande-. Si cambia, cambia el número
 const URL_CIFRAS = 'https://bomberoflash.es/cifras';
 const URL_REELS = 'https://angelfernandezmartinez9-glitch.github.io/bomberoflash-publicador/panel/';
 const KEY = 'bf_cifras_refresh'; // la misma sesión que el widget «Cifras BF»
@@ -25,9 +25,8 @@ const TZ = 'Europe/Madrid';
 const VALIDOS = new Set(['publicado', 'pendiente', 'programado_instagram']);
 
 const NEGRO = new Color('#000000');
-const CARBON = new Color('#1c1c1e');
-const OSCURO = new Color('#55555a');
-const GRIS = new Color('#98989f');
+const CRISTAL = new Color('#071a2c', 0.62);
+const GRIS = new Color('#d5e0ea');
 const WHITE = Color.white();
 const CASCO = new Color('#ffb300');
 
@@ -166,24 +165,26 @@ async function getReels(now) {
   };
 }
 
-// Billetes de fondo: se bajan una vez y se guardan. Sin ellos, el bloque queda liso.
-let billetes = null;
-async function cargarFondo() {
-  const ruta = fm.joinPath(fm.documentsDirectory(), `bf_hoy_${FONDO}`);
+// Foto de fondo: se baja una vez por tamaño y se guarda. Sin ella, el fondo queda negro.
+async function cargarFondo(family) {
+  const tamano = { small: 'pequeno', medium: 'mediano' }[family] || 'grande';
+  if (family.startsWith('accessory')) return null;
+  const nombre = `${FONDO.replace('-', `-${tamano}-`)}.jpg`;
+  const ruta = fm.joinPath(fm.documentsDirectory(), `bf_hoy_${nombre}`);
   try {
     if (!fm.fileExists(ruta)) {
-      const req = new Request(CODIGO.replace('hoy-bf.js', FONDO));
+      const req = new Request(CODIGO.replace('hoy-bf.js', nombre));
       req.timeoutInterval = 15;
       const img = await req.loadImage();
-      if (req.response.statusCode !== 200) return;
+      if (req.response.statusCode !== 200) return null;
       fm.writeImage(ruta, img);
     }
-    billetes = fm.readImage(ruta);
-  } catch (e) { billetes = null; }
+    return fm.readImage(ruta);
+  } catch (e) { return null; }
 }
 
 // ---------- Dibujo ----------
-// Negro, por bloques, números grandes en Helvetica Neue. Un solo color: el del casco.
+// Foto de fondo, bloques de cristal oscuro y números grandes en Helvetica Neue.
 function txt(stack, value, size, color = WHITE, peso = '') {
   const t = stack.addText(String(value));
   t.font = new Font(`HelveticaNeue${peso ? `-${peso}` : ''}`, size);
@@ -235,8 +236,7 @@ function bloqueAlumnos(padre, d, lado) {
 }
 
 function bloqueMes(padre, d, ancho, alto) {
-  const b = bloque(padre, ancho, alto, CARBON);
-  if (billetes) b.backgroundImage = billetes;
+  const b = bloque(padre, ancho, alto, CRISTAL);
   b.url = URL_CIFRAS;
   b.setPadding(9, 13, 7, 13);
   const mes = nombreMes(d.mes || madrid(Date.now()).dia);
@@ -248,7 +248,7 @@ function bloqueMes(padre, d, ancho, alto) {
 // Círculo del casco: reels que quedan hoy. Con todo publicado, un visto.
 function circuloReels(padre, r, lado) {
   const hecho = !r.error && !r.quedan;
-  const b = bloque(padre, lado, lado, hecho ? CARBON : CASCO, lado / 2);
+  const b = bloque(padre, lado, lado, hecho ? CRISTAL : CASCO, lado / 2);
   b.url = URL_REELS;
   b.addSpacer();
   if (hecho) {
@@ -266,19 +266,19 @@ function circuloReels(padre, r, lado) {
 }
 
 function bloqueSiguiente(padre, r, ancho, alto) {
-  const b = bloque(padre, ancho, alto, WHITE);
+  const b = bloque(padre, ancho, alto, CRISTAL);
   b.url = URL_REELS;
   b.setPadding(8, 12, 8, 10);
   const x = r.siguiente || r.manana;
-  linea(b, r.error ? 'Reels' : r.siguiente ? 'Hoy' : 'Mañana', 11, OSCURO);
+  linea(b, r.error ? 'Reels' : r.siguiente ? 'Hoy' : 'Mañana', 11, GRIS);
   b.addSpacer();
-  linea(b, r.error ? '–' : x ? x.hora : 'Nada', Math.round(alto * 0.37), NEGRO);
+  linea(b, r.error ? '–' : x ? x.hora : 'Nada', Math.round(alto * 0.37), WHITE);
   b.addSpacer();
-  linea(b, r.error ? 'Sin conexión' : x ? x.titulo : 'Cola vacía', 11, NEGRO, 'Medium');
+  linea(b, r.error ? 'Sin conexión' : x ? x.titulo : 'Cola vacía', 11, WHITE, 'Medium');
 }
 
 function listaReels(padre, r, ancho, alto) {
-  const b = bloque(padre, ancho, alto, CARBON);
+  const b = bloque(padre, ancho, alto, CRISTAL);
   b.url = URL_REELS;
   b.setPadding(13, 14, 13, 14);
   const filas = (r.hoy || []).slice(-6);
@@ -302,7 +302,7 @@ function listaReels(padre, r, ancho, alto) {
   b.addSpacer();
 }
 
-function build(family, d, r, now) {
+function build(family, d, r, now, fondo) {
   const w = new ListWidget();
   w.url = URL_CIFRAS;
   w.refreshAfterDate = new Date(now + 15 * 60000);
@@ -322,6 +322,7 @@ function build(family, d, r, now) {
   }
 
   w.backgroundColor = NEGRO;
+  if (fondo) w.backgroundImage = fondo;
   w.setPadding(0, 0, 0, 0);
   const m = medidas();
   const P = 10; // margen
@@ -342,8 +343,7 @@ function build(family, d, r, now) {
     arriba.addSpacer();
     circuloReels(arriba, r, 52);
     w.addSpacer(G);
-    const b = bloque(w, lado, 48, CARBON, 16);
-    if (billetes) b.backgroundImage = billetes;
+    const b = bloque(w, lado, 48, CRISTAL, 16);
     b.setPadding(0, 12, 0, 12);
     b.addSpacer();
     linea(b, d.error ? notaDinero(d) : euros(d.mesCents), d.error ? 13 : 26, WHITE);
@@ -395,8 +395,9 @@ async function actualizar() {
 // ---------- Arranque ----------
 const now = Date.now();
 if (config.runsInWidget) {
-  const [d, r] = await Promise.all([getDinero(), getReels(now), cargarFondo()]);
-  Script.setWidget(build(config.widgetFamily || 'medium', d, r, now));
+  const family = config.widgetFamily || 'medium';
+  const [d, r, fondo] = await Promise.all([getDinero(), getReels(now), cargarFondo(family)]);
+  Script.setWidget(build(family, d, r, now, fondo));
 } else {
   if (!Keychain.contains(KEY)) await login();
   const a = new Alert();
@@ -408,8 +409,8 @@ if (config.runsInWidget) {
   a.addCancelAction('Salir');
   const pick = await a.presentSheet();
   if (pick === 0) {
-    const [d, r] = await Promise.all([getDinero(), getReels(now), cargarFondo()]);
-    await build('medium', d, r, now).presentMedium();
+    const [d, r, fondo] = await Promise.all([getDinero(), getReels(now), cargarFondo('medium')]);
+    await build('medium', d, r, now, fondo).presentMedium();
   }
   if (pick === 1) Safari.open(URL_CIFRAS);
   if (pick === 2) await actualizar();
