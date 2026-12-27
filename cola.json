@@ -5544,8 +5544,9 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
-      "nota": "23-12 tanda diciembre 4/4 (reto 3 preguntas de nudos), pregunta. Pregunta real de examen. Estilo letra C v3 aprobado."
+      "estado": "publicando",
+      "nota": "23-12 tanda diciembre 4/4 (reto 3 preguntas de nudos), pregunta. Pregunta real de examen. Estilo letra C v3 aprobado.",
+      "publicando_desde": "2026-12-27T15:03+01:00"
     },
     {
       "id": "historia_preg_dic04_respuesta",
