@@ -17,7 +17,7 @@ const API_KEY = 'AIzaSyB1jW0ecVICeNv7UnUNMvztJfWI1XbC4ug';
 const FN = 'https://europe-west1-imprimir-web.cloudfunctions.net/';
 const COLA = 'https://angelfernandezmartinez9-glitch.github.io/bomberoflash-publicador/cola.json';
 const CODIGO = 'https://angelfernandezmartinez9-glitch.github.io/bomberoflash-publicador/widget/hoy-bf.js';
-const BILLETES = 'billetes-2.jpg'; // detrás de la cifra del dinero
+const BILLETES = 'billetes-3.jpg'; // detrás de la cifra del dinero
 const FONDO = 'montana-1'; // imagen de fondo: montana-mediano-1.jpg, -pequeno-, -grande-. Si cambia, cambia el número
 const URL_CIFRAS = 'https://bomberoflash.es/cifras';
 const URL_REELS = 'https://angelfernandezmartinez9-glitch.github.io/bomberoflash-publicador/panel/';
@@ -29,7 +29,7 @@ const NEGRO = new Color('#000000');
 const CRISTAL = new Color('#071a2c', 0.62);
 const GRIS = new Color('#d5e0ea');
 const WHITE = new Color('#f7efe6'); // blanco cálido, el de la nieve de la foto
-const NUMEROS = ['Futura-Medium', 1]; // letra de las cifras grandes y su escala
+const NUMEROS = 'Futura-Medium'; // letra de las cifras grandes
 const REELS = new Color('#b9def2', 0.65); // círculo de reels pendientes, deja ver la montaña
 const TINTA = new Color('#12304a'); // letras sobre ese círculo
 const ACENTO = new Color('#b9def2'); // horas pendientes y visto
@@ -198,7 +198,7 @@ async function cargarFondo(family) {
 // Foto de fondo, bloques de cristal oscuro y números grandes en Helvetica Neue.
 function txt(stack, value, size, color = WHITE, peso = '') {
   const t = stack.addText(String(value));
-  t.font = peso === 'Cifra' ? new Font(NUMEROS[0], Math.round(size * NUMEROS[1])) : new Font(`HelveticaNeue${peso ? `-${peso}` : ''}`, size);
+  t.font = new Font(`HelveticaNeue${peso ? `-${peso}` : ''}`, size);
   t.textColor = color;
   t.lineLimit = 1;
   t.minimumScaleFactor = 0.5;
@@ -230,6 +230,33 @@ function linea(b, value, size, color, peso, centrada = false) {
   f.addSpacer();
 }
 
+// Cifra grande, dibujada como imagen: como texto, el iPhone la encogía porque Futura
+// reserva mucho aire por arriba y por abajo. Se recorta ese aire y sale a su tamaño.
+// Devuelve el alto que ocupa.
+const altoCifra = (texto, size, maximo) => Math.round(tamCifra(texto, size, maximo) * 0.9);
+function tamCifra(texto, size, maximo) {
+  return Math.min(size, maximo / anchoCifra(texto));
+}
+const anchoCifra = texto => [...String(texto)].reduce((n, c) => n + (/[.: ]/.test(c) ? 0.3 : 0.6), 0);
+function cifra(b, texto, size, color, maximo, centrada = false) {
+  const tam = tamCifra(texto, size, maximo);
+  const ancho = centrada ? maximo : Math.min(maximo, Math.ceil(anchoCifra(texto) * tam * 1.2));
+  const alto = altoCifra(texto, size, maximo);
+  const c = new DrawContext();
+  c.size = new Size(ancho, alto);
+  c.opaque = false;
+  c.respectScreenScale = true;
+  c.setFont(new Font(NUMEROS, tam));
+  c.setTextColor(color);
+  if (centrada) c.setTextAlignedCenter(); else c.setTextAlignedLeft();
+  // El marco sobra por los lados para que nunca salte de línea.
+  c.drawTextInRect(String(texto), new Rect(centrada ? -tam : 0, -0.215 * tam, ancho + 2 * tam, tam * 1.4));
+  const f = b.addStack();
+  if (centrada) f.addSpacer();
+  f.addImage(c.getImage()).imageSize = new Size(ancho, alto);
+  f.addSpacer();
+}
+
 function notaDinero(d) {
   if (d.error) return d.error === 'sin-sesion' ? 'Ábrelo en Scriptable' : 'Sin conexión';
   return d.viejo ? `Dato de las ${madrid(d.at).hora}` : `${d.prueba} en prueba`;
@@ -240,9 +267,11 @@ function bloqueAlumnos(padre, d, lado) {
   b.url = URL_CIFRAS;
   b.setPadding(6, 6, 6, 0);
   linea(b, 'Alumnos de pago', 13, WHITE, 'Medium');
-  b.addSpacer();
-  linea(b, d.error ? '–' : d.pagan, Math.round(lado * 0.58), WHITE, 'Cifra');
-  b.addSpacer();
+  const n = d.error ? '–' : d.pagan;
+  const hueco = Math.max(2, (lado - 12 - 32 - altoCifra(n, lado * 0.66, lado - 12)) / 2);
+  b.addSpacer(hueco);
+  cifra(b, n, lado * 0.66, WHITE, lado - 12);
+  b.addSpacer(hueco);
   linea(b, notaDinero(d), 13, GRIS);
 }
 
@@ -250,11 +279,11 @@ function bloqueMes(padre, d, ancho, alto) {
   const b = bloque(padre, ancho, alto, CRISTAL);
   if (billetes) b.backgroundImage = billetes;
   b.url = URL_CIFRAS;
-  b.setPadding(9, 13, 7, 13);
+  b.setPadding(8, 13, 7, 13);
   const mes = nombreMes(d.mes || madrid(Date.now()).dia);
   linea(b, mes.charAt(0).toUpperCase() + mes.slice(1), 12, GRIS);
-  b.addSpacer();
-  linea(b, d.error ? '–' : euros(d.mesCents), Math.round(alto * 0.46), BILLETE, 'Cifra');
+  b.addSpacer(Math.max(2, alto - 15 - 15 - altoCifra('0', alto * 0.47, ancho)));
+  cifra(b, d.error ? '–' : euros(d.mesCents), alto * 0.47, BILLETE, ancho - 26);
 }
 
 // Círculo de color: reels que quedan hoy. Con todo publicado, un visto.
@@ -262,7 +291,7 @@ function circuloReels(padre, r, lado) {
   const hecho = !r.error && !r.quedan;
   const b = bloque(padre, lado, lado, hecho ? CRISTAL : REELS, lado / 2);
   b.url = URL_REELS;
-  b.addSpacer();
+  b.addSpacer(Math.max(2, (lado - 14 - (hecho ? lado * 0.32 : altoCifra('0', lado * 0.5, lado))) / 2));
   if (hecho) {
     const f = b.addStack();
     f.addSpacer();
@@ -271,21 +300,21 @@ function circuloReels(padre, r, lado) {
     i.tintColor = ACENTO;
     f.addSpacer();
   } else {
-    linea(b, r.error ? '–' : r.quedan, Math.round(lado * 0.46), TINTA, 'Cifra', true);
+    cifra(b, r.error ? '–' : r.quedan, lado * 0.5, TINTA, lado * 0.7, true);
   }
   linea(b, 'reels', 11, hecho ? GRIS : TINTA, '', true);
-  b.addSpacer();
 }
 
 function bloqueSiguiente(padre, r, ancho, alto) {
   const b = bloque(padre, ancho, alto, CRISTAL);
   b.url = URL_REELS;
-  b.setPadding(8, 12, 8, 10);
+  b.setPadding(6, 12, 6, 10);
   const x = r.siguiente || r.manana;
   linea(b, r.error ? 'Reels' : r.siguiente ? 'Hoy' : 'Mañana', 11, GRIS);
-  b.addSpacer();
-  linea(b, r.error ? '–' : x ? x.hora : 'Nada', Math.round(alto * 0.37), WHITE, 'Cifra');
-  b.addSpacer();
+  const hueco = Math.max(0, (alto - 12 - 27 - altoCifra('0', alto * 0.37, ancho)) / 2);
+  b.addSpacer(hueco);
+  cifra(b, r.error || !x ? '–' : x.hora, alto * 0.37, WHITE, ancho - 22);
+  b.addSpacer(hueco);
   linea(b, r.error ? 'Sin conexión' : x ? x.titulo : 'Cola vacía', 11, WHITE, 'Medium');
 }
 
@@ -346,10 +375,11 @@ function build(family, d, r, now, fondo) {
     const arriba = w.addStack();
     arriba.size = new Size(lado, lado - 48 - G);
     arriba.centerAlignContent();
-    const n = bloque(arriba, lado - 52 - 4, lado - 48 - G, null, 0);
+    const n = bloque(arriba, lado - 52 - 8, lado - 48 - G, null, 0);
     n.url = URL_CIFRAS;
     n.setPadding(0, 4, 0, 0);
-    linea(n, pagan, 50, WHITE, 'Cifra');
+    cifra(n, pagan, 56, WHITE, lado - 52 - 12);
+    n.addSpacer(2);
     linea(n, 'de pago', 12, GRIS);
     n.addSpacer();
     arriba.addSpacer();
@@ -359,7 +389,7 @@ function build(family, d, r, now, fondo) {
     if (billetes) b.backgroundImage = billetes;
     b.setPadding(0, 12, 0, 12);
     b.addSpacer();
-    linea(b, d.error ? notaDinero(d) : euros(d.mesCents), d.error ? 13 : 26, BILLETE, d.error ? '' : 'Cifra');
+    if (d.error) linea(b, notaDinero(d), 13, BILLETE); else cifra(b, euros(d.mesCents), 26, BILLETE, lado - 24);
     b.addSpacer();
     return w;
   }
