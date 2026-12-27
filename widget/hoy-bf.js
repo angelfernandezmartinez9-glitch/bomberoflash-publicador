@@ -28,7 +28,8 @@ const VALIDOS = new Set(['publicado', 'pendiente', 'programado_instagram']);
 const NEGRO = new Color('#000000');
 const CRISTAL = new Color('#071a2c', 0.62);
 const GRIS = new Color('#d5e0ea');
-const WHITE = Color.white();
+const WHITE = new Color('#f7efe6'); // blanco cálido, el de la nieve de la foto
+const NUMEROS = ['Futura-Medium', 1]; // letra de las cifras grandes y su escala
 const ROJO = new Color('#b5483a'); // el de las chaquetas de los alpinistas
 const CORAL = new Color('#ffab98'); // el mismo, claro, para letras y vistos
 const BILLETE = new Color('#d2dca6'); // el verde claro del papel de los billetes
@@ -196,7 +197,7 @@ async function cargarFondo(family) {
 // Foto de fondo, bloques de cristal oscuro y números grandes en Helvetica Neue.
 function txt(stack, value, size, color = WHITE, peso = '') {
   const t = stack.addText(String(value));
-  t.font = new Font(`HelveticaNeue${peso ? `-${peso}` : ''}`, size);
+  t.font = peso === 'Cifra' ? new Font(NUMEROS[0], Math.round(size * NUMEROS[1])) : new Font(`HelveticaNeue${peso ? `-${peso}` : ''}`, size);
   t.textColor = color;
   t.lineLimit = 1;
   t.minimumScaleFactor = 0.5;
@@ -239,7 +240,7 @@ function bloqueAlumnos(padre, d, lado) {
   b.setPadding(6, 6, 6, 0);
   linea(b, 'Alumnos de pago', 13, WHITE, 'Medium');
   b.addSpacer();
-  linea(b, d.error ? '–' : d.pagan, Math.round(lado * 0.58), WHITE, 'Medium');
+  linea(b, d.error ? '–' : d.pagan, Math.round(lado * 0.58), WHITE, 'Cifra');
   b.addSpacer();
   linea(b, notaDinero(d), 13, GRIS);
 }
@@ -252,7 +253,7 @@ function bloqueMes(padre, d, ancho, alto) {
   const mes = nombreMes(d.mes || madrid(Date.now()).dia);
   linea(b, mes.charAt(0).toUpperCase() + mes.slice(1), 12, GRIS);
   b.addSpacer();
-  linea(b, d.error ? '–' : euros(d.mesCents), Math.round(alto * 0.46), BILLETE);
+  linea(b, d.error ? '–' : euros(d.mesCents), Math.round(alto * 0.46), BILLETE, 'Cifra');
 }
 
 // Círculo rojo: reels que quedan hoy. Con todo publicado, un visto.
@@ -269,7 +270,7 @@ function circuloReels(padre, r, lado) {
     i.tintColor = CORAL;
     f.addSpacer();
   } else {
-    linea(b, r.error ? '–' : r.quedan, Math.round(lado * 0.46), WHITE, '', true);
+    linea(b, r.error ? '–' : r.quedan, Math.round(lado * 0.46), WHITE, 'Cifra', true);
   }
   linea(b, 'reels', 11, hecho ? GRIS : WHITE, '', true);
   b.addSpacer();
@@ -282,7 +283,7 @@ function bloqueSiguiente(padre, r, ancho, alto) {
   const x = r.siguiente || r.manana;
   linea(b, r.error ? 'Reels' : r.siguiente ? 'Hoy' : 'Mañana', 11, GRIS);
   b.addSpacer();
-  linea(b, r.error ? '–' : x ? x.hora : 'Nada', Math.round(alto * 0.37), WHITE);
+  linea(b, r.error ? '–' : x ? x.hora : 'Nada', Math.round(alto * 0.37), WHITE, 'Cifra');
   b.addSpacer();
   linea(b, r.error ? 'Sin conexión' : x ? x.titulo : 'Cola vacía', 11, WHITE, 'Medium');
 }
@@ -347,7 +348,7 @@ function build(family, d, r, now, fondo) {
     const n = bloque(arriba, lado - 52 - 4, lado - 48 - G, null, 0);
     n.url = URL_CIFRAS;
     n.setPadding(0, 4, 0, 0);
-    linea(n, pagan, 50, WHITE, 'Medium');
+    linea(n, pagan, 50, WHITE, 'Cifra');
     linea(n, 'de pago', 12, GRIS);
     n.addSpacer();
     arriba.addSpacer();
@@ -357,7 +358,7 @@ function build(family, d, r, now, fondo) {
     if (billetes) b.backgroundImage = billetes;
     b.setPadding(0, 12, 0, 12);
     b.addSpacer();
-    linea(b, d.error ? notaDinero(d) : euros(d.mesCents), d.error ? 13 : 26, BILLETE);
+    linea(b, d.error ? notaDinero(d) : euros(d.mesCents), d.error ? 13 : 26, BILLETE, d.error ? '' : 'Cifra');
     b.addSpacer();
     return w;
   }
