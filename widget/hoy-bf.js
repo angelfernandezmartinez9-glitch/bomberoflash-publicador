@@ -114,7 +114,8 @@ function alumnos(cal, now) {
   const correos = lista => new Set(lista.map(e => e.email)).size;
   const fallidos = Number.isFinite(cal?.pastDue) ? cal.pastDue : correos(ev.filter(e => e.type === 'failed' && e.retryAt));
   return {
-    pagan: Math.max(0, (Number(cal?.paying) || 0) - fallidos),
+    // Igual que «Pagando ahora» en Administración: sin cobros fallidos ni quien ya ha cancelado.
+    pagan: Math.max(0, (Number(cal?.paying) || 0) - fallidos - (Number(cal?.leaving) || 0)),
     prueba: correos(ev.filter(e => e.type === 'upcoming' && e.fromTrial && !e.pendingInvoice && e.at > now)),
   };
 }
