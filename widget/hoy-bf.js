@@ -17,6 +17,7 @@ const API_KEY = 'AIzaSyB1jW0ecVICeNv7UnUNMvztJfWI1XbC4ug';
 const FN = 'https://europe-west1-imprimir-web.cloudfunctions.net/';
 const COLA = 'https://angelfernandezmartinez9-glitch.github.io/bomberoflash-publicador/cola.json';
 const CODIGO = 'https://angelfernandezmartinez9-glitch.github.io/bomberoflash-publicador/widget/hoy-bf.js';
+const FONDO = 'billetes-1.jpg'; // si cambia la imagen, cambia el número
 const URL_CIFRAS = 'https://bomberoflash.es/cifras';
 const URL_REELS = 'https://angelfernandezmartinez9-glitch.github.io/bomberoflash-publicador/panel/';
 const KEY = 'bf_cifras_refresh'; // la misma sesión que el widget «Cifras BF»
@@ -154,6 +155,22 @@ async function getReels(now) {
   };
 }
 
+// Billetes de fondo: se bajan una vez y se guardan. Sin ellos, el bloque queda liso.
+let billetes = null;
+async function cargarFondo() {
+  const ruta = fm.joinPath(fm.documentsDirectory(), `bf_hoy_${FONDO}`);
+  try {
+    if (!fm.fileExists(ruta)) {
+      const req = new Request(CODIGO.replace('hoy-bf.js', FONDO));
+      req.timeoutInterval = 15;
+      const img = await req.loadImage();
+      if (req.response.statusCode !== 200) return;
+      fm.writeImage(ruta, img);
+    }
+    billetes = fm.readImage(ruta);
+  } catch (e) { billetes = null; }
+}
+
 // ---------- Dibujo ----------
 // Negro, por bloques, números grandes en Helvetica Neue. Un solo color: el del casco.
 function txt(stack, value, size, color = WHITE, peso = '') {
@@ -208,12 +225,13 @@ function bloqueAlumnos(padre, d, lado) {
 
 function bloqueMes(padre, d, ancho, alto) {
   const b = bloque(padre, ancho, alto, CARBON);
+  if (billetes) b.backgroundImage = billetes;
   b.url = URL_CIFRAS;
   b.setPadding(9, 13, 7, 13);
   const mes = nombreMes(d.mes || madrid(Date.now()).dia);
   linea(b, mes.charAt(0).toUpperCase() + mes.slice(1), 12, GRIS);
   b.addSpacer();
-  linea(b, d.error ? '–' : euros(d.mesCents), Math.round(alto * 0.5), WHITE);
+  linea(b, d.error ? '–' : euros(d.mesCents), Math.round(alto * 0.46), WHITE);
 }
 
 // Círculo del casco: reels que quedan hoy. Con todo publicado, un visto.
@@ -314,6 +332,7 @@ function build(family, d, r, now) {
     circuloReels(arriba, r, 52);
     w.addSpacer(G);
     const b = bloque(w, lado, 48, CARBON, 16);
+    if (billetes) b.backgroundImage = billetes;
     b.setPadding(0, 12, 0, 12);
     b.addSpacer();
     linea(b, d.error ? notaDinero(d) : euros(d.mesCents), d.error ? 13 : 26, WHITE);
@@ -365,7 +384,7 @@ async function actualizar() {
 // ---------- Arranque ----------
 const now = Date.now();
 if (config.runsInWidget) {
-  const [d, r] = await Promise.all([getDinero(), getReels(now)]);
+  const [d, r] = await Promise.all([getDinero(), getReels(now), cargarFondo()]);
   Script.setWidget(build(config.widgetFamily || 'medium', d, r, now));
 } else {
   if (!Keychain.contains(KEY)) await login();
@@ -378,7 +397,7 @@ if (config.runsInWidget) {
   a.addCancelAction('Salir');
   const pick = await a.presentSheet();
   if (pick === 0) {
-    const [d, r] = await Promise.all([getDinero(), getReels(now)]);
+    const [d, r] = await Promise.all([getDinero(), getReels(now), cargarFondo()]);
     await build('medium', d, r, now).presentMedium();
   }
   if (pick === 1) Safari.open(URL_CIFRAS);
