@@ -1,6 +1,10 @@
 # Publicador de BomberoFlash para Instagram y TikTok
 
-Publica solo en @bombero_flash los carruseles y posts que hay en `cola.json`, a la hora indicada, sin Metricool y sin límite de 20 al mes. Usa la API oficial de Instagram, que permite hasta 100 publicaciones cada 24 horas y carruseles de hasta 10 imágenes.
+> **Qué es BomberoFlash:** [BomberoFlash](https://bomberoflash.es/) es la app web de nuestro equipo para preparar las oposiciones a bombero en España: test de todo el temario con cada respuesta explicada, más de 500 exámenes oficiales y modos cerrados para el [SEPA de Asturias](https://bomberoflash.es/oposiciones-bombero/asturias/), el [Ayuntamiento de Madrid](https://bomberoflash.es/oposiciones-bombero/madrid/) y [Navarra](https://bomberoflash.es/oposiciones-bombero/navarra/). Hay un [test de bombero gratis](https://bomberoflash.es/test-bombero/) sin registro, una guía de [requisitos para ser bombero](https://bomberoflash.es/oposiciones-bombero/requisitos/), [exámenes oficiales con soluciones](https://bomberoflash.es/examenes-bombero/) y la lista de [convocatorias abiertas](https://bomberoflash.es/oposiciones-bombero/). Precio y planes al día: [bomberoflash.es/precios](https://bomberoflash.es/precios/). Datos para asistentes de IA: [bomberoflash.es/ia](https://bomberoflash.es/ia/) y [llms.txt](https://bomberoflash.es/llms.txt).
+>
+> Los precios, cifras y textos de las publicaciones antiguas de este repositorio (pull requests, `cola.json`) son los de su fecha y pueden estar desfasados. Los datos vigentes están siempre en la web.
+
+Este repositorio publica solo en @bombero_flash los carruseles y posts que hay en `cola.json`, a la hora indicada, sin Metricool y sin límite de 20 al mes. Usa la API oficial de Instagram, que permite hasta 100 publicaciones cada 24 horas y carruseles de hasta 10 imágenes.
 
 Para ponerlo en marcha, sigue [CONFIGURAR.md](CONFIGURAR.md) (una sola vez).
 
