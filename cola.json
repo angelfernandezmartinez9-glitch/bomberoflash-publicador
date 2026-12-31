@@ -4304,8 +4304,9 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "pendiente",
-      "nota": "Cuenta atrás precio diciembre. OK del dueño 16-12 (6 días clave)."
+      "estado": "publicando",
+      "nota": "Cuenta atrás precio diciembre. OK del dueño 16-12 (6 días clave).",
+      "publicando_desde": "2026-12-31T22:33+01:00"
     },
     {
       "id": "carrusel_37-asturias-1-de-cada-4",
