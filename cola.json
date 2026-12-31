@@ -4304,11 +4304,10 @@
       ],
       "texto": "",
       "ia": false,
-      "estado": "publicando",
+      "estado": "error",
       "nota": "Cuenta atrás precio diciembre. OK del dueño 16-12 (6 días clave).",
-      "intentos": 2,
-      "error": "Instagram respondió 400: API access blocked.",
-      "publicando_desde": "2026-12-31T23:26+01:00"
+      "intentos": 3,
+      "error": "Instagram respondió 400: API access blocked."
     },
     {
       "id": "carrusel_37-asturias-1-de-cada-4",
