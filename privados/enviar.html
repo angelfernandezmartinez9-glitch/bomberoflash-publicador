@@ -1,0 +1,11 @@
+<!doctype html><meta charset="utf-8"><title>BF imágenes</title><body style="font:16px sans-serif">Cargando imágenes…
+<script>
+(async()=>{
+ const p=new URLSearchParams(location.search).get('w')||'';
+ const base='https://raw.githubusercontent.com/angelfernandezmartinez9-glitch/bomberoflash-publicador/claude/privados-imagenes/privados/';
+ const out=[];
+ for(const part of p.split(',').filter(Boolean)){const [w,n]=part.split(':');for(let i=1;i<=+n;i++){const b=await fetch(base+w+'/'+w+'-'+i+'.jpg').then(r=>r.blob());out.push({name:w+'-'+i+'.jpg',blob:b});}}
+ if(window.opener){window.opener.postMessage({bfimgs:out},'https://www.instagram.com');document.body.textContent='Enviadas '+out.length+'. Puedes cerrar.';setTimeout(()=>window.close(),1500);}
+ else document.body.textContent='Sin ventana de origen';
+})();
+</script>
