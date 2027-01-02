@@ -8267,6 +8267,20 @@
       "comentario": "¿De qué color sale la llama de tu cocina? 👀 Y si opositas a bombero en España, comenta LLAMA y te pasamos la chuleta de los colores del fuego con preguntas reales 👇",
       "titulo_youtube": "🔥 ¿Por qué el fuego AZUL quema más que el ROJO?",
       "nota": "1-1 estilo «por qué» con bolitas 3D; sale el bombero realista (IA), lleva etiqueta de IA, palabra LLAMA en la voz. Se programa A MANO desde la web. Respuesta A MANO: project-files videos/reel-llama-colores/ (privado/ + mensaje-para-copiar.txt)."
+    },
+    {
+      "id": "reel_258_niebla",
+      "fecha": "2027-01-02 19:00",
+      "tipo": "reel",
+      "video": "media/reels/reel-258-niebla.mp4",
+      "imagenes": [],
+      "estado": "en_revision",
+      "portada_ms": 1000,
+      "ia": true,
+      "texto": "🚒 Si ves a un bombero girando la punta de la lanza, no la está apretando. Está convirtiendo un chorro en millones de gotas.\n\n💬 Comenta NIEBLA y te pasamos las preguntas reales de lanzas que han caído.\n\nQUÉ PASA DENTRO:\n1️⃣ El agua choca con el difusor, sale por un anillo finísimo y los dientes la rompen en gotas.\n2️⃣ Un litro en una sola bola tiene menos superficie que un folio. En gotas finas, unos 20 m².\n3️⃣ Calentar ese litro hasta 100 °C se lleva 85 kcal. Convertirlo en vapor, 540.\n\n⚠️ OJO: ese litro da unos 1.700 litros de vapor, y puede quemar a tu equipo.\n\n📍 Cayó en Almería Levante (2025): te piden un ablandado a máximo caudal. ¿Cómo preparas la lanza?\nA) Efectos a la derecha y caudal a la izquierda\nB) Los dos a la derecha\nC) Efectos a la izquierda y caudal a la derecha\n\n📌 Guárdalo y mándaselo a quien oposite contigo: ¿la acertará?\n\n📚 Examen oficial de bombero y UNE-EN 15182.\n\nEl bombero es una recreación hecha con IA.\n\n#oposicionesbombero #bomberos #opositores #hidraulica #extincion",
+      "comentario": "¿A, B o C? 👇 Y si opositas a bombero en España, comenta NIEBLA y te pasamos las preguntas reales de lanzas.",
+      "titulo_youtube": "🚒 ¿Por qué un bombero GIRA la punta de la lanza antes de entrar?",
+      "nota": "2-1 lanza por dentro en 3D, etiqueta de IA, palabra NIEBLA en la voz. Se programa A MANO desde la web. Respuesta A MANO: project-files videos/reel-niebla-lanza/privado/mensaje-para-copiar.txt."
     }
   ]
 }
